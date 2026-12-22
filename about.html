@@ -4,87 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>개인정보·라이선스 - DriveMemo</title>
+<meta name="description" content="DriveMemo 개인정보 안내와 라이선스.">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="style.css">
 <script src="site.js"></script>
 </head>
 <body>
-<header><script>DM.header('about.html')</script></header>
-
-<main class="wrap">
-  <h1><span class="ko">개인정보·라이선스</span><span class="en">Privacy &amp; License</span></h1>
-
-  <!-- 한국어 -->
-  <div class="ko">
-    <h2>개인정보</h2>
-    <p><b>메모는 내 PC와 내가 고른 동기화 폴더(구글 드라이브 등)·보조 백업 폴더에만 저장됩니다.</b> 제작자를 포함해 누구에게도 전송되지 않습니다.
-      DriveMemo에는 회원 가입, 로그인, 사용 통계 수집, 광고가 없습니다.</p>
-    <p>DriveMemo가 인터넷에 접속하는 경우는 두 가지뿐입니다.</p>
-    <table>
-      <tr><th>업데이트 확인</th><td>GitHub에 있는 버전 정보 파일(<code>latest.txt</code>)을 읽고, 새 버전을 받을 때 실행 파일을 내려받습니다. 받은 파일은 확인값(SHA-256)을 검사한 뒤 바꿉니다. 환경 설정 → 시작 및 종료에서 자동 확인을 끌 수 있습니다.</td></tr>
-      <tr><th>의견·오류 기록 보내기</th><td>직접 [보내기]를 누를 때만, 적은 내용과 (적었다면) 연락처, DriveMemo·윈도우 버전을 구글 설문지로 보냅니다. 오류 기록 보내기는 화면에 먼저 보여 준 오류 기록도 함께 보냅니다. 메모 내용은 보내지 않습니다.</td></tr>
-    </table>
-    <p>동기화는 DriveMemo가 아니라 PC에 설치된 클라우드 앱(Google Drive·OneDrive·Dropbox 등)이 합니다. DriveMemo는 그 폴더를 일반 폴더처럼 읽고 쓸 뿐입니다.</p>
-
-    <h3>이 웹사이트</h3>
-    <p>이 사이트는 쿠키나 방문 통계 도구를 쓰지 않습니다. 언어 선택만 브라우저에 저장됩니다.
-      사이트는 GitHub Pages에서 제공되므로, 접속 기록(IP 주소 등)은 GitHub의 <a href="https://docs.github.com/ko/site-policy/privacy-policies/github-general-privacy-statement">개인정보 처리방침</a>에 따라 처리될 수 있습니다.
-      다운로드 횟수는 GitHub가 세는 파일 다운로드 수를 그대로 보여 주는 것으로, 누가 받았는지는 알 수 없습니다.</p>
-
-    <h2>라이선스</h2>
-    <ul>
-      <li>DriveMemo는 무료 소프트웨어(프리웨어)입니다. 개인·회사 모두 무료로 쓸 수 있습니다. (회사 업무에 써도 됩니다)</li>
-      <li>다운로드한 파일을 바꾸지 않은 그대로라면 다른 사람에게 무료로 나눠 줘도 됩니다.</li>
-      <li>DriveMemo로 돈을 버는 것은 안 됩니다: 판매, 유료 프로그램·서비스에 끼워 넣기, 돈을 받고 설치·배포해 주기. 고친 파일을 배포하는 것도 안 됩니다.</li>
-      <li>DriveMemo는 "있는 그대로" 제공되며, 사용에 따른 데이터 손실 등에 대해 보증하지 않습니다. 중요한 메모는 보조 백업 기능을 함께 쓰는 것을 권장합니다.</li>
-    </ul>
-
-    <h2>함께 들어 있는 오픈 소스</h2>
-    <ul>
-      <li><b>PDFium</b> (PDF 보기·인쇄, BSD-3-Clause — The PDFium Authors) 과 그 안의 구성 요소: <a href="https://github.com/subisubi99/DriveMemo-releases/blob/main/PDFium-LICENSES.txt">저작권 표시·라이선스 전문</a> (0.52부터, 배포 zip에도 들어 있음)</li>
-      <li><b>Microsoft WebView2Loader</b> (문서 보기, BSD-3-Clause), <b>SCOWL 영어 낱말 목록</b> (맞춤법) — 전문은 readme.txt 끝에</li>
-    </ul>
-
-    <h2>상표</h2>
-    <p>Google Drive는 Google LLC, OneDrive는 Microsoft, Dropbox는 Dropbox, Inc., iCloud는 Apple Inc., Synology는 Synology Inc., MEGA는 Mega Limited, 네이버 MYBOX는 NAVER Corp.의 상표입니다. DriveMemo는 이 회사들과 관련이 없는 개인 제작 프로그램입니다.</p>
-  </div>
-
-  <!-- English -->
-  <div class="en">
-    <h2>Privacy</h2>
-    <p><b>Your notes are stored only on your PC and in the sync and backup folders you choose (Google Drive, etc.).</b> They are never sent to anyone, including the developer.
-      DriveMemo has no accounts, no sign-in, no usage tracking and no ads.</p>
-    <p>DriveMemo connects to the internet in only two cases:</p>
-    <table>
-      <tr><th>Update check</th><td>Reads a version file (<code>latest.txt</code>) on GitHub, and downloads the new executable when you update. The download is verified with SHA-256 before it replaces the old one. Automatic checks can be turned off in settings.</td></tr>
-      <tr><th>Feedback &amp; error reports</th><td>Only when you click send: your message, contact info (if given) and the DriveMemo/Windows version are sent via Google Forms. Error reports also include the error log shown to you first. Note contents are never sent.</td></tr>
-    </table>
-    <p>Syncing is done by the cloud app on your PC (Google Drive, OneDrive, Dropbox, …), not by DriveMemo. DriveMemo simply reads and writes files in that folder.</p>
-
-    <h3>This website</h3>
-    <p>This site uses no cookies or analytics. Only your language choice is stored in your browser.
-      The site is hosted on GitHub Pages, so access logs (such as IP addresses) may be processed under GitHub's <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.
-      The download count is simply the file download total reported by GitHub; it does not identify who downloaded.</p>
-
-    <h2>License</h2>
-    <ul>
-      <li>DriveMemo is freeware, free for personal and business use (including use at work).</li>
-      <li>You may share the downloaded files with others free of charge, as long as they are unmodified.</li>
-      <li>You may not make money from DriveMemo itself: no selling it, bundling it with paid software or services, or charging to install or distribute it. Distributing modified copies is not allowed either.</li>
-      <li>DriveMemo is provided "as is", without warranty of any kind, including against data loss. Using the secondary backup feature for important notes is recommended.</li>
-    </ul>
-
-    <h2>Open-source components</h2>
-    <ul>
-      <li><b>PDFium</b> (PDF viewing and printing, BSD-3-Clause — The PDFium Authors) and the components it contains: <a href="https://github.com/subisubi99/DriveMemo-releases/blob/main/PDFium-LICENSES.txt">copyright notices and full licenses</a> (from 0.52; also in the download zip)</li>
-      <li><b>Microsoft WebView2Loader</b> (document view, BSD-3-Clause) and the <b>SCOWL English word list</b> (spelling) — full texts at the end of readme.txt</li>
-    </ul>
-
-    <h2>Trademarks</h2>
-    <p>Google Drive is a trademark of Google LLC, OneDrive of Microsoft, Dropbox of Dropbox, Inc., iCloud of Apple Inc., Synology of Synology Inc., MEGA of Mega Limited and Naver MYBOX of NAVER Corp. DriveMemo is an independent program not affiliated with any of them.</p>
-  </div>
-</main>
-
+<div class="hero sub"><div class="in">
+  <header class="top"><script>DM.header('about.html')</script></header>
+  <div class="ttl "><div><h1><span class="ko">개인정보·라이선스</span><span class="en">Privacy & License</span></h1><p><span class="ko">메모는 내 PC와 내가 고른 폴더에만 저장됩니다. 제작자를 포함해 누구에게도 전송되지 않습니다.</span><span class="en">Your notes are stored only on your PC and in the folders you choose. They are never sent to anyone, including the developer.</span></p></div></div>
+</div></div>
+<main class="page"><div class="in">
+<section class="block side" style="padding-inline:0"><h2><span class="ko">인터넷에 접속하는 두 가지 경우</span><span class="en">The only two times it goes online</span></h2><div class="txt"><dl class="kv">
+  <div><dt><span class="ko">업데이트 확인</span><span class="en">Update check</span></dt><dd><span class="ko">GitHub에 있는 버전 정보 파일(<code>latest.txt</code>)을 읽고, 새 버전을 받을 때 실행 파일을 내려받습니다. 받은 파일은 확인값(SHA-256)을 검사한 뒤 바꿉니다. 자동 확인은 환경 설정 → 시작과 종료에서 끌 수 있습니다.</span><span class="en">Reads a version file (<code>latest.txt</code>) on GitHub, and downloads the new executable when you update. The download is verified with SHA-256 before it replaces the old one. Turn off automatic checks in Settings → Startup &amp; Exit.</span></dd></div>
+  <div><dt><span class="ko">의견·오류 기록 보내기</span><span class="en">Feedback and error reports</span></dt><dd><span class="ko">직접 [보내기]를 누를 때만, 적은 내용과 (적었다면) 연락처, DriveMemo·윈도우 버전을 구글 설문지로 보냅니다. 오류 기록 보내기는 화면에 먼저 보여 준 기록도 함께 보냅니다. 메모 내용은 보내지 않습니다.</span><span class="en">Only when you click send: your message, contact info (if given) and the DriveMemo and Windows versions go through Google Forms. Error reports also include the log shown to you first. Note contents are never sent.</span></dd></div></dl>
+  <p style="margin-top:18px"><span class="ko">DriveMemo에는 회원 가입, 로그인, 사용 통계 수집, 광고가 없습니다. 동기화는 PC에 깔린 클라우드 앱(Google Drive, OneDrive, Dropbox 등)이 하고, DriveMemo는 그 폴더를 읽고 쓸 뿐입니다.</span><span class="en">DriveMemo has no accounts, sign-in, usage tracking or ads. Syncing is done by the cloud app on your PC (Google Drive, OneDrive, Dropbox and so on); DriveMemo simply reads and writes files in that folder.</span></p></div></section>
+<section class="block side" style="padding-inline:0"><h2><span class="ko">이 홈페이지</span><span class="en">This website</span></h2><div class="txt"><p><span class="ko">쿠키나 방문 통계 도구를 쓰지 않습니다. 고른 언어와 테마 색만 이 브라우저에 저장됩니다. GitHub Pages에서 제공되므로 접속 기록(IP 주소 등)은 GitHub의 <a href="https://docs.github.com/ko/site-policy/privacy-policies/github-general-privacy-statement">개인정보 처리방침</a>에 따라 처리될 수 있습니다. 다운로드 횟수는 GitHub가 세는 숫자이고, 누가 받았는지는 알 수 없습니다.</span><span class="en">It uses no cookies or analytics. Only your language and theme color are saved in this browser. The site runs on GitHub Pages, so access logs (such as IP addresses) may be processed under GitHub's <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. The download count comes from GitHub and does not identify anyone.</span></p></div></section>
+<section class="block" style="padding-inline:0"><h2><span class="ko">라이선스</span><span class="en">License</span></h2><div class="yn" style="margin-top:24px">
+  <div><b><span class="ko">됩니다</span><span class="en">You may</span></b><ul><li><span class="ko">개인도 회사도 무료로 쓰기 (업무에 써도 됩니다)</span><span class="en">Use it free at home and at work</span></li><li><span class="ko">받은 파일을 그대로 다른 사람에게 무료로 나눠 주기</span><span class="en">Share the unmodified files with others free of charge</span></li></ul></div>
+  <div class="no"><b><span class="ko">안 됩니다</span><span class="en">You may not</span></b><ul><li><span class="ko">판매하거나, 유료 프로그램·서비스에 끼워 넣거나, 돈을 받고 설치·배포해 주기</span><span class="en">Sell it, bundle it with paid software or services, or charge to install or distribute it</span></li><li><span class="ko">고친 파일을 배포하기</span><span class="en">Distribute modified copies</span></li></ul></div></div>
+  <p class="note2"><span class="ko">DriveMemo는 “있는 그대로” 제공되며, 사용에 따른 데이터 손실 등에 대해 보증하지 않습니다. 중요한 메모는 보조 백업 기능을 함께 쓰는 것을 권장합니다.</span><span class="en">DriveMemo is provided “as is”, without warranty of any kind, including against data loss. For important notes, use the secondary backup feature as well.</span></p></section>
+<section class="block side" style="padding-inline:0"><h2><span class="ko">함께 들어 있는 오픈 소스</span><span class="en">Open-source components</span></h2><div class="txt"><ul class="dots">
+  <li><b>PDFium</b> <span class="ko">(PDF 보기·인쇄, BSD-3-Clause, The PDFium Authors)과 그 안의 구성 요소:</span><span class="en">(PDF viewing and printing, BSD-3-Clause, The PDFium Authors) and the components it contains:</span> <a href="https://github.com/subisubi99/DriveMemo-releases/blob/main/PDFium-LICENSES.txt"><span class="ko">저작권 표시·라이선스 전문</span><span class="en">copyright notices and full licenses</span></a> <span class="ko">(0.52부터, 배포 zip에도 들어 있음)</span><span class="en">(from 0.52; also in the download zip)</span></li>
+  <li><b>Microsoft WebView2Loader</b> <span class="ko">(문서 보기, BSD-3-Clause)</span><span class="en">(document view, BSD-3-Clause)</span>, <b><span class="ko">SCOWL 영어 낱말 목록</span><span class="en">SCOWL English word list</span></b> <span class="ko">(맞춤법). 전문은 readme.txt 끝에 있습니다.</span><span class="en">(spelling). Full texts are at the end of readme.txt.</span></li>
+  <li><span class="ko">이 홈페이지의 글꼴:</span><span class="en">Font on this website:</span> <b>Pretendard</b> (<a href="font/LICENSE.txt">SIL Open Font License 1.1</a>)</li></ul></div></section>
+<section class="block side" style="padding-inline:0"><h2><span class="ko">상표</span><span class="en">Trademarks</span></h2><div class="txt"><p><span class="ko">Google Drive는 Google LLC, OneDrive는 Microsoft, Dropbox는 Dropbox, Inc., iCloud는 Apple Inc., Synology는 Synology Inc., MEGA는 Mega Limited, 네이버 MYBOX는 NAVER Corp.의 상표입니다. DriveMemo는 이 회사들과 관련이 없는 개인 제작 프로그램입니다.</span><span class="en">Google Drive is a trademark of Google LLC, OneDrive of Microsoft, Dropbox of Dropbox, Inc., iCloud of Apple Inc., Synology of Synology Inc., MEGA of Mega Limited and Naver MYBOX of NAVER Corp. DriveMemo is an independent program not affiliated with any of them.</span></p></div></section>
+</div></main>
 <footer><script>DM.footer()</script></footer>
 </body>
 </html>

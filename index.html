@@ -4,159 +4,167 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DriveMemo - 여러 PC에서 함께 쓰는 가벼운 메모장</title>
-<meta name="description" content="집 PC, 회사 PC, 노트북에서 같은 메모를 쓰는 가벼운 윈도우 메모장. 자동 저장, 구글 드라이브·원드라이브·드롭박스 등 동기화 폴더로 여러 PC 동기화, 설치·회원 가입 없음. md·json·html 보기, 파일 첨부.">
+<meta name="description" content="집 PC, 회사 PC, 노트북에서 같은 메모를 쓰는 가벼운 윈도우 메모장. 자동 저장, 구글 드라이브·원드라이브·드롭박스 등 동기화 폴더로 여러 PC 동기화, 설치·회원 가입 없음, 무료.">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="style.css">
 <script src="site.js"></script>
 </head>
 <body>
-<header><script>DM.header('index.html')</script></header>
-
-<main class="wrap">
-  <h1>DriveMemo</h1>
-  <p class="sub">
-    <span class="ko">집 PC, 회사 PC, 노트북에서 같은 메모를 쓰는 가벼운 윈도우 메모장</span>
-    <span class="en">A lightweight Windows notepad that keeps the same notes on your home PC, work PC and laptop</span>
-  </p>
-
-  <div class="intro">
-    <video src="images/intro.mp4" poster="images/main.png" autoplay muted loop playsinline aria-label="DriveMemo: 목록에서 메모를 끌어내 별도 창으로 띄우기"></video>
-    <div class="shots">
-      <figure><a href="images/view-html.webp"><img src="images/view-html.webp" alt="DriveMemo에서 HTML 리포트 보기" loading="lazy" width="2000" height="975"></a><figcaption><span class="ko">HTML 보기 — 차트·표가 그대로</span><span class="en">HTML view — charts and tables as designed</span></figcaption></figure>
-      <figure><a href="images/view-docx.webp"><img src="images/view-docx.webp" alt="DriveMemo에서 워드 문서 보기" loading="lazy" width="2000" height="975"></a><figcaption><span class="ko">워드(.docx) 보기 — 그림·표·서식</span><span class="en">Word (.docx) view — pictures, tables, formatting</span></figcaption></figure>
-      <figure><a href="images/view-xlsx.webp"><img src="images/view-xlsx.webp" alt="DriveMemo에서 엑셀 파일 보기" loading="lazy" width="2000" height="975"></a><figcaption><span class="ko">엑셀(.xlsx) 보기 — 시트·숫자 형식</span><span class="en">Excel (.xlsx) view — sheets and number formats</span></figcaption></figure>
-      <figure><a href="images/view-md.webp"><img src="images/view-md.webp" alt="DriveMemo에서 마크다운 보기" loading="lazy" width="2000" height="975"></a><figcaption><span class="ko">마크다운(.md) 보기 — 표·체크 목록</span><span class="en">Markdown (.md) view — tables and checklists</span></figcaption></figure>
+<div class="hero"><svg class="hill" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true"><path d="M0 190C220 60 420 90 640 170s360 20 520-70 220-60 280-20v480H0Z" fill="var(--e)" opacity=".28"/><path d="M0 320c200-120 420-90 640-10s480 60 800-120v370H0Z" fill="var(--a)" opacity=".2"/><path d="M0 450c300-110 620-60 900-10s400 0 540-60v180H0Z" fill="var(--a)" opacity=".38"/></svg><div class="in">
+  <header class="top"><script>DM.header('index.html')</script></header>
+  <div class="head" id="top"><h1><span class="ko">집과 회사에서 이어 쓰는 윈도우 메모장</span><span class="en">A Windows notepad that follows you from home to work</span></h1>
+    <div><p><span class="ko">적으면 저절로 저장되고, 다른 PC를 켜면 그 메모가 그대로 있습니다.</span><span class="en">Whatever you type is saved for you, and it is there when you turn on your other PC.</span></p>
+    <a class="btn" data-zip href="https://github.com/subisubi99/DriveMemo-releases/raw/main/DriveMemo-0.56.1.zip"><svg viewBox="0 0 24 24" stroke-width="2.4"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span class="ko">무료로 받기</span><span class="en">Download for free</span></a>
+    <p class="small"><span class="ko">설치, 회원 가입, 광고 없음. exe 하나, 7MB, 윈도우 10·11</span><span class="en">One 7 MB exe. No installer, no account, no ads. Windows 10 and 11</span></p></div></div>
+  <div class="pick" role="group" aria-label="테마 / Themes"><span><span class="ko">테마를 눌러 보세요</span><span class="en">Try a theme</span></span></div>
+  <div class="stage">
+    <div class="win">
+      <div class="bar"><span><span class="ko">파일</span><span class="en">File</span></span><span><span class="ko">보기</span><span class="en">View</span></span><span><span class="ko">설정</span><span class="en">Options</span></span><span><span class="ko">도움말</span><span class="en">Help</span></span><span><span class="ko">즐겨찾기</span><span class="en">Favorites</span></span><span><span class="ko">책갈피</span><span class="en">Bookmarks</span></span><b aria-hidden="true">─□×</b></div>
+      <div class="tools" aria-hidden="true"><span class="t on"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span class="t"><svg viewBox="0 0 24 24"><path d="M9 7 4 12l5 5M4 12h11a5 5 0 0 1 0 10h-2"/></svg></span><span class="t"><svg viewBox="0 0 24 24"><path d="m15 7 5 5-5 5M20 12H9a5 5 0 0 0 0 10h2"/></svg></span><span class="t"><b>가</b></span><span class="t"><svg viewBox="0 0 24 24"><rect x="4" y="8" width="12" height="12" rx="2"/><path d="M8 8V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2"/></svg></span><span class="ok"><span class="ko">동기화됨</span><span class="en">Synced</span></span></div>
+      <ul class="lp" id="lp"></ul><ul class="li" id="li"></ul>
+      <div class="ed"><h3><span class="ko">제주 여행 준비</span><span class="en">Trip to Jeju</span></h3><span class="ko">금요일 아침 비행기,</span><span class="en">Friday morning flight, </span><mark><span class="ko">7시까지 공항</span><span class="en">at the airport by 7</span></mark>
+        <button class="ck" role="checkbox" aria-checked="true"><span class="ko">숙소 예약 확인</span><span class="en">Check the hotel booking</span></button><button class="ck" role="checkbox" aria-checked="true"><span class="ko">렌터카 보험</span><span class="en">Rental car insurance</span></button><button class="ck" role="checkbox" aria-checked="false"><span class="ko">충전기와 보조 배터리</span><span class="en">Charger and power bank</span></button><button class="ck" role="checkbox" aria-checked="false"><span class="ko">비 올 때 갈 곳 찾기</span><span class="en">Find places for a rainy day</span></button></div>
     </div>
-    <ul class="feat">
-      <li class="ko">저장 버튼 없이 자동 저장</li>
-      <li class="en">Saves automatically — no save button</li>
-      <li class="ko">구글 드라이브·원드라이브·드롭박스 등으로 여러 PC 동기화 (+ NAS 보조 백업)</li>
-      <li class="en">Syncs across PCs through Google Drive, OneDrive, Dropbox and more (+ NAS secondary backup)</li>
-      <li class="ko">설치·회원 가입 없음, exe 하나</li>
-      <li class="en">No installer, no account — a single exe</li>
-      <li class="ko">한/영 실수도 찾아 주는 전체 검색</li>
-      <li class="en">Full-text search that even catches Korean/English keyboard mix-ups</li>
-      <li class="ko">메모를 별도 창으로 띄우기</li>
-      <li class="en">Pop notes out into their own windows</li>
-      <li class="ko">폴더(폴더 안 폴더 4단계까지)·즐겨찾기로 정리</li>
-      <li class="en">Organize with folders (nested up to 4 levels) and favorites</li>
-      <li class="ko"><b>어디서나 빠른 메모</b> — 다른 프로그램을 쓰다가도 Win+Alt+N 한 번에 새 메모 창</li>
-      <li class="en"><b>Quick note anywhere</b> — press Win+Alt+N in any program for a new note window</li>
-      <li class="ko"><b>빠른 이동</b> (Ctrl+P) — 제목 몇 글자로 메모를 찾아 바로 열기</li>
-      <li class="en"><b>Quick switch</b> (Ctrl+P) — type a few letters of a title and jump to the note</li>
-      <li class="ko">체크리스트 — 줄 앞에 [ ]를 쓰면 네모 칸, 눌러서 체크, 엔터로 다음 항목</li>
-      <li class="en">Checklists — start a line with [ ] for a box you can tick; Enter starts the next item</li>
-      <li class="ko"><b>편하게 고치는 편집</b> — 줄 옮기기·복제·정렬, 여러 줄을 고르면 뜨는 단추 줄 (<a href="#edit">아래 참고</a>)</li>
-      <li class="en"><b>Easy editing</b> — move, duplicate and sort lines, plus a button bar for selected lines (<a href="#edit">see below</a>)</li>
-      <li class="ko">서식 — 굵게·형광펜·제목을 바로 모양으로 (메모는 평범한 txt 그대로)</li>
-      <li class="en">Formatting — bold, highlight and headings shown as you type (notes stay plain .txt)</li>
-      <li class="ko">변경 기록·휴지통으로 언제든 되돌리기</li>
-      <li class="en">Version history and trash — undo any mistake</li>
-      <li class="ko">여러 메모 합치기, 일반 txt 파일도 편집</li>
-      <li class="en">Merge notes, and edit plain .txt files too</li>
-      <li class="ko"><b>파일 보기</b> — PDF·워드·엑셀·한글(hwpx)·파워포인트·그림·CSV·md·html을 앱 안에서 바로 (<a href="#view">아래 참고</a>)</li>
-      <li class="en"><b>File viewer</b> — open PDF, Word, Excel, Hangul (hwpx), PowerPoint, images, CSV, md and html right in the app (<a href="#view">see below</a>)</li>
-      <li class="ko">책갈피 — 메모·PDF·문서 어디서나, 이름을 붙이고 목록에서 자동으로 묶어 보기</li>
-      <li class="en">Bookmarks — in notes, PDFs and documents alike; name them and browse them in an auto-grouped list</li>
-      <li class="ko"><b>파일 첨부</b> — pdf·그림 등을 메모에 끌어다 놓거나 Ctrl+V로 첨부, 다른 PC에서도 보임 (그림은 앱 안에서 크게 보기)</li>
-      <li class="en"><b>File attachments</b> — drop PDFs, images and more onto a note or paste with Ctrl+V; they show up on your other PCs too (view images right in the app)</li>
-      <li class="ko">테마 13가지 (밝게·어둡게·회색·색 테마 10개, 랜덤·자동 변경도), 한국어 / English</li>
-      <li class="en">13 themes (light, dark, gray and 10 color themes, plus random and auto-change), Korean / English</li>
-      <li class="ko">가볍고 빠름 (exe 하나 7MB 정도 — PDF 엔진 포함, 긴 메모도 바로 열고 부드럽게 스크롤)</li>
-      <li class="en">Small and fast (a single exe of about 7 MB, PDF engine included; even long notes open instantly and scroll smoothly)</li>
-      <li><a href="help.html"><span class="ko">더 보기…</span><span class="en">More…</span></a></li>
-    </ul>
+    <div class="pop"><div><span><span class="ko">장보기</span><span class="en">Groceries</span></span><span aria-hidden="true">×</span></div><p><span class="ko">우유, 달걀, 대파</span><span class="en">Milk, eggs, leeks</span><br><mark><span class="ko">두부 두 모</span><span class="en">Two packs of tofu</span></mark><br><span class="ko">커피 원두</span><span class="en">Coffee beans</span></p></div>
   </div>
+</div></div>
 
-  <h2>DriveMemo <span data-ver>0.9.53</span> <span class="ko">다운로드</span><span class="en">download</span></h2>
-  <div class="dl">
-    <a class="btn main" data-zip href="https://github.com/subisubi99/DriveMemo-releases/raw/main/DriveMemo-0.9.53.zip">
-      <span class="ko">다운로드</span><span class="en">Download</span>
-      <small><span data-zipname>DriveMemo-0.9.53.zip</span> · Windows 10 / 11</small>
-    </a>
-    <a class="btn" href="download.html">
-      <span class="ko">다른 다운로드 · 변경 내역</span><span class="en">Other downloads · Changelog</span>
-      <small>&nbsp;</small>
-    </a>
-  </div>
-  <p class="sub count" data-count hidden></p>
-  <p class="sub"><span class="ko">안드로이드판 준비 중 (테스트 빌드 완료)</span><span class="en">Android version in progress (test build done)</span></p>
+<section><div class="in">
+  <h2><span class="ko">집에서 쓰던 메모가 회사 PC에도</span><span class="en">The note from home, on your work PC</span></h2>
+  <p class="lead"><span class="ko">메모는 평범한 txt 파일로 내 클라우드 폴더에 저장됩니다. 두 PC에 같은 클라우드 앱만 있으면 몇 초 안에 옮겨집니다.</span><span class="en">Notes are plain .txt files in your own cloud folder. With the same cloud app on both PCs, changes arrive within seconds.</span></p>
+  <div class="sync"><div class="pc"><small><span class="ko">집 데스크탑</span><span class="en">Home desktop</span></small><div class="note"><b><span class="ko">주간 회의</span><span class="en">Weekly meeting</span></b><span class="ko">목요일 3시로 바뀜</span><span class="en">Moved to Thursday, 3 pm</span><br><span class="typed"><span class="ko">자료는 내가 준비하기</span><span class="en">I will bring the slides</span></span></div></div>
+    <div class="mid"><svg viewBox="0 0 48 40"><path d="M5 34V9a3 3 0 0 1 3-3h10l5 5h17a3 3 0 0 1 3 3v20a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3Z"/><path d="M15 24h17m-5-5 5 5-5 5"/></svg><span class="ko">내 폴더</span><span class="en">Your folder</span></div>
+    <div class="pc"><small><span class="ko">회사 노트북</span><span class="en">Work laptop</span></small><div class="note"><b><span class="ko">주간 회의</span><span class="en">Weekly meeting</span></b><span class="ko">목요일 3시로 바뀜</span><span class="en">Moved to Thursday, 3 pm</span><br><span class="typed r"><span class="ko">자료는 내가 준비하기</span><span class="en">I will bring the slides</span></span></div></div></div>
+  <ul class="clouds"><li><span class="ko">구글 드라이브</span><span class="en">Google Drive</span></li><li><span class="ko">원드라이브</span><span class="en">OneDrive</span></li><li><span class="ko">드롭박스</span><span class="en">Dropbox</span></li><li>iCloud</li><li>MYBOX</li><li>MEGA</li><li><span class="ko">시놀로지</span><span class="en">Synology</span></li><li><span class="ko">NAS나 외장 하드에 한 벌 더 백업</span><span class="en">plus an extra copy on a NAS or external drive</span></li></ul>
+</div></section>
 
-  <h2><span class="ko">이런 분께 추천합니다</span><span class="en">Who is it for?</span></h2>
-  <ul class="ko">
-    <li>집과 회사에서 같은 메모를 보고 고치고 싶은 분</li>
-    <li>메모장에 적어 두고 저장을 깜빡해서 날려 본 분</li>
-    <li>메모 앱은 무겁고, 윈도우 메모장은 너무 단순하다고 느끼는 분</li>
+<section class="edit" id="edit" style="padding-top:0"><div class="in">
+  <h2><span class="ko">손이 덜 가는 편집</span><span class="en">Editing with fewer steps</span></h2>
+  <p class="lead"><span class="ko">메모장처럼 바로 쓰면 됩니다. 번거로운 일은 DriveMemo가 거듭니다. 아래 회색 칸에서 직접 해 보세요.</span><span class="en">Just type, like in any notepad, and DriveMemo takes care of the fiddly parts. Try it yourself in the gray cards below.</span></p>
+  <div class="pan p1" style="margin-top:36px"><div class="bit"><h4><span class="ko">주간 회의</span><span class="en">Weekly meeting</span></h4><span class="ko">목요일 3시, <mark>2층 회의실</mark></span><span class="en">Thursday 3 pm, <mark>room 2</mark></span><div class="sel"><span style="display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;border:2px solid var(--d);vertical-align:-3px;margin-right:10px;"></span><span class="ko">자료 준비하기</span><span class="en">Prepare the slides</span></div><div class="sel"><span style="display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;border:2px solid var(--d);vertical-align:-3px;margin-right:10px;"></span><span class="ko">참석자 확인</span><span class="en">Check who is coming</span></div><div class="sel"><span style="display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;border:2px solid var(--d);vertical-align:-3px;margin-right:10px;"></span><span class="ko">다과 주문</span><span class="en">Order snacks</span></div>
+    <div class="sb" aria-hidden="true"><span><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 5-6"/></svg></span><span>1.</span><span><svg viewBox="0 0 24 24"><path d="M7 4v15m-3-3 3 3 3-3M13 6h7M13 12h5M13 18h3"/></svg></span><span><b><span class="ko">가</span><span class="en">B</span></b></span><span style="color:var(--a)">A</span></div></div>
+    <div class="say"><h3><span class="ko">여러 줄을 고르면 단추가 옆에 뜹니다</span><span class="en">Select a few lines and the buttons come to you</span></h3><p><span class="ko">체크 칸 넣기, 번호 매기기, 정렬, 굵게를 한 번에. 메뉴까지 갈 일이 없습니다.</span><span class="en">Checkboxes, numbering, sorting and bold in one click, with no trip to the menu.</span></p></div></div>
+  <div class="cuts"><div class="cut w"><div class="bit"><h4><span class="ko">회의록</span><span class="en">Minutes</span></h4><div id="so"></div><input id="sq" value="/" autocomplete="off" spellcheck="false" aria-label="/ 넣기 / Insert"><div id="sm" class="sm"></div></div><div><h3><span class="ko">/ 하나로 무엇이든 넣기</span><span class="en">Type / to insert anything</span></h3><p><span class="ko">줄 앞에서 /를 치면 넣을 것이 뜹니다. ‘/표’처럼 이어 쳐도 됩니다.</span><span class="en">Type / at the start of a line and pick from the list, or keep typing: “/table”.</span></p></div></div><div class="cut n"><div class="bit"><span class="ko"><label for="sw">담당:</label></span><span class="en"><label for="sw">Contact:</label></span> <input id="sw" value="민지" size="8" autocomplete="off" spellcheck="false"><br><span class="ko"><mark class="sw"></mark> 님께 견적 보내기<br>금요일에 <mark class="sw"></mark> 님과 점심</span><span class="en">Send the quote to <mark class="sw"></mark><br>Lunch with <mark class="sw"></mark> on Friday</span></div><div><h3><span class="ko">같은 글은 한꺼번에</span><span class="en">Change every copy at once</span></h3><p><span class="ko">같은 글을 여러 곳 골라 치면 모두 함께 바뀝니다. 이름을 고쳐 보세요.</span><span class="en">Select the same word everywhere and type once. Try changing the name.</span></p><kbd>Alt + J</kbd></div></div><div class="cut n"><div class="bit"><ol id="nl"></ol></div><div><h3><span class="ko">줄을 끌면 번호가 따라옵니다</span><span class="en">Drag a line, the numbers follow</span></h3><p><span class="ko">순서를 바꾸면 번호를 저절로 다시 매깁니다. 줄을 끌어 보세요.</span><span class="en">Reorder the list and it renumbers itself. Drag a line to try it.</span></p><kbd>Alt + ↑ ↓</kbd></div></div><div class="cut w"><div class="bit"><label for="hq"><span class="ko">dhsmf 뒤에 띄어쓰기를 쳐 보세요</span><span class="en">Press space after “dhsmf”</span></label><input id="hq" value="dhsmf" autocomplete="off" autocapitalize="off" spellcheck="false"></div><div><h3><span class="ko">한/영을 잘못 쳐도 바로 고칩니다</span><span class="en">Wrong keyboard layout, fixed as you type</span></h3><p><span class="ko">영어 자판으로 친 한글, 한글 자판으로 친 영어를 알아보고 바꿉니다. 아니다 싶으면 Backspace 한 번.</span><span class="en">Korean typed on the English layout (and the other way round) is corrected on the spot. Not what you meant? Press Backspace once.</span></p></div></div></div>
+  <div class="pan p3"><div class="bit" id="fmt"><div class="v"><h4><span class="ko">여름 휴가</span><span class="en">Summer holiday</span></h4><span class="ko"><b>8월 3일</b> 출발, <mark>여권 챙기기</mark><br>숙소는 <span class="rd">아직 예약 안 함</span><blockquote>비 오면 박물관</blockquote></span><span class="en">Leaving <b>August 3</b>, <mark>bring passports</mark><br>Hotel <span class="rd">not booked yet</span><blockquote>If it rains, the museum</blockquote></span></div><pre class="x"><span class="ko"># 여름 휴가
+**8월 3일** 출발, ==여권 챙기기==
+숙소는 {red}아직 예약 안 함{/}
+&gt; 비 오면 박물관</span><span class="en"># Summer holiday
+Leaving **August 3**, ==bring passports==
+Hotel {red}not booked yet{/}
+&gt; If it rains, the museum</span></pre></div><div class="say"><h3><span class="ko">꾸며도 파일은 그냥 txt</span><span class="en">Formatted here, plain .txt on disk</span></h3><p><span class="ko">제목, 굵게, 형광펜, 글자 색이 쓰는 자리에서 바로 보입니다. 파일은 다른 메모장에서도 열립니다.</span><span class="en">Headings, bold, highlights and text colors show right where you type. The file still opens in any other notepad.</span></p><button class="btn" id="rawb" type="button"><span class="ko">저장된 txt로 보기</span><span class="en">Show the saved .txt</span></button></div></div>
+  <div class="pan p2"><div class="say"><h3><span class="ko">할 일이 저절로 모입니다</span><span class="en">Your to-dos gather by themselves</span></h3><p><span class="ko">안 끝난 체크 칸이 있는 메모는 왼쪽 칸의 ‘할 일’에 알아서 모입니다. 오늘 고친 메모, 첨부 있는 메모도 한 번에 봅니다. (0.58부터)</span><span class="en">Any note with an unticked box shows up under To-do in the left pane. Notes edited today and notes with attachments are one click away too. (From 0.58)</span></p></div>
+    <div class="bit ga"><ul><li><span class="ko">모든 메모</span><span class="en">All notes</span><span>24</span></li><li><span class="ko">오늘</span><span class="en">Today</span><span>3</span></li><li class="on"><span class="ko">할 일</span><span class="en">To-do</span><span>5</span></li><li><span class="ko">첨부</span><span class="en">Files</span><span>7</span></li></ul><ul><li><b><span class="ko">주간 회의</span><span class="en">Weekly meeting</span></b><span><span class="ko">자료 준비하기 외 2개</span><span class="en">Prepare the slides, 2 more</span></span></li><li><b><span class="ko">제주 여행 준비</span><span class="en">Trip to Jeju</span></b><span><span class="ko">충전기와 보조 배터리 외 1개</span><span class="en">Charger and power bank, 1 more</span></span></li><li><b><span class="ko">이사 준비</span><span class="en">Moving house</span></b><span><span class="ko">주소 변경 신고</span><span class="en">Register the new address</span></span></li><li><b><span class="ko">장보기</span><span class="en">Groceries</span></b><span><span class="ko">커피 원두</span><span class="en">Coffee beans</span></span></li><li><b><span class="ko">독서 모임</span><span class="en">Book club</span></b><span><span class="ko">3장까지 읽기</span><span class="en">Read to chapter 3</span></span></li></ul></div></div>
+  <ul class="rows" id="rows"></ul>
+</div></section>
+
+<section style="padding-top:0"><div class="in"><h2><span class="ko">자주 보는 메모는 바탕화면에</span><span class="en">Keep the notes you need on your desktop</span></h2>
+  <p class="lead"><span class="ko">목록에서 끌어내면 작은 창이 되고, 압정을 누르면 다른 창 위에 계속 떠 있습니다. 여기서도 끌어 보세요.</span><span class="en">Drag a note out of the list and it becomes a small window. Pin it and it stays above everything else. Try dragging one here.</span></p>
+  <div class="desk" id="desk"><svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="930" cy="130" r="58" fill="var(--e)" opacity=".85"/><path d="M0 330C180 220 330 250 470 320s260 40 400-50 250-40 330 10v240H0Z" fill="var(--c)"/><path d="M0 420c160-90 320-70 480-10s330 60 720-90v200H0Z" fill="var(--a)" opacity=".42"/><path d="M0 480c260-70 520-40 760 0s330 10 440-30v70H0Z" fill="var(--a)" opacity=".75"/></svg></div>
+  <div class="dbar"><button class="btn" id="arr" type="button"><span class="ko">나란히 정렬</span><span class="en">Line them up</span></button><span><span class="ko">프로그램에서는</span><span class="en">In the app, press</span> <kbd>Ctrl + Alt + A</kbd></span></div>
+</div></section>
+
+<section class="files"><div class="in">
+  <h2><span class="ko">문서도 메모장 안에서 바로 열립니다</span><span class="en">Open documents right in your notepad</span></h2>
+  <p class="lead"><span class="ko">파일을 끌어다 놓으면 끝. 보기만 하고 원본은 건드리지 않습니다.</span><span class="en">Drop a file in. It is view-only, so the original is never touched.</span></p>
+  <div class="tabs" role="tablist"></div>
+  <div class="dw" id="dw"><div class="dt"><span class="mn"><span class="ko">파일</span><span class="en">File</span></span><span class="mn"><span class="ko">보기</span><span class="en">View</span></span><span class="mn"><span class="ko">설정</span><span class="en">Options</span></span><b>DriveMemo 0.57 - <span id="dn"></span></b><i aria-hidden="true">─□×</i></div><ul id="dl"></ul><img id="shot" src="images/doc-docx.webp" width="1306" height="800" alt="DriveMemo: 워드 / Word"></div>
+  <p class="also"><span class="ko">PDF, 한글(hwpx), 파워포인트, CSV, 그림도 됩니다. PDF는 글자 복사, 찾기, 책갈피까지.</span><span class="en">PDF, Hangul (hwpx), PowerPoint, CSV and images work too. In PDFs you can copy text, search and add bookmarks.</span></p>
+</div></section>
+
+<section><div class="in two">
+  <div><h2><span class="ko">한/영 키를 깜빡해도 찾아 줍니다</span><span class="en">Search that forgives the wrong keyboard</span></h2><p class="lead"><span class="ko">영어 자판인 채로 ‘여행’을 치면 dugod이 됩니다. DriveMemo는 그대로 알아듣습니다. 초성만 쳐도 됩니다.</span><span class="en">Type a Korean word with the English layout on and 여행 (trip) comes out as “dugod”. DriveMemo still finds it.</span></p></div>
+  <div class="try"><label for="q"><span class="ko">직접 쳐 보세요</span><span class="en">Try it here</span></label><input id="q" value="dugod" autocomplete="off" spellcheck="false"><div class="res" id="res" aria-live="polite"></div></div>
+</div></section>
+
+<section class="safe"><div class="in">
+  <h2><span class="ko">메모는 내 PC와 내 폴더에만</span><span class="en">Your notes stay on your PC and in your folder</span></h2>
+  <ul>
+    <li><svg viewBox="0 0 24 24"><path d="M4 5h16v10H4zM9 20h6M12 15v5M4 20 20 4"/></svg><b><span class="ko">DriveMemo 서버가 없습니다</span><span class="en">There is no DriveMemo server</span></b><p><span class="ko">인터넷에 접속하는 건 업데이트 확인과 의견 보내기, 두 가지뿐입니다.</span><span class="en">It goes online for two things only: checking for updates and sending feedback.</span></p></li>
+    <li><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5M12 8v4.5l3 2"/></svg><b><span class="ko">지워도 되돌립니다</span><span class="en">Deleted is not gone</span></b><p><span class="ko">변경 기록과 휴지통, 보조 백업의 예전 판에서 다시 꺼낼 수 있습니다.</span><span class="en">Get things back from the version history, the Trash, or earlier versions in your backup.</span></p></li>
+    <li><svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h5"/></svg><b><span class="ko">어디서나 열리는 txt</span><span class="en">Plain .txt opens anywhere</span></b><p><span class="ko">프로그램을 그만 써도 메모는 평범한 텍스트 파일로 남습니다.</span><span class="en">Stop using the app and your notes are still ordinary text files.</span></p></li>
   </ul>
-  <ul class="en">
-    <li>You want to read and edit the same notes at home and at work</li>
-    <li>You've lost text in Notepad because you forgot to save</li>
-    <li>Note-taking apps feel heavy, but Windows Notepad feels too bare</li>
-  </ul>
+</div></section>
 
-  <h2><span class="ko">어떻게 동기화되나요?</span><span class="en">How does syncing work?</span></h2>
-  <p class="ko">
-    메모를 동기화 폴더(구글 드라이브·원드라이브·드롭박스·iCloud·시놀로지·MEGA·네이버 MYBOX 중 하나)에 평범한 텍스트 파일로 저장합니다.
-    각 PC에 그 클라우드 앱이 깔려 있으면, 다른 PC에서 고친 메모가 몇 초 안에 반영됩니다.
-    NAS·외장 하드나 다른 클라우드를 보조 백업으로 정해 두면 한 벌 더 복사해 둡니다.
-    별도 서버나 회원 가입은 없고, 메모는 내 PC와 내가 고른 폴더에만 있습니다.
-  </p>
-  <p class="en">
-    Notes are saved as plain text files in a sync folder (Google Drive, OneDrive, Dropbox, iCloud, Synology, MEGA or Naver MYBOX).
-    With that cloud app on each PC, a change made on one PC shows up on the others within seconds.
-    Set a NAS, external drive or another cloud as a secondary backup to keep an extra copy.
-    There is no server and no sign-up — your notes live only on your PC and in the folders you choose.
-  </p>
-
-  <h2 id="edit"><span class="ko">편하게 고치는 편집</span><span class="en">Easy editing</span></h2>
-  <ul class="ko">
-    <li><b>목록·체크리스트</b> — 엔터로 다음 항목이 저절로 (<code>[ ]</code> · <code>-</code> · <code>1.</code> · <code>&gt;</code>), Tab / Shift+Tab으로 하위 항목, 표시 바로 뒤 Backspace로 표시만 한 번에 지우기, 체크한 줄은 흐리게·취소선</li>
-    <li><b>줄 다루기</b> — Alt+↑↓ 옮기기 · Ctrl+D 복제 · Ctrl+Shift+K 지우기 · Ctrl+J 합치기, 아무것도 안 고르고 Ctrl+C·Ctrl+X = 줄 전체, Home = 글이 시작하는 곳으로</li>
-    <li><b>정렬</b> — 고른 줄을 가나다·ABC순, 거꾸로, 체크 안 한 것 먼저, 겹치는 줄 지우기 (숫자는 크기대로, 번호 목록은 번호를 다시 매김)</li>
-    <li><b>선택 단추 줄</b> — 여러 줄을 고르면 근처에 단추가 떠서 체크 칸·정렬·들여쓰기·굵게를 한 번에 (띄울 단추는 14가지 중에서 골라 씀)</li>
-    <li><b>서식</b> — 굵게·기울임·밑줄·취소선·형광펜·제목·글 크기. 메모는 평범한 txt 그대로이고, 다른 앱에서도 마크다운으로 읽힘</li>
-  </ul>
-  <ul class="en">
-    <li><b>Lists and checklists</b> — Enter starts the next item by itself (<code>[ ]</code> · <code>-</code> · <code>1.</code> · <code>&gt;</code>), Tab / Shift+Tab make sub-items, Backspace right after a mark removes just the mark, and checked lines are dimmed or struck through</li>
-    <li><b>Working with lines</b> — Alt+↑↓ move · Ctrl+D duplicate · Ctrl+Shift+K delete · Ctrl+J join; with nothing selected Ctrl+C / Ctrl+X take the whole line; Home jumps to where the text starts</li>
-    <li><b>Sort</b> — selected lines A to Z, Z to A, unchecked first, or remove duplicates (numbers sort by value, numbered lists are renumbered)</li>
-    <li><b>Selection buttons</b> — select several lines and buttons appear nearby for checkboxes, sorting, indenting and bold at once (pick which of 14 buttons to show)</li>
-    <li><b>Formatting</b> — bold, italic, underline, strikethrough, highlight, headings and text size. Notes stay plain .txt and read as Markdown in other apps</li>
-  </ul>
-  <p class="ko">모두 Ctrl+Z 한 번에 되돌릴 수 있고, 단축키를 몰라도 편집창 오른쪽 클릭 메뉴에 다 있습니다.</p>
-  <p class="en">Everything undoes with a single Ctrl+Z, and it's all in the editor's right-click menu if you don't know the shortcuts.</p>
-
-  <h2 id="view"><span class="ko">앱 안에서 바로 보는 파일</span><span class="en">Files you can view right in the app</span></h2>
-  <ul class="ko">
-    <li><b>PDF</b> — DriveMemo 자체 뷰어: 쪽 이동, 보던 쪽부터 이어 보기, 이름 붙인 책갈피, 글자 골라 복사, 찾기, 링크·목차, 확대, 인쇄 (다른 PDF 프로그램 없이도). 한 번 연 PDF는 메인 검색에도 걸림</li>
-    <li><b>워드 (.docx)</b> — 제목·목록·표·그림·각주까지 문서 모양 그대로</li>
-    <li><b>엑셀 (.xlsx)</b> — 시트마다 표로, 숫자·날짜 형식과 병합 칸은 엑셀에서 보던 대로</li>
-    <li><b>한글 (.hwpx)</b> — 글·표·그림·번호·각주 (예전 .hwp는 한컴 프로그램으로)</li>
-    <li><b>파워포인트 (.pptx)</b> — 슬라이드마다 글·표·그림·발표자 메모를 읽기 쉽게, 오피스가 있으면 원래 모양으로도</li>
-    <li><b>CSV·TSV</b> — 표로 (머리 줄 고정, 한국어 엑셀이 저장한 CSV도)</li>
-    <li><b>그림</b> — 창에 맞춰 보기, 확대, 끌어서 옮기기</li>
-    <li><b>md·json·html</b> — 정리된 모양으로 (Ctrl+E로 원문 편집). 스크립트로 차트를 그리는 HTML은 그 문서만 허용해서 볼 수 있음</li>
-  </ul>
-  <ul class="en">
-    <li><b>PDF</b> — DriveMemo's own viewer: go to a page, pick up where you left off, named bookmarks, select and copy text, find, links and contents, zoom, print (no other PDF app needed). PDFs you've opened show up in the main search too</li>
-    <li><b>Word (.docx)</b> — headings, lists, tables, pictures and footnotes as in the document</li>
-    <li><b>Excel (.xlsx)</b> — every sheet as a table, with number/date formats and merged cells as Excel shows them</li>
-    <li><b>Hangul (.hwpx)</b> — text, tables, pictures, numbering and footnotes (open old .hwp files in Hancom)</li>
-    <li><b>PowerPoint (.pptx)</b> — each slide's text, tables, pictures and speaker notes, easy to read; with Office installed, also in its original look</li>
-    <li><b>CSV / TSV</b> — as a table (header row stays on top; CSV saved by Korean Excel works too)</li>
-    <li><b>Images</b> — fit to the window, zoom, drag to move</li>
-    <li><b>md, json, html</b> — nicely formatted (Ctrl+E to edit the source). HTML that draws charts with scripts can be allowed per document</li>
-  </ul>
-  <p class="ko">파일을 끌어다 놓으면 편집창 자리에 바로 열립니다. 보기만 하고 원본 파일은 바꾸지 않으며, 매크로는 실행하지 않고 인터넷에서 아무것도 불러오지 않습니다. 고치려면 워드·엑셀·한글·파워포인트 등 연결 프로그램으로 여세요. 한 번 연 PDF·문서는 안의 글도 메인 검색에 걸리고, 찾은 곳이 보기 안에 칠해집니다. 메모는 PDF·Word·Excel·PowerPoint로 저장할 수도 있습니다.</p>
-  <p class="en">Drop a file in and it opens in place of the editor. It's view-only — the original file is never changed, macros never run, and nothing is loaded from the internet. To edit, open it in its app (Word, Excel, Hangul, PowerPoint, …). Text inside PDFs and documents you've opened also shows up in the main search, with matches highlighted in the view. Notes can also be saved as PDF, Word, Excel or PowerPoint.</p>
-
-  <h2><span class="ko">검색</span><span class="en">Search</span></h2>
-  <p class="ko">한/영 전환을 깜빡하고 쳐도 찾아 줍니다. (<code>dugod</code> → <code>여행</code>)</p>
-  <p class="en">Search every note at once — it even finds Korean words typed with the English keyboard layout (<code>dugod</code> → <code>여행</code>). Jump between matches with Enter / Shift+Enter.</p>
-  <img src="images/search.jpg" alt="">
-</main>
-
+<section class="get" id="get"><div class="in two">
+  <div><h2><span class="ko">무료로 받기</span><span class="en">Download for free</span></h2><p style="margin-top:12px"><span class="ko">개인도 회사도 무료입니다. 압축을 풀고 exe를 켜면 바로 시작됩니다.</span><span class="en">Free at home and at work. Unzip it, run the exe and start typing.</span></p></div>
+  <div><a class="btn" style="margin:0" data-zip href="https://github.com/subisubi99/DriveMemo-releases/raw/main/DriveMemo-0.56.1.zip"><svg viewBox="0 0 24 24" stroke-width="2.4"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span class="ko">DriveMemo 다운로드</span><span class="en">Download DriveMemo</span></a><br><a class="ln" href="download.html"><span class="ko">변경 내역과 지난 버전</span><span class="en">Changelog and older versions</span></a><a class="ln" href="help.html"><span class="ko">처음 쓰는 법</span><span class="en">Getting started</span></a><p class="count" data-count hidden></p></div>
+</div></section>
 <footer><script>DM.footer()</script></footer>
+<script>{
+const $=s=>document.querySelector(s);
+const L=(k,e)=>DM.isEn()?e:k,T=DM.themes;
+const mark=i=>document.querySelectorAll('.pick button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+$('.pick').insertAdjacentHTML('beforeend',T.map((t,i)=>`<button id="th${i}" type="button" title="${t[0]}" aria-label="${t[0]}"><i style="--x:${t[3]};--y:${t[8]}"></i></button>`).join(''));
+document.querySelectorAll('.pick button').forEach((b,i)=>b.onclick=()=>{DM.pickTheme(i);mark(i)});mark(DM.theme());
+const ic={all:'<path d="M4 8h12v12H4zM8 8V4h12v12h-4"/>',day:'<circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/>',todo:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 5-6"/>',clip:'<path d="M8 12V7a4 4 0 0 1 8 0v9a3 3 0 0 1-6 0V8"/>'};
+document.querySelectorAll('.ck').forEach(b=>b.onclick=()=>b.setAttribute('aria-checked',b.getAttribute('aria-checked')!=='true'));
+const F=[[["워드","Word"],'docx'],[["엑셀","Excel"],'xlsx'],[['HTML','HTML'],'html'],[["마크다운","Markdown"],'md']];
+$('.tabs').innerHTML=F.map((f,i)=>`<button id="tb${i}" role="tab" type="button" aria-selected="${!i}">${DM.t(...f[0])}</button>`).join('');
+const FN=[[["제주 여행 계획.docx","Jeju trip plan.docx"],["표와 그림이 든 일정","Schedule with a table and a picture"],'#e3dbf0','#ece7f4','#f4f0fa','#2f2840','#6a6080'],[["카페 매출 정리.xlsx","Cafe sales.xlsx"],["월별 매출, 메뉴별, 재고","Monthly sales, menu, stock"],'#d3e2cd','#e2ebdc','#eaf3e7','#1c2a20','#526759'],[["독서 기록 리포트.html","Reading report.html"],["그래프가 든 웹 문서","Web page with charts"],'#e8d18e','#f1e1a9','#f8ecc5','#3a2e10','#6d5a2a'],[["회의 메모.md","Meeting notes.md"],["표와 할 일이 든 마크다운","Markdown with a table and tasks"],'#f4dee5','#f9eaef','#fcf2f6','#3a2a30','#7b606a']];
+let fi=0;
+const file=i=>{fi=i;const w=$('#dw');['--c','--b','--e','--f','--d'].forEach((k,j)=>w.style.setProperty(k,FN[i][j+2]));$('#shot').src=`images/doc-${F[i][1]}.webp`;$('#shot').alt='DriveMemo: '+F[i][0].join(' / ');$('#dn').textContent=L(...FN[i][0]);
+$('#dl').innerHTML=FN.map((f,j)=>`<li${j===i?' class="on"':''}><button type="button"><b>${L(...f[0])}</b><span>${L(...f[1])}</span></button></li>`).join('');document.querySelectorAll('#dl button').forEach((b,j)=>b.onclick=()=>file(j));document.querySelectorAll('.tabs button').forEach((x,j)=>x.setAttribute('aria-selected',i===j))};
+document.querySelectorAll('.tabs button').forEach((b,i)=>b.onclick=()=>file(i));
+// 한/영: 영어 자판 글자를 두벌식 한글로
+const C=[...'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'],V=[...'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'],J=['',...'ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ'];
+const M={};[...'rRseEfaqQtTdwWczxvg'].forEach((k,i)=>M[k]=C[i]);[...'koiOjpuP'].forEach((k,i)=>M[k]=V[i]);Object.assign(M,{h:'ㅗ',y:'ㅛ',n:'ㅜ',b:'ㅠ',m:'ㅡ',l:'ㅣ'});
+const W={'ㅗㅏ':'ㅘ','ㅗㅐ':'ㅙ','ㅗㅣ':'ㅚ','ㅜㅓ':'ㅝ','ㅜㅔ':'ㅞ','ㅜㅣ':'ㅟ','ㅡㅣ':'ㅢ'},X={'ㄱㅅ':'ㄳ','ㄴㅈ':'ㄵ','ㄴㅎ':'ㄶ','ㄹㄱ':'ㄺ','ㄹㅁ':'ㄻ','ㄹㅂ':'ㄼ','ㄹㅅ':'ㄽ','ㄹㅌ':'ㄾ','ㄹㅍ':'ㄿ','ㄹㅎ':'ㅀ','ㅂㅅ':'ㅄ'};
+const han=s=>{const q=[...s].map(c=>M[c]||M[c.toLowerCase()]||c),isV=c=>V.includes(c),isC=c=>C.includes(c);let o='',i=0;while(i<q.length){if(!isC(q[i])||!isV(q[i+1])){o+=q[i++];continue}const c=q[i];let v=q[i+1];i+=2;if(W[v+q[i]])v=W[v+q[i++]];let t='';if(isC(q[i])&&!isV(q[i+1])&&J.includes(q[i])){t=q[i++];if(X[t+q[i]]&&!isV(q[i+1]))t=X[t+q[i++]]}o+=String.fromCharCode(0xAC00+(C.indexOf(c)*21+V.indexOf(v))*28+J.indexOf(t))}return o};
+const cho=s=>[...s].map(c=>{const n=c.charCodeAt(0)-0xAC00;return n>=0&&n<11172?C[n/588|0]:c}).join('');
+const N=['제주 여행 준비','여행 가서 읽을 책','주간 회의 자료','장보기 목록: 우유, 달걀','김치찌개 끓이는 법','운동 기록 5km','도서관 반납 날짜','커피 원두 고르기'];
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const go=()=>{const s=$('#q').value.trim();if(!s){$('#res').innerHTML=`<p>${L('dugod, ghldml, zjvl 같은 글자를 넣어 보세요. ㅇㅎ처럼 초성도 됩니다.','Try dugod, ghldml or zjvl.')}</p>`;return}
+let k=s,hits=N.filter(n=>n.toLowerCase().includes(k.toLowerCase())),how='';
+if(!hits.length&&/[a-z]/i.test(s)){k=han(s);hits=N.filter(n=>n.includes(k));if(hits.length)how=L(`‘${esc(k)}’(으)로 바꿔 찾았습니다`,`Searched for ‘${esc(k)}’ instead`)}
+let at=n=>[n.toLowerCase().indexOf(k.toLowerCase()),k.length];
+if(!hits.length&&/^[ㄱ-ㅎ]{2,}$/.test(k)){hits=N.filter(n=>cho(n).includes(k));how=L('초성으로 찾았습니다','Found by initial consonants');at=n=>[cho(n).indexOf(k),k.length]}
+$('#res').innerHTML=hits.length?`<p>${how||L('찾은 메모','Notes found')}</p><ul>`+hits.slice(0,3).map(n=>{const [a,l]=at(n);return`<li>${esc(n.slice(0,a))}<mark>${esc(n.slice(a,a+l))}</mark>${esc(n.slice(a+l))}</li>`}).join('')+'</ul>':`<p>${L('예시 메모에는 없습니다. dugod, ghldml, ㅇㅎ를 넣어 보세요.','Not in the sample notes. Try dugod or ghldml.')}</p>`};
+$('#q').oninput=go;
+const tr=v=>Array.isArray(v)?L(...v):v;
+const draw=()=>{
+$('#lp').innerHTML=[['all',["모든 메모","All notes"],24],['day',["오늘 고친 메모","Edited today"],3],['todo',["할 일","To-do"],5],['clip',["첨부 있는 메모","With attachments"],7]].map((r0,i)=>{const r=r0.map(tr);return `<li${i?'':' class="on"'}><svg viewBox="0 0 24 24">${ic[r[0]]}</svg>${r[1]}<em>${r[2]}</em></li>`}).join('')+`<h4>${L('폴더','Folders')}</h4>`+[[["업무","Work"],'#2f7fe0',9],[["여행","Travel"],'#e2703a',4],[["요리","Cooking"],'#3c9a5f',6]].map(r0=>{const r=r0.map(tr);return `<li><span class="fo" style="--k:${r[1]}"></span>${r[0]}<em>${r[2]}</em></li>`}).join('');
+$('#li').innerHTML=[[["제주 여행 준비","Trip to Jeju"],["금요일 아침 비행기, 7시까지","Friday morning flight"],["방금","now"],'#e2703a',1],[["주간 회의","Weekly meeting"],["목요일 3시로 바뀜","Moved to Thursday, 3 pm"],["12분 전","12 min"],'#2f7fe0'],[["장보기","Groceries"],["우유, 달걀, 대파","Milk, eggs, leeks"],["1시간 전","1 hr"]],[["김치찌개","Kimchi stew"],["돼지고기 먼저 볶고 물은 자작하게","Fry the pork first"],["어제","yesterday"],'#3c9a5f'],[["읽을 책","Books to read"],["도서관에서 빌릴 것 세 권","Three from the library"],["어제","yesterday"]],[["운동 기록","Workout log"],["화요일 5km, 목요일 3km","Tue 5 km, Thu 3 km"],'12-19']].map(r0=>{const r=r0.map(tr);return `<li${r[4]?' class="on"':''} style="--k:${r[3]||'transparent'}"><b>${r[0]}</b><time>${r[2]}</time><p>${r[1]}</p></li>`}).join('');
+$('#rows').innerHTML=[[["어디서나 빠른 메모","Quick note anywhere"],["다른 프로그램을 쓰다가도 새 메모 창이 바로 뜹니다.","A new note window opens on top of whatever you are doing."],'Win + Alt + N'],[["긴 메모 접기","Fold long notes"],["제목 줄 아래를 접어 두고 필요한 곳만 펼칩니다.","Collapse everything under a heading and open only what you need."],'Ctrl + Shift + ['],[["제목 몇 글자로 이동","Jump by title"],["메모가 수백 개여도 바로 찾아 엽니다.","Finds and opens a note even among hundreds."],'Ctrl + P'],[["체크리스트와 번호","Checklists and numbers"],["엔터를 치면 다음 항목이, 순서를 바꾸면 번호가 저절로 맞춰집니다.","Enter starts the next item, and numbers fix themselves when you reorder."],["[ ] 쓰고 띄어쓰기","[ ] then space"]],[["오늘 날짜 넣기","Insert the date"],["정해 둔 모양으로 날짜와 시각이 들어갑니다.","Drops in the date and time in the format you chose."],'F5'],[["무엇이든 되돌리기","Undo anything"],["글은 물론 폴더 만들기와 색 바꾸기까지 되돌립니다.","Not just text: creating folders and changing colors too."],'Ctrl + Z']].map(r0=>{const r=r0.map(tr);return `<li><b>${r[0]}</b><span>${r[1]}</span><kbd>${r[2]}</kbd></li>`}).join('');
+go()};
+DM.onlang=()=>{draw();notes();file(fi);slash();who()};draw();file(0);
+// 편집 컷: / 넣기, 같은 글 함께, 번호 줄 끌기, 한/영, txt로 보기
+const SI=[["체크 칸","Checkbox","☐"],["큰 제목","Heading 1","H1"],["번호 목록","Numbered list","1."],["구분선","Divider","―"],["표","Table","▦"],["날짜·시각","Date / time","F5"]];
+const sq=$('#sq'),sm=$('#sm'),so=$('#so');let si=0,sh=[0];
+const two=n=>String(n).padStart(2,'0'),now=()=>{const d=new Date();return d.getFullYear()+'-'+two(d.getMonth()+1)+'-'+two(d.getDate())+' '+two(d.getHours())+':'+two(d.getMinutes())};
+const SB=[()=>`<div><i class="cb"></i>${L('할 일','Something to do')}</div>`,()=>`<h4>${L('큰 제목','Heading')}</h4>`,()=>`<div>1. ${L('첫째','First')}</div>`,()=>'<hr>',()=>`<table><tr><th>${L('제목','Header')}</th><th>${L('제목','Header')}</th></tr><tr><td>&nbsp;</td><td></td></tr></table>`,()=>`<div>${now()}</div>`];
+const slash=()=>{so.innerHTML=sh.map(i=>SB[i]()).join('');const v=sq.value;if(v[0]!=='/'){sm.innerHTML='';return}const k=v.slice(1).trim().toLowerCase();sh.f=SI.map((r,i)=>i).filter(i=>(SI[i][0]+' '+SI[i][1]).toLowerCase().includes(k));si=Math.max(0,Math.min(si,sh.f.length-1));sm.innerHTML=sh.f.map((i,j)=>`<button type="button" data-i="${i}"${j===si?' class="on"':''}><span>${SI[i][2]}</span>${L(SI[i][0],SI[i][1])}</button>`).join('')};
+const put1=i=>{sh.push(i);if(sh.length>2)sh.shift();sq.value='/';si=0;slash()};
+sq.oninput=()=>{si=0;slash()};sq.onkeydown=v=>{if(!sm.children.length||v.isComposing)return;if(v.key==='ArrowDown'||v.key==='ArrowUp'){v.preventDefault();si=(si+(v.key==='ArrowDown'?1:-1)+sh.f.length)%sh.f.length;slash()}else if(v.key==='Enter'&&sh.f.length){v.preventDefault();put1(sh.f[si])}};
+sm.onclick=v=>{const b=v.target.closest('button');if(b)put1(+b.dataset.i)};
+const sw=$('#sw'),swv=['민지','Kim'],who=()=>{if(swv.includes(sw.value))sw.value=L(...swv);same()},same=()=>document.querySelectorAll('.sw').forEach(e=>e.textContent=sw.value||'\u200b');sw.oninput=same;
+const NL=[["장소 예약","Book the room"],["자료 인쇄","Print the handouts"],["명찰 만들기","Make name tags"],["다과 주문","Order snacks"]],nl=$('#nl');let ord=[0,1,2,3];
+const nums=()=>nl.innerHTML=ord.map(i=>`<li tabindex="0" data-i="${i}"><span class="ko">${NL[i][0]}</span><span class="en">${NL[i][1]}</span></li>`).join('');nums();
+let dg=null;nl.onpointerdown=v=>{dg=v.target.closest('li');if(dg){nl.setPointerCapture(v.pointerId);dg.classList.add('dg')}};
+nl.onpointermove=v=>{if(!dg)return;for(const e of nl.children){if(e===dg)continue;const r=e.getBoundingClientRect(),m=r.top+r.height/2,before=dg.compareDocumentPosition(e)&2;if(before&&v.clientY<m){e.before(dg);break}if(!before&&v.clientY>m)e.after(dg)}};
+nl.onpointerup=nl.onpointercancel=()=>{if(dg)dg.classList.remove('dg');dg=null};
+nl.onkeydown=v=>{const e=v.target.closest('li');if(!e||!v.altKey)return;const t=v.key==='ArrowUp'?e.previousElementSibling:v.key==='ArrowDown'?e.nextElementSibling:null;if(!t)return;v.preventDefault();v.key==='ArrowUp'?t.before(e):t.after(e);e.focus()};
+const hq=$('#hq'),EN=new Set('work world today'.split(' '));let back=null;
+hq.onkeydown=v=>{if(v.key==='Backspace'&&back!==null){v.preventDefault();hq.value=back;back=null}};
+hq.oninput=()=>{back=null;const m=/([a-zA-Z]{2,}) $/.exec(hq.value);if(!m||EN.has(m[1].toLowerCase()))return;const k=han(m[1]);if(/^[가-힣]{2,}$/.test(k)){back=hq.value;hq.value=hq.value.slice(0,m.index)+k+' '}};
+const rawB=$('#rawb');rawB.onclick=()=>{const o=$('#fmt').classList.toggle('raw');rawB.innerHTML=o?DM.t('모양으로 보기','Show formatted'):DM.t('저장된 txt로 보기','Show the saved .txt')};
+slash();who();
+
+// 바탕화면: 끌어 옮기기·나란히 정렬
+const D=$('#desk'),PN=[[["장보기","Groceries"],["우유, 달걀, 대파<br><mark>두부 두 모</mark><br>커피 원두","Milk, eggs, leeks<br><mark>Two packs of tofu</mark><br>Coffee beans"],6,12],[["거래처 연락처","Contacts"],["A상사 02-000-0000<br>B물류 1588-0000","A Trading 02-000-0000<br>B Logistics 1588-0000"],37,44],[["오늘 할 일","Today"],["☑ 견적서 보내기<br>☐ 회의실 예약<br>☐ 치과 전화","☑ Send the quote<br>☐ Book a room<br>☐ Call the dentist"],64,14],[["비행기 표","Flight"],["금요일 08:30 김포<br><mark>7시까지 공항</mark>","Friday 08:30, Gimpo<br><mark>At the airport by 7</mark>"],12,58]];
+let zi=1,dw=1;
+const put=(e,x,y)=>{e.style.left=Math.max(0,Math.min(D.clientWidth-e.offsetWidth,x))+'px';e.style.top=Math.max(0,Math.min(D.clientHeight-e.offsetHeight,y))+'px'};
+PN.forEach(()=>{const e=document.createElement('div');e.className='pn';D.append(e);let p=null;
+e.onpointerdown=v=>{e.setPointerCapture(v.pointerId);e.classList.remove('go');e.style.zIndex=++zi;p=[v.clientX-e.offsetLeft,v.clientY-e.offsetTop]};
+e.onpointermove=v=>{if(p)put(e,v.clientX-p[0],v.clientY-p[1])};e.onpointerup=e.onpointercancel=()=>p=null});
+const pn=[...D.querySelectorAll('.pn')];
+const notes=()=>pn.forEach((e,i)=>e.innerHTML=`<div><span>${tr(PN[i][0])}</span><span aria-hidden="true">×</span></div><p>${tr(PN[i][1])}</p>`);
+notes();const init=()=>{pn.forEach((e,i)=>put(e,D.clientWidth*PN[i][2]/100,D.clientHeight*PN[i][3]/100));dw=D.clientWidth};
+const arrange=()=>{const w=pn[0].offsetWidth,g=8,n=Math.max(1,Math.min(4,Math.floor((D.clientWidth-g)/(w+g)))),h=Math.max(...pn.map(e=>e.offsetHeight)),rows=Math.ceil(4/n),x0=(D.clientWidth-n*w-(n-1)*g)/2,y0=(D.clientHeight-rows*h-(rows-1)*g)/2;pn.forEach((e,i)=>{e.classList.add('go');put(e,x0+(i%n)*(w+g),y0+(i/n|0)*(h+g))})};
+$('#arr').onclick=arrange;
+addEventListener('resize',()=>{const k=D.clientWidth/dw;dw=D.clientWidth;pn.forEach(e=>put(e,e.offsetLeft*k,e.offsetTop))});
+init();document.readyState==='complete'||addEventListener('load',init);
+
+}</script>
 <script>DM.latest()</script>
 </body>
 </html>

@@ -20,12 +20,31 @@ var DM = (function () {
   }
   setLang(getLang());
 
+  // 테마: 첫 화면에서 고른 색을 기억해 모든 페이지에 (이 브라우저에만)
+  // 이름, 바탕, 바탕 위 글자, 그리고 앱 테마의 실제 색(제목 줄·목록·편집창·글자·흐린 글자·강조)
+  var T=[['허니','#f0c94a','#2b2108','#ecd98f','#f1e1a9','#fbf5dc','#3a2e10','#6d5a2a','#8a6100','#fff'],
+  ['코랄','#ef8a6f','#35110a','#ecc5b8','#f2d2c7','#fcefea','#3d2420','#794c43','#c44e31','#fff'],
+  ['핑크','#f2a3bd','#3c1020','#f6e2e8','#f9eaef','#fff8fa','#3a2a30','#7b606a','#c23f6b','#fff'],
+  ['세이지','#9cc592','#10240f','#d7e5d2','#e1ecdc','#f4f9f1','#1c2a20','#526759','#2f8a50','#fff'],
+  ['밝게','#dedbd2','#222222','#efeeea','#f5f4f1','#ffffff','#222222','#6a6862','#2563d9','#fff'],
+  ['회색','#3a3d43','#f2f3f5','#27282c','#303236','#3f4349','#edeef0','#b5b9c0','#71a5ff','#0d1a33'],
+  ['미드나이트','#1b2a49','#e4ecfa','#0d1119','#141a26','#1f2a3d','#dce3ee','#8d9ab0','#6ea8fe','#0a1428']];
+  var K=['--g','--gi','--c','--b','--e','--f','--d','--a','--w'];
+  function setTheme(i) { for (var j = 0; j < K.length; j++) html.style.setProperty(K[j], T[i][j + 1]); }
+  function theme() {
+    var v = null, m = html.getAttribute('data-theme');
+    try { v = localStorage.getItem('theme'); } catch (e) {}
+    if (v !== null && T[+v]) return +v;
+    return m === 'dark' || (!m && matchMedia('(prefers-color-scheme:dark)').matches) ? 6 : 0;
+  }
+  function pickTheme(i) { setTheme(i); try { localStorage.setItem('theme', i); } catch (e) {} }
+  setTheme(theme());
+
   var pages = [
-    ['index.html', '홈', 'Home'],
     ['download.html', '다운로드', 'Download'],
     ['help.html', '도움말', 'Help'],
     ['donate.html', '후원', 'Donate'],
-    ['about.html', '개인정보·라이선스', 'Privacy & License']
+    ['about.html', '개인정보', 'Privacy']
   ];
 
   function t(ko, en) { return '<span class="ko">' + ko + '</span><span class="en">' + en + '</span>'; }
@@ -34,32 +53,27 @@ var DM = (function () {
     var nav = '';
     for (var i = 0; i < pages.length; i++) {
       var p = pages[i];
-      nav += '<a href="' + p[0] + '"' + (p[0] === cur ? ' class="on"' : '') + '>' + t(p[1], p[2]) + '</a>';
+      nav += '<a href="' + p[0] + '"' + (p[0] === cur ? ' class="on" aria-current="page"' : '') + '>' + t(p[1], p[2]) + '</a>';
     }
     document.currentScript.insertAdjacentHTML('beforebegin',
-      '<div class="wrap">' +
-        '<div class="top">' +
-          '<a class="logo" href="index.html"><img src="favicon.ico" alt="">DriveMemo</a>' +
-          '<button class="lang" type="button" onclick="DM.toggle()" aria-label="Language">' + t('English', '한국어') + '</button>' +
-        '</div>' +
-        '<nav>' + nav + '</nav>' +
-      '</div>');
+      '<a class="logo" href="index.html"><img src="images/icon.png" alt="">DriveMemo</a>' +
+      '<nav>' + nav + '<button class="lang" type="button" onclick="DM.toggle()">' + t('English', '한국어') + '</button></nav>');
   }
 
   function footer() {
     document.currentScript.insertAdjacentHTML('beforebegin',
-      '<div class="wrap">' +
-        t('DriveMemo는 무료로 배포되는 개인 제작 프로그램입니다. Google Drive는 Google LLC의 상표이며 DriveMemo는 Google과 관련이 없습니다.',
-          'DriveMemo is free software made by an individual developer. Google Drive is a trademark of Google LLC; DriveMemo is not affiliated with Google.') +
-        '<br>© 2026 DriveMemo · <a href="about.html">' + t('개인정보·라이선스', 'Privacy & License') + '</a>' +
-        ' · <a href="' + REPO + '">GitHub</a>' +
-      '</div>');
+      '<div class="in"><span>' +
+        t('DriveMemo는 개인이 만드는 무료 프로그램입니다. Google Drive 등 각 상표는 해당 회사의 것이며 DriveMemo와 관련이 없습니다.',
+          'DriveMemo is free software made by an individual developer. Google Drive and other trademarks belong to their owners, who are not affiliated with DriveMemo.') +
+        '</span><span>© 2026 DriveMemo · <a href="about.html">' + t('개인정보·라이선스', 'Privacy & License') + '</a>' +
+        ' · <a href="' + REPO + '">GitHub</a></span></div>');
   }
 
   function toggle() {
     var l = html.className === 'en' ? 'ko' : 'en';
     try { localStorage.setItem('lang', l); } catch (e) {}
     setLang(l);
+    if (DM.onlang) DM.onlang();
   }
 
   function esc(s) {
@@ -161,28 +175,27 @@ var DM = (function () {
     })['catch'](function () {});
   }
 
-  // CHANGELOG.md 의 '## 버전 (날짜)' 와 '- 항목' 만 옮겨 보여 줌
+  // CHANGELOG.md 의 '## 버전 (날짜)' 와 '- 항목' 만 옮겨 보여 줌: 최신 버전만 펼치고 나머지는 접음, 최근 12개
   function changelog(id) {
     var box = document.getElementById(id);
     fetch(RAW + 'CHANGELOG.md', { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw 0;
       return r.text();
     }).then(function (md) {
-      var out = '', open = false, lines = md.split(/\r?\n/);
+      var out = '', n = 0, lines = md.split(/\r?\n/);
       for (var i = 0; i < lines.length; i++) {
-        var s = lines[i];
-        if (/^## /.test(s)) {
-          if (open) out += '</ul>';
-          out += '<h3>' + esc(s.slice(3)) + '</h3><ul>';
-          open = true;
-        } else if (/^- /.test(s) && open) {
-          out += '<li>' + esc(s.slice(2)) + '</li>';
-        }
+        var s = lines[i], m = /^## (\S+)(?: \(([^)]+)\))?/.exec(s);
+        if (m) {
+          if (n) out += '</ul></details>';
+          if (++n > 12) { n = 0; break; }
+          out += '<details' + (n === 1 ? ' open' : '') + '><summary>' + esc(m[1]) + '<small>' + esc(m[2] || '') + '</small></summary><ul class="dots">';
+        } else if (/^- /.test(s) && n) out += '<li>' + esc(s.slice(2)) + '</li>';
       }
-      if (open) out += '</ul>';
+      if (n) out += '</ul></details>';
       if (out) box.innerHTML = out;
     })['catch'](function () {});
   }
 
-  return { header: header, footer: footer, toggle: toggle, latest: latest, changelog: changelog, oldVersions: oldVersions };
+  return { header: header, footer: footer, toggle: toggle, latest: latest, changelog: changelog, oldVersions: oldVersions,
+    themes: T, theme: theme, pickTheme: pickTheme, isEn: function () { return html.className === 'en'; }, t: t };
 })();

@@ -4,293 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>도움말 - DriveMemo</title>
+<meta name="description" content="DriveMemo 도움말: 시작하기, 기능, 단축키, 자주 묻는 질문.">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="style.css">
 <script src="site.js"></script>
 </head>
 <body>
-<header><script>DM.header('help.html')</script></header>
-
-<main class="wrap">
-  <h1><span class="ko">도움말</span><span class="en">Help</span></h1>
-  <p class="sub">
-    <span class="ko">프로그램 안에서 <b>F1</b>을 누르면 더 자세한 기능 안내가 나옵니다.</span>
-    <span class="en">Press <b>F1</b> in DriveMemo for the full built-in guide.</span>
-  </p>
-
-  <!-- 한국어 -->
-  <div class="ko">
-    <h2>처음 시작하기</h2>
-    <ol>
-      <li><a href="download.html">다운로드</a>한 압축 파일을 풀고 <code>DriveMemo.exe</code>를 실행합니다.</li>
-      <li>처음 설정 창에서 ① 주 동기화(메모를 둘 곳 — 구글 드라이브·원드라이브·드롭박스 등)와 ② 보조 백업(NAS·외장 하드·다른 클라우드, 선택)을 고릅니다. 예: 구글 드라이브를 고르면 <code>내 드라이브\DriveMemo</code>에 저장됩니다.</li>
-      <li>바로 쓰면 됩니다. 입력을 멈추면 1.5초 뒤 자동 저장되고, 첫 줄이 목록의 제목이 됩니다.</li>
-    </ol>
-
-    <h2>다른 PC에서도 같이 쓰기</h2>
-    <ol>
-      <li>그 PC에도 같은 클라우드 앱(예: Google Drive 데스크톱 앱)을 설치하고 같은 계정으로 로그인합니다.</li>
-      <li>DriveMemo를 실행하고, 첫 PC와 같은 폴더(예: <code>내 드라이브\DriveMemo</code>)를 고릅니다. 메모가 이미 있는 폴더는 '메모 n개 있음'으로 표시됩니다. 보조 백업 폴더는 PC마다 따로 정합니다.</li>
-      <li>"기존 설정을 불러올까요?"에서 <b>예</b>를 누르면 테마·정렬·칸 폭 같은 설정도 그대로 적용됩니다.</li>
-    </ol>
-
-    <h2>주요 기능</h2>
-    <h3>쓰기</h3>
-    <ul>
-      <li>자동 저장 (Ctrl+S는 즉시 저장). 메모 1개 = 텍스트 파일 1개라서 DriveMemo가 없어도 메모장으로 열 수 있습니다.</li>
-      <li>실행 취소·다시 실행 (Ctrl+Z / Ctrl+Y). 되돌려도 보던 화면 그대로이고, 버튼을 길게 누르면 지난 단계 목록에서 골라 되돌립니다.</li>
-      <li>찾아 바꾸기 (Ctrl+H). 글 속 링크는 짧게 클릭하면 열립니다.</li>
-      <li>숫자·영문이 전각(８ｔｘｔ)으로 들어가는 입력기 문제를 막아 줍니다.</li>
-      <li>어디서나 빠른 메모 (Win+Alt+N): 다른 프로그램을 쓰다가도(트레이에 있어도) 마우스 근처에 새 메모 창이 뜹니다. 키는 환경 설정 → 빠른 메모에서 바꾸거나 끕니다.</li>
-      <li>체크리스트: 줄 앞에 <code>[ ]</code> 또는 <code>- [ ]</code>(마크다운과 같음)를 쓰면 네모 칸이 되고, 누르거나 Ctrl+Enter로 체크합니다. 편집창 오른쪽 클릭 → '체크리스트로 만들기'로 여러 줄을 한 번에. 파일은 txt 그대로입니다.</li>
-    </ul>
-    <h3>찾기와 정리</h3>
-    <ul>
-      <li>전체 검색 (Ctrl+F). 한/영 전환을 잊고 쳐도, 전각 숫자(５６７７)로 쳐도 찾아 줍니다. Enter·F3로 다음, Shift+Enter로 이전 검색어.</li>
-      <li>빠른 이동 (Ctrl+P, 또는 [빠른 이동] 버튼): 제목 몇 글자를 치면 맞는 메모가 최근 연 것부터 나옵니다. Enter = 열기, Shift+Enter = 띄운 창으로. 자음만 쳐도, 한/영을 잘못 쳐도 찾습니다.</li>
-      <li>폴더: 목록 빈 곳이나 메모를 오른쪽 클릭 → 새 폴더 (Ctrl+Shift+N). 메모를 폴더 줄 위로 끌어다 놓거나 '폴더로 옮기기'로 넣습니다. 폴더째 목록 밖으로 끌어내면 안의 메모가 모두 창으로 뜹니다.</li>
-      <li>폴더 안 폴더 (4단계까지): 폴더 오른쪽 클릭 → '○○ 안에 새 폴더', '폴더 옮기기', '하위 폴더 모두 열기'. 자유 배치에서는 폴더 줄을 다른 폴더 줄 위에 끌어다 놓아도 됩니다. 폴더 앞 세로줄 색은 환경 설정 → 테마에서 (기본은 테마 강조색).</li>
-      <li>즐겨찾기: 표식 칸을 클릭해 ○ △ ★ 표시. 메뉴 줄 <b>즐겨찾기</b>에서 표시한 메모로 바로 가거나, 즐겨찾기만 볼 수 있습니다.</li>
-      <li>제목 정하기 (F2): 첫 줄 대신 원하는 제목으로 목록에 표시 (메모 내용은 그대로)</li>
-      <li>정렬: 자유 배치(끌어서 순서 바꾸기) / 최종 수정순 / 작성 날짜순 / 이름순(2화 → 10화) / 자동 인식(자주 쓰는 메모 먼저)</li>
-      <li>선택한 메모 합치기 (Ctrl+M): 여러 메모를 목록 순서대로 하나로. 제목은 공통점으로 자동 작성되고 txt 사본도 저장됩니다.</li>
-    </ul>
-    <h3>되돌리기</h3>
-    <ul>
-      <li>변경 기록: 메모를 오른쪽 클릭 → <b>변경 기록</b>. 예전 내용을 미리 보고 되돌립니다. (동기화 폴더의 메모 폴더에 함께 보관)</li>
-      <li>휴지통 보기 (파일 메뉴): 지운 메모를 미리 보고 되살립니다.</li>
-    </ul>
-    <h3>보기</h3>
-    <ul>
-      <li>메모를 목록 밖으로 끌어내거나 더블클릭하면 별도 창으로 뜹니다. 압정 버튼으로 항상 위 고정. [사용자 설정]으로 마음에 드는 창 모양을 기억해 두고 한 번에 맞춥니다.</li>
-      <li>작업 표시줄의 DriveMemo를 오른쪽 클릭하면 띄운 메모 목록이 나옵니다.</li>
-      <li>[창 정렬]: 목록과 메모 칸을 고른 비율(1:1 ~ 1:5)로 정리</li>
-      <li>글꼴 고르기, 글자 크기 조절 (Ctrl+휠). 모니터마다 배율이 달라도 선명하게 보입니다.</li>
-      <li>밝은 / 어두운 / 회색 / 색 테마 (랜덤·자동 변경), 한국어 / English, 트레이 아이콘, 윈도우 시작 시 자동 실행</li>
-    </ul>
-    <h3>파일 보기</h3>
-    <p>파일을 끌어다 놓으면 편집창 자리에 바로 열립니다. 보기만 하고 원본 파일은 바꾸지 않으며, 매크로는 실행하지 않고 인터넷에서 아무것도 불러오지 않습니다. 끌어다 놓을 때 어떻게 할지(새로 열기·첨부 등)는 형식마다 환경 설정 → 동작에서 정합니다.</p>
-    <ul>
-      <li>PDF: 쪽 번호로 이동, 보던 쪽부터 이어 보기, 책갈피(Ctrl+F2 달기, F2 다음, 이름 붙이기), 빈 곳을 끌어 손으로 넘기기, 글자 골라 복사, 찾기(Ctrl+F), 링크·목차, 확대, 인쇄(Ctrl+P, 다른 PDF 프로그램 없이도) — DriveMemo 자체 뷰어 (환경 설정에서 Edge 엔진으로 바꿀 수 있음)</li>
-      <li>워드(.docx): 제목·굵게·목록·표(합친 칸)·그림·링크·글상자·각주</li>
-      <li>엑셀(.xlsx): 시트마다 표(열 A·B·C와 줄 번호), 숫자·날짜·%·통화 형식과 병합 칸은 엑셀에서 보던 대로, 열 폭도 엑셀대로. 워드·엑셀에서 고쳐 저장하면 보기도 저절로 바뀝니다. 암호가 걸린 파일과 옛 .doc·.xls는 연결 프로그램으로 여세요.</li>
-      <li>CSV·TSV: 표로 (머리 줄 고정, 숫자 칸 오른쪽 맞춤, 한국어 엑셀이 저장한 CSV도). [편집]이면 원문.</li>
-      <li>그림: 창에 맞춤 ↔ 원래 크기(더블클릭), 휠로 확대, 끌어서 옮기기</li>
-      <li>md·json·html: 마크다운은 제목·표·목록·코드가 정리된 모양으로, JSON은 들여쓰기와 색으로, HTML은 읽기 모드로 보여 줍니다. [보기]/[편집] 버튼이나 Ctrl+E로 원문을 고칩니다. 가상 메모도 목록 오른쪽 클릭 → '마크다운으로 보기'.</li>
-      <li>HTML은 Edge 엔진(윈도우에 들어 있는 WebView2 — 크롬만 쓰는 PC도 됨)으로 브라우저와 같은 모양으로 봅니다 (0.45부터 기본, 환경 설정 → 문서 보기에서 끄기). 문서 안 스크립트는 기본으로 실행하지 않고, 스크립트로 차트를 그리는 문서는 처음 열 때 허용할지 묻고(창을 닫아도 보기 맨 위 안내 줄에서 언제든), '이 문서만 스크립트 허용'으로 볼 수 있습니다 (그 문서만, 허용해도 인터넷 접속은 계속 막음, 끄기는 문서 맨 위 '허용 끄기'). 묻는 창은 환경 설정 → 문서 보기에서 끌 수 있습니다.</li>
-    </ul>
-    <h3>그 밖에</h3>
-    <ul>
-      <li>일반 txt 파일을 끌어다 놓거나 Ctrl+O로 열어서 편집 (원래 인코딩·줄바꿈 유지)</li>
-      <li>파일 첨부: pdf·그림·압축 파일 등을 메모(편집창·띄운 창·목록 줄)에 끌어다 놓거나 Ctrl+V로 붙이면 첨부됩니다. 목록 빈 곳·검색칸·[+ 새 메모] 버튼에 놓으면 새 메모에 첨부. Ctrl+놓기 = 무조건 첨부, Alt+놓기 = 실제 파일로 열기. 첨부는 데이터 폴더의 <code>attachments</code>에 저장되어 다른 PC에서도 보이고, 메모를 지우면 같이 휴지통으로 갑니다. 그림은 마우스를 올리면 크게 보이고, 누르면 앱 안 보기 창(‹ › 넘기기·휠 확대). 첨부 줄 오른쪽 ≡ 버튼으로 보기 형식, Ctrl·Shift+클릭이나 끌기로 여러 개 골라 한꺼번에 저장·삭제. 마크다운 메모에 그림을 붙이면 보기에서 그 자리에 그림이 보입니다.</li>
-      <li>보조 백업: NAS·외장 하드 등에 메모를 한 벌 더 보관 (파일 → 보조 백업 폴더 설정)</li>
-      <li>프로그램 안에서 업데이트 확인, 개발자에게 의견 보내기</li>
-    </ul>
-
-    <h2>단축키</h2>
-    <table>
-      <tr><th>Ctrl+N</th><td>새 메모</td></tr>
-      <tr><th>Ctrl+Shift+N</th><td>새 폴더</td></tr>
-      <tr><th>Ctrl+S</th><td>지금 저장</td></tr>
-      <tr><th>Ctrl+Z / Ctrl+Y</th><td>실행 취소 / 다시 실행</td></tr>
-      <tr><th>Win+Alt+N</th><td>어디서나 빠른 메모 (다른 프로그램을 쓰는 중에도)</td></tr>
-      <tr><th>Ctrl+P</th><td>빠른 이동 (제목으로 메모 찾아 열기)</td></tr>
-      <tr><th>Ctrl+Enter</th><td>체크리스트 체크 / 풀기</td></tr>
-      <tr><th>Ctrl+F</th><td>검색</td></tr>
-      <tr><th>Enter / Shift+Enter (F3 / Shift+F3)</th><td>다음 / 이전 검색어</td></tr>
-      <tr><th>Ctrl+H</th><td>찾아 바꾸기</td></tr>
-      <tr><th>Ctrl+E</th><td>md·json·html 보기 ↔ 원문 편집</td></tr>
-      <tr><th>F2</th><td>제목 정하기 · 폴더 이름 바꾸기</td></tr>
-      <tr><th>Ctrl+휠 / Ctrl+0</th><td>글자 크기 / 100%로</td></tr>
-      <tr><th>Ctrl+O</th><td>텍스트 파일 열기</td></tr>
-      <tr><th>Ctrl+Shift+S</th><td>다른 이름으로 로컬 저장</td></tr>
-      <tr><th>Ctrl+M</th><td>선택한 메모 합치기</td></tr>
-      <tr><th>Delete / Shift+Delete</th><td>삭제 / 완전 삭제</td></tr>
-      <tr><th>Ctrl+,</th><td>환경 설정</td></tr>
-      <tr><th>ESC</th><td>검색어 지우기 → 띄운 창 닫기 → 최소화</td></tr>
-      <tr><th>F1</th><td>기능 안내</td></tr>
-      <tr><th>Ctrl+/</th><td>단축키 안내 (모든 단축키를 한 창에)</td></tr>
-    </table>
-
-    <h2>자주 묻는 질문</h2>
-    <div class="faq">
-      <h3>무료인가요?</h3>
-      <p>네, 개인·회사 모두 무료입니다. 광고도 없습니다.</p>
-
-      <h3>구글 드라이브가 없어도 쓸 수 있나요?</h3>
-      <p>네. 원드라이브·드롭박스·iCloud·시놀로지·MEGA·네이버 MYBOX 폴더로도 여러 PC에서 같이 쓸 수 있습니다 (모든 PC가 같은 클라우드를 써야 함). PC 한 대에서만 쓴다면 아무 폴더에나 저장해도 됩니다.</p>
-
-      <h3>"Windows의 PC 보호" 창이 떠요.</h3>
-      <p><b>추가 정보 → 실행</b>을 누르세요. 개인이 만든 프로그램이라 코드 서명이 없어서 뜨는 안내이며, 처음 한 번만 뜹니다.</p>
-
-      <h3>백신이 DriveMemo.exe를 막아요.</h3>
-      <p>서명 없는 개인 제작 프로그램이라 생기는 오탐일 수 있습니다. 백신의 예외 목록에 추가하세요.</p>
-
-      <h3>두 PC에서 같은 메모를 동시에 고치면요?</h3>
-      <p>한쪽을 "충돌 사본" 메모로 따로 저장해서 어느 쪽 내용도 잃지 않습니다.</p>
-
-      <h3>실수로 지웠거나 예전 내용으로 돌리고 싶어요.</h3>
-      <p>지운 메모는 <b>파일 → 휴지통 보기</b>에서 되살릴 수 있습니다. 내용을 잘못 고쳤다면 메모를 오른쪽 클릭 → <b>변경 기록</b>에서 예전 내용으로 되돌리세요.</p>
-
-      <h3>휴대폰에서도 쓸 수 있나요?</h3>
-      <p>지금은 윈도우 PC 전용입니다. 안드로이드판을 준비 중입니다 (테스트 빌드 완료).</p>
-
-      <h3>영어로 쓸 수 있나요?</h3>
-      <p>네. <b>설정 → 환경 설정 → 언어</b>에서 English를 고르고 다시 시작하면 됩니다. 새 PC에서는 윈도우 언어로 시작합니다.</p>
-
-      <h3>동기화 폴더 연결이 끊기면요?</h3>
-      <p>계속 쓸 수 있습니다. 끊긴 동안 편집한 내용은 PC(와 보조 백업)에 임시 저장되었다가 다시 연결되면 자동으로 반영됩니다. 메뉴 줄 오른쪽 연결 상태에 앱 꺼짐·백업 안 됨까지 표시됩니다.</p>
-
-      <h3>메모는 어디에 저장되나요?</h3>
-      <p>처음에 정한 메모 폴더(예: <code>내 드라이브\DriveMemo\notes</code>)에 텍스트 파일로 저장됩니다. 첨부는 그 옆 <code>attachments</code> 폴더에, 삭제한 메모는 <code>trash</code> 폴더로 갑니다.</p>
-
-      <h3>업데이트할 때 "파일이 사용 중"이라고 나와요.</h3>
-      <p>DriveMemo를 완전히 종료한 뒤 다시 하세요. 트레이로 내려가 있다면 트레이 아이콘 오른쪽 클릭 → 종료.</p>
-
-      <h3>오류 창이 떴거나 갑자기 꺼졌어요.</h3>
-      <p>내용이 <code>%APPDATA%\DriveMemo\error.log</code>에 남고, 바로(또는 다음에 켤 때) 개발자에게 보낼지 묻습니다. 그때 보내지 않았다면 <b>도움말 → 오류 기록 보내기</b>로 보내 주시면 고치겠습니다. (0.14.1부터)</p>
-
-      <h3>지우려면 어떻게 하나요?</h3>
-      <p>환경 설정에서 "윈도우 시작 시 자동 실행"을 끄고, DriveMemo를 종료한 뒤 폴더를 지우면 됩니다. 이 PC 설정까지 지우려면 <code>%APPDATA%\DriveMemo</code>, <code>%LOCALAPPDATA%\DriveMemo</code>도 지웁니다. 메모 폴더는 따로 지우기 전까지 그대로 남습니다.</p>
-    </div>
-
-    <h2>문의</h2>
-    <p>DriveMemo 안에서 <b>도움말 → 개발자에게 의견 보내기</b>로 불편한 점이나 원하는 기능을 보내 주세요.</p>
-  </div>
-
-  <!-- English -->
-  <div class="en">
-    <h2>Getting started</h2>
-    <ol>
-      <li>Extract the <a href="download.html">downloaded</a> zip and run <code>DriveMemo.exe</code>.</li>
-      <li>In the first-run window, pick ① the main sync folder (where notes live — Google Drive, OneDrive, Dropbox, …) and ② a secondary backup (NAS, external drive or another cloud, optional). For example, with Google Drive notes go to <code>My Drive\DriveMemo</code>.</li>
-      <li>Start typing. Notes save 1.5 seconds after you stop, and the first line becomes the title in the list.</li>
-    </ol>
-
-    <h2>Using it on another PC</h2>
-    <ol>
-      <li>Install the same cloud app on that PC (e.g. the Google Drive desktop app) and sign in with the same account.</li>
-      <li>Run DriveMemo and choose the same folder as on your first PC (e.g. <code>My Drive\DriveMemo</code>). A folder that already has notes is marked with how many. The secondary backup folder is set per PC.</li>
-      <li>When asked whether to load the saved settings, click <b>Yes</b> — theme, sort order and column widths carry over.</li>
-    </ol>
-
-    <h2>Features</h2>
-    <h3>Writing</h3>
-    <ul>
-      <li>Autosave (Ctrl+S saves immediately). One note = one text file, readable in any editor.</li>
-      <li>Undo / redo (Ctrl+Z / Ctrl+Y) that keeps your view in place. Hold the button to pick a step from the history list.</li>
-      <li>Replace (Ctrl+H). Links in your notes open with a short click.</li>
-      <li>Quick note anywhere (Win+Alt+N): even while you're in another program (or DriveMemo is in the tray), a new note window opens near the mouse. Change or turn off the key in Settings → Quick Note.</li>
-      <li>Checklists: start a line with <code>[ ]</code> or <code>- [ ]</code> (as in Markdown) to get a box; click it or press Ctrl+Enter to tick it. Right-click in the editor → <b>Make Checklist</b> for several lines at once. The file stays plain .txt.</li>
-    </ul>
-    <h3>Finding and organizing</h3>
-    <ul>
-      <li>Full-text search (Ctrl+F) that even finds Korean words typed with the English layout. Enter / F3 for the next match, Shift+Enter for the previous one.</li>
-      <li>Quick switch (Ctrl+P, or the <b>Quick Switch</b> button): type a few letters of a title to see matching notes, recently opened first. Enter opens, Shift+Enter opens in a floating window.</li>
-      <li>Folders: right-click an empty area of the list or a note → <b>New Folder</b> (Ctrl+Shift+N). Drop notes onto a folder row, or use <b>Move to Folder</b>. Drag a whole folder out of the list to open all its notes in windows.</li>
-      <li>Folders inside folders (up to 4 levels): right-click a folder → <b>New Folder Inside …</b>, <b>Move Folder</b>, <b>Expand All Subfolders</b>. In manual order you can also drag a folder row onto another folder row. The color of the folder lines is in Settings → Theme (theme accent by default).</li>
-      <li>Favorites: click the mark column to set ○ △ ★. The <b>Favorites</b> menu jumps to marked notes or shows favorites only.</li>
-      <li>Set Title (F2): show your own title in the list instead of the first line (the note itself is unchanged).</li>
-      <li>Sort by your own drag-and-drop order, last modified, date created, name (natural order) or Smart (most used first).</li>
-      <li>Merge selected notes into one (Ctrl+M).</li>
-    </ul>
-    <h3>Going back</h3>
-    <ul>
-      <li>Version History: right-click a note → <b>Version History…</b> to preview and restore earlier versions (kept in your notes folder in the sync folder).</li>
-      <li><b>File → View Trash…</b>: preview and restore deleted notes.</li>
-    </ul>
-    <h3>Viewing</h3>
-    <ul>
-      <li>Drag a note out of the list (or double-click it) to open it in its own window, optionally always on top. <b>My Layout</b> remembers a window shape you like and applies it in one click.</li>
-      <li>Right-click DriveMemo on the taskbar for a list of your floating notes.</li>
-      <li><b>Arrange Windows</b> splits the list and the note at the ratio you pick (1:1 to 1:5).</li>
-      <li>Choose a font and zoom (Ctrl+Wheel). Stays sharp on monitors with different scaling.</li>
-      <li>Light, dark, gray and color themes (random or auto-change), Korean / English, tray icon, start with Windows.</li>
-    </ul>
-    <h3>Viewing files</h3>
-    <p>Drop a file in and it opens in place of the editor. It's view-only — the original file is never changed, macros never run, and nothing is loaded from the internet. What happens when you drop each type (open, attach, …) is set in Settings → Behavior.</p>
-    <ul>
-      <li>PDF: go to a page, pick up where you left off, bookmarks (Ctrl+F2 to add, F2 for the next, give them names), drag empty space to pan, select and copy text, find (Ctrl+F), links and contents, zoom, print (Ctrl+P, no other PDF app needed) — DriveMemo's own viewer (you can switch to the Edge engine in Settings).</li>
-      <li>Word (.docx): headings, bold, lists, tables (merged cells), pictures, links, text boxes and footnotes.</li>
-      <li>Excel (.xlsx): every sheet as a table (columns A, B, C and row numbers), with number/date/percent/currency formats, merged cells and column widths as Excel shows them. Edit and save in Word or Excel and the view updates by itself. Password-protected files and old .doc/.xls files open in their app.</li>
-      <li>CSV / TSV: as a table (header row stays on top, numbers right-aligned, CSV saved by Korean Excel works too). <b>Edit</b> shows the source.</li>
-      <li>Images: fit to window ↔ actual size (double-click), zoom with the wheel, drag to move.</li>
-      <li>md, json, html: Markdown shows formatted headings, tables, lists and code; JSON is indented and colored; HTML opens in a reading mode. Switch to the source with the <b>Edit</b>/<b>View</b> button or Ctrl+E. Plain notes too: right-click in the list → <b>View as Markdown</b>.</li>
-      <li>HTML is shown with the Edge engine (WebView2, built into Windows — it works even if you only use Chrome), exactly as in a browser (on by default from 0.45; turn it off in Settings → Document View). Scripts in documents don't run by default; for a document that draws charts with scripts, DriveMemo asks the first time you open it (or use the notice at the top any time) — choose <b>Allow scripts for this document</b> (that document only; internet access stays blocked; turn it off with <b>Turn off</b> at the top). The question can be turned off in Settings → Document View.</li>
-    </ul>
-    <h3>More</h3>
-    <ul>
-      <li>Open and edit plain .txt files by dropping them in or with Ctrl+O (encoding and line endings preserved).</li>
-      <li>File attachments: drop PDFs, images, archives and more onto a note (editor, floating window or a note in the list), or paste with Ctrl+V. Drop on an empty part of the list, the search box or <b>+ New Note</b> to attach to a new note. Ctrl+drop always attaches, Alt+drop opens as a real file. Attachments are stored in the data folder's <code>attachments</code>, so your other PCs see them, and they go to the trash with the note. Hover an image for a large preview; click it for the in-app viewer (‹ › to browse, wheel to zoom). The ≡ button on the attachment bar changes the view; Ctrl/Shift+click or drag to select several and save or delete them at once. Images pasted into a Markdown note appear in place in the view.</li>
-      <li>Secondary backup to a NAS, external drive, etc. (<b>File → Set Secondary Backup Folder…</b>)</li>
-      <li>In-app updates and feedback.</li>
-    </ul>
-
-    <h2>Keyboard shortcuts</h2>
-    <table>
-      <tr><th>Ctrl+N</th><td>New note</td></tr>
-      <tr><th>Ctrl+Shift+N</th><td>New folder</td></tr>
-      <tr><th>Ctrl+S</th><td>Save now</td></tr>
-      <tr><th>Ctrl+Z / Ctrl+Y</th><td>Undo / redo</td></tr>
-      <tr><th>Win+Alt+N</th><td>Quick note anywhere (even in other programs)</td></tr>
-      <tr><th>Ctrl+P</th><td>Quick switch (find and open a note by title)</td></tr>
-      <tr><th>Ctrl+Enter</th><td>Tick / untick a checklist line</td></tr>
-      <tr><th>Ctrl+F</th><td>Search</td></tr>
-      <tr><th>Enter / Shift+Enter (F3 / Shift+F3)</th><td>Next / previous match</td></tr>
-      <tr><th>Ctrl+H</th><td>Replace</td></tr>
-      <tr><th>Ctrl+E</th><td>md/json/html view ↔ edit source</td></tr>
-      <tr><th>F2</th><td>Set title · rename folder</td></tr>
-      <tr><th>Ctrl+Wheel / Ctrl+0</th><td>Zoom / back to 100%</td></tr>
-      <tr><th>Ctrl+O</th><td>Open a text file</td></tr>
-      <tr><th>Ctrl+Shift+S</th><td>Save a copy to a local file</td></tr>
-      <tr><th>Ctrl+M</th><td>Merge selected notes</td></tr>
-      <tr><th>Delete / Shift+Delete</th><td>Delete / delete permanently</td></tr>
-      <tr><th>Ctrl+,</th><td>Settings</td></tr>
-      <tr><th>ESC</th><td>Clear search → close floating windows → minimize</td></tr>
-      <tr><th>F1</th><td>Built-in guide</td></tr>
-      <tr><th>Ctrl+/</th><td>Keyboard shortcuts (all in one window)</td></tr>
-    </table>
-
-    <h2>FAQ</h2>
-    <div class="faq">
-      <h3>Is it free?</h3>
-      <p>Yes, for personal and business use. No ads.</p>
-
-      <h3>Do I need Google Drive?</h3>
-      <p>No. OneDrive, Dropbox, iCloud, Synology, MEGA or Naver MYBOX folders also work for sharing notes between PCs (every PC must use the same cloud). On a single PC you can keep notes in any folder.</p>
-
-      <h3>"Windows protected your PC" appears.</h3>
-      <p>Click <b>More info → Run anyway</b>. The program has no code signature, so Windows shows this once.</p>
-
-      <h3>My antivirus blocks DriveMemo.exe.</h3>
-      <p>This is likely a false positive because the program is unsigned. Add it to your antivirus exceptions.</p>
-
-      <h3>What if I edit the same note on two PCs at once?</h3>
-      <p>One side is kept as a separate "conflict copy", so nothing is lost.</p>
-
-      <h3>I deleted a note or want an earlier version back.</h3>
-      <p>Restore deleted notes from <b>File → View Trash…</b>. For an earlier version of a note, right-click it → <b>Version History…</b>.</p>
-
-      <h3>Can I use it on my phone?</h3>
-      <p>For now it runs on Windows PCs only. An Android version is in progress (test build done).</p>
-
-      <h3>How do I switch the language?</h3>
-      <p><b>Options → Settings… → Language</b>, then restart DriveMemo. A new PC starts in your Windows language.</p>
-
-      <h3>What if the sync folder is disconnected?</h3>
-      <p>Keep writing. Changes are stored on this PC (and the secondary backup) and applied when the connection returns. The connection status at the right of the menu bar also shows when the cloud app isn't running or the backup is failing.</p>
-
-      <h3>It showed an error or closed suddenly.</h3>
-      <p>The details are saved to <code>%APPDATA%\DriveMemo\error.log</code>, and DriveMemo offers to send them (right away or the next time it starts). You can also send them later with <b>Help → Send Error Log…</b>.</p>
-
-      <h3>How do I uninstall it?</h3>
-      <p>Turn off "Start with Windows" in settings, quit DriveMemo and delete its folder. To remove this PC's settings, also delete <code>%APPDATA%\DriveMemo</code> and <code>%LOCALAPPDATA%\DriveMemo</code>. Your notes folder stays until you delete it.</p>
-    </div>
-
-    <h2>Contact</h2>
-    <p>Use <b>Help → Send Feedback to Developer…</b> inside DriveMemo.</p>
-  </div></main>
-
+<div class="hero sub"><div class="in">
+  <header class="top"><script>DM.header('help.html')</script></header>
+  <div class="ttl "><div><h1><span class="ko">도움말</span><span class="en">Help</span></h1><p><span class="ko">프로그램 안에서 <b>F1</b>을 누르면 더 자세한 기능 안내가 나옵니다.</span><span class="en">Press <b>F1</b> in DriveMemo for the full built-in guide.</span></p></div></div>
+</div></div>
+<main class="page"><div class="in help">
+<nav class="toc" aria-label="목차"><a href="#start"><span class="ko">처음 시작하기</span><span class="en">Getting started</span></a><a href="#pcs"><span class="ko">다른 PC에서도</span><span class="en">On another PC</span></a><a href="#features"><span class="ko">주요 기능</span><span class="en">Features</span></a><a href="#files"><span class="ko">파일 보기</span><span class="en">Viewing files</span></a><a href="#keys"><span class="ko">단축키</span><span class="en">Shortcuts</span></a><a href="#faq"><span class="ko">자주 묻는 질문</span><span class="en">FAQ</span></a><a href="#contact"><span class="ko">문의</span><span class="en">Contact</span></a></nav>
+<div>
+<section id="start"><h2><span class="ko">처음 시작하기</span><span class="en">Getting started</span></h2><ol class="steps" style="margin-top:24px">
+  <li><b><span class="ko">압축을 풀고 켜기</span><span class="en">Unzip and run</span></b><p><span class="ko"><a href="download.html">받은</a> 압축 파일을 풀고 <code>DriveMemo.exe</code>를 켭니다.</span><span class="en">Extract the <a href="download.html">download</a> and run <code>DriveMemo.exe</code>.</span></p></li>
+  <li><b><span class="ko">메모를 둘 곳 고르기</span><span class="en">Choose a folder</span></b><p><span class="ko">구글 드라이브를 고르면 <code>내 드라이브\DriveMemo</code>에 저장됩니다. 보조 백업은 나중에 정해도 됩니다.</span><span class="en">With Google Drive, notes go to <code>My Drive\DriveMemo</code>. The secondary backup can wait.</span></p></li>
+  <li><b><span class="ko">바로 쓰기</span><span class="en">Start typing</span></b><p><span class="ko">멈추면 1.5초 뒤 저절로 저장되고, 첫 줄이 목록의 제목이 됩니다.</span><span class="en">Notes save 1.5 seconds after you stop, and the first line becomes the title.</span></p></li></ol></section>
+<section id="pcs"><h2><span class="ko">다른 PC에서도 같이 쓰기</span><span class="en">Using it on another PC</span></h2><div class="txt"><ul class="dots">
+  <li><span class="ko">그 PC에도 같은 클라우드 앱을 깔고 같은 계정으로 로그인합니다.</span><span class="en">Install the same cloud app on that PC and sign in with the same account.</span></li>
+  <li><span class="ko">DriveMemo를 켜고 첫 PC와 같은 폴더를 고릅니다. 메모가 있는 폴더는 “메모 n개 있음”으로 보입니다. 보조 백업 폴더는 PC마다 따로 정합니다.</span><span class="en">Run DriveMemo and choose the same folder as on your first PC. A folder with notes shows how many it has. The secondary backup folder is set per PC.</span></li>
+  <li><span class="ko">“기존 설정을 불러올까요?”에서 <b>예</b>를 누르면 테마와 정렬 같은 설정도 그대로 옮겨 옵니다.</span><span class="en">When asked whether to load the saved settings, click <b>Yes</b> to carry over the theme, sort order and more.</span></li></ul></div></section>
+<section id="features"><h2><span class="ko">주요 기능</span><span class="en">Features</span></h2><h3><span class="ko">쓰기</span><span class="en">Writing</span></h3><ul class="feat"><li><b><span class="ko">자동 저장</span><span class="en">Autosave</span></b><span><span class="ko">입력을 멈추면 저절로 저장됩니다. 메모 하나가 텍스트 파일 하나라서 메모장으로도 열립니다.</span><span class="en">Notes save when you stop typing. One note is one text file, readable in any editor.</span></span></li><li><b><span class="ko">빠른 메모</span><span class="en">Quick note</span></b><span><span class="ko">다른 프로그램을 쓰다가도 Win+Alt+N을 누르면 마우스 근처에 새 메모 창이 뜹니다. 키는 환경 설정 → 새 메모에서 바꿉니다.</span><span class="en">Press Win+Alt+N in any program for a new note near the mouse. Change the key in Settings → New Note.</span></span></li><li><b><span class="ko">체크리스트</span><span class="en">Checklists</span></b><span><span class="ko">줄 앞에 [ ]를 쓰면 네모 칸이 됩니다. 누르거나 Ctrl+Enter로 체크하고, 엔터를 치면 다음 항목이 이어집니다.</span><span class="en">Start a line with [ ] for a box. Click it or press Ctrl+Enter to tick, and Enter starts the next item.</span></span></li><li><b><span class="ko">줄 다루기</span><span class="en">Working with lines</span></b><span><span class="ko">줄째 옮기기, 복제, 지우기, 정렬. 여러 줄을 고르면 근처에 단추 줄이 떠서 한 번에 처리합니다.</span><span class="en">Move, duplicate, delete and sort whole lines. Select several and a button bar appears nearby.</span></span></li><li><b><span class="ko">서식과 색</span><span class="en">Formatting and color</span></b><span><span class="ko">굵게, 제목, 형광펜, 글자 색이 바로 모양으로 보입니다. 파일은 평범한 txt 그대로입니다.</span><span class="en">Bold, headings, highlights and text colors show as you type. The file stays plain .txt.</span></span></li><li><b><span class="ko">넣기 메뉴</span><span class="en">Insert menu</span></b><span><span class="ko">줄 맨 앞에서 /를 치면 체크 칸, 제목, 표, 날짜, 틀을 골라 넣습니다.</span><span class="en">Type / at the start of a line to insert a checkbox, heading, table, date or template.</span></span></li><li><b><span class="ko">한/영 바로잡기</span><span class="en">Keyboard mix-ups</span></b><span><span class="ko">한/영 키를 깜빡하고 친 낱말을 알아채서 저절로 바꿔 줍니다. 환경 설정 → 입력에서 끌 수 있습니다.</span><span class="en">Words typed with the wrong Korean/English layout are fixed for you. Turn it off in Settings → Typing.</span></span></li></ul><h3><span class="ko">찾기와 정리</span><span class="en">Finding and organizing</span></h3><ul class="feat"><li><b><span class="ko">전체 검색</span><span class="en">Search</span></b><span><span class="ko">Ctrl+F. 한/영을 잘못 쳐도, 초성만 쳐도 찾습니다. 한 번 연 PDF 안의 글도 걸립니다.</span><span class="en">Ctrl+F. It forgives the wrong keyboard layout and also searches PDFs you have opened.</span></span></li><li><b><span class="ko">빠른 이동</span><span class="en">Quick switch</span></b><span><span class="ko">Ctrl+P를 누르고 제목 몇 글자를 치면 바로 열립니다.</span><span class="en">Press Ctrl+P and type a few letters of the title.</span></span></li><li><b><span class="ko">폴더</span><span class="en">Folders</span></b><span><span class="ko">4단계까지 폴더 안에 폴더를 만들 수 있습니다. 폴더에 색을 넣고 위에 고정할 수 있습니다.</span><span class="en">Nest folders up to 4 levels, give them colors and pin them to the top.</span></span></li><li><b><span class="ko">즐겨찾기 표시</span><span class="en">Favorite marks</span></b><span><span class="ko">별, 하트, 깃발 등 여덟 가지 표시를 붙이고 표시한 메모만 볼 수 있습니다.</span><span class="en">Mark notes with one of eight shapes (star, heart, flag and more) and show only those.</span></span></li><li><b><span class="ko">태그와 메모 링크</span><span class="en">Tags and note links</span></b><span><span class="ko">#태그를 누르면 같은 태그의 메모를 찾고, [[제목]]을 누르면 그 메모로 갑니다.</span><span class="en">Click a #tag to find notes with it, or [[Title]] to jump to that note.</span></span></li><li><b><span class="ko">합치기</span><span class="en">Merge</span></b><span><span class="ko">여러 메모를 골라 Ctrl+M을 누르면 목록 순서대로 하나가 됩니다.</span><span class="en">Select notes and press Ctrl+M to merge them in list order.</span></span></li></ul><h3><span class="ko">되돌리기</span><span class="en">Going back</span></h3><ul class="feat"><li><b><span class="ko">Ctrl+Z</span><span class="en">Ctrl+Z</span></b><span><span class="ko">글은 물론 폴더 만들기, 옮기기, 색 바꾸기, 휴지통 보내기까지 되돌립니다. Ctrl+Y는 다시 하기입니다.</span><span class="en">Undoes text, and also creating or moving folders, changing colors and moving to the Trash. Ctrl+Y redoes.</span></span></li><li><b><span class="ko">변경 기록</span><span class="en">Version history</span></b><span><span class="ko">메모를 오른쪽 클릭 → 변경 기록에서 예전 내용을 보고 되돌립니다.</span><span class="en">Right-click a note → Version History… to preview and restore earlier text.</span></span></li><li><b><span class="ko">휴지통</span><span class="en">Trash</span></b><span><span class="ko">파일 → 휴지통 보기에서 지운 메모를 되살립니다.</span><span class="en">Restore deleted notes from File → View Trash….</span></span></li><li><b><span class="ko">보조 백업</span><span class="en">Secondary backup</span></b><span><span class="ko">NAS, 외장 하드, 다른 클라우드에 한 벌 더 둡니다. 바뀌기 전의 예전 판도 남아서 메모별로 꺼낼 수 있습니다.</span><span class="en">Keeps an extra copy on a NAS, external drive or another cloud, including earlier versions of each note.</span></span></li></ul><h3><span class="ko">창과 모양</span><span class="en">Windows and looks</span></h3><ul class="feat"><li><b><span class="ko">팝업 창</span><span class="en">Pop-up notes</span></b><span><span class="ko">메모를 목록 밖으로 끌어내거나 두 번 누르면 따로 뜹니다. 압정을 누르면 항상 위에 있습니다.</span><span class="en">Drag a note out of the list or double-click it to open its own window. The pin keeps it on top.</span></span></li><li><b><span class="ko">창 정렬</span><span class="en">Arrange</span></b><span><span class="ko">Ctrl+Alt+A를 누르면 팝업 창들이 겹치지 않게 나란히 놓입니다.</span><span class="en">Ctrl+Alt+A lines up your pop-up notes side by side.</span></span></li><li><b><span class="ko">테마</span><span class="en">Themes</span></b><span><span class="ko">밝게, 어둡게, 회색과 색 테마 10가지. 켤 때마다 바뀌게 할 수도 있습니다.</span><span class="en">Light, dark, gray and 10 color themes, or a different one each time you start.</span></span></li><li><b><span class="ko">집중 모드</span><span class="en">Focus mode</span></b><span><span class="ko">F11을 누르면 글만 남고 다 숨습니다. Esc로 돌아옵니다.</span><span class="en">F11 hides everything but the text. Esc brings it back.</span></span></li></ul></section>
+<section id="files"><h2><span class="ko">앱 안에서 파일 보기</span><span class="en">Viewing files in the app</span></h2><div class="txt"><p><span class="ko">파일을 끌어다 놓으면 편집창 자리에 열립니다. 보기만 하고 원본은 바꾸지 않으며, 매크로는 실행하지 않습니다. 놓았을 때 새로 열지 첨부할지는 환경 설정 → 파일 형식에서 정합니다. Ctrl을 누른 채 놓으면 늘 첨부입니다.</span><span class="en">Drop a file in and it opens in place of the editor. It is view-only and macros never run. Choose what dropping does for each type in Settings → File Types. Hold Ctrl while dropping to always attach.</span></p></div><ul class="feat"><li><b><span class="ko">PDF</span><span class="en">PDF</span></b><span><span class="ko">보던 쪽부터 이어 보기, 이름 붙인 책갈피, 글자 복사, 찾기, 링크와 목차, 인쇄.</span><span class="en">Resume where you left off, named bookmarks, copy text, find, links and contents, print.</span></span></li><li><b><span class="ko">워드 .docx</span><span class="en">Word .docx</span></b><span><span class="ko">제목, 목록, 표, 그림, 각주까지 문서 모양으로.</span><span class="en">Headings, lists, tables, pictures and footnotes.</span></span></li><li><b><span class="ko">엑셀 .xlsx</span><span class="en">Excel .xlsx</span></b><span><span class="ko">시트마다 표로. 숫자·날짜 형식과 병합 칸도 엑셀에서 보던 대로.</span><span class="en">Every sheet as a table, with number and date formats and merged cells.</span></span></li><li><b><span class="ko">한글 .hwpx</span><span class="en">Hangul .hwpx</span></b><span><span class="ko">글, 표, 그림, 번호, 각주. 예전 .hwp는 한컴 프로그램으로 엽니다.</span><span class="en">Text, tables, pictures, numbering and footnotes. Old .hwp files open in Hancom.</span></span></li><li><b><span class="ko">파워포인트 .pptx</span><span class="en">PowerPoint .pptx</span></b><span><span class="ko">슬라이드마다 글, 표, 그림, 발표자 메모. 오피스가 있으면 원래 모양으로도.</span><span class="en">Text, tables, pictures and speaker notes of each slide; with Office installed, the original look too.</span></span></li><li><b><span class="ko">그림</span><span class="en">Images</span></b><span><span class="ko">창에 맞춰 보기, 휠로 확대, 끌어서 옮기기. 움직이는 GIF도 됩니다.</span><span class="en">Fit to window, zoom with the wheel, drag to move. Animated GIFs play.</span></span></li><li><b><span class="ko">CSV·md·json·html</span><span class="en">CSV, md, json, html</span></b><span><span class="ko">정리된 모양으로 보고, Ctrl+E로 원문을 고칩니다. HTML 안 스크립트는 허락한 문서만 실행합니다.</span><span class="en">Shown nicely formatted; Ctrl+E edits the source. Scripts in HTML run only for documents you allow.</span></span></li></ul></section>
+<section id="keys"><h2><span class="ko">단축키</span><span class="en">Keyboard shortcuts</span></h2><label for="kf" style="display:block;margin-bottom:6px;font-weight:600"><span class="ko">기능이나 키 이름으로 찾기</span><span class="en">Find by name or key</span></label><input class="find" id="kf" autocomplete="off"><div class="keys" id="kl"><div><h3><span class="ko">메모</span><span class="en">Notes</span></h3><p><span><span class="ko">어디서나 빠른 메모</span><span class="en">Quick note anywhere</span></span><kbd>Win+Alt+N</kbd></p><p><span><span class="ko">새 메모</span><span class="en">New note</span></span><kbd>Ctrl+N</kbd></p><p><span><span class="ko">새 폴더</span><span class="en">New folder</span></span><kbd>Ctrl+Shift+N</kbd></p><p><span><span class="ko">빠른 이동</span><span class="en">Quick switch</span></span><kbd>Ctrl+P</kbd></p><p><span><span class="ko">명령 팔레트 (기능을 이름으로 찾기)</span><span class="en">Command palette</span></span><kbd>Ctrl+Shift+P</kbd></p><p><span><span class="ko">지금 저장</span><span class="en">Save now</span></span><kbd>Ctrl+S</kbd></p><p><span><span class="ko">고른 메모 합치기</span><span class="en">Merge selected notes</span></span><kbd>Ctrl+M</kbd></p><p><span><span class="ko">텍스트 파일 열기</span><span class="en">Open a text file</span></span><kbd>Ctrl+O</kbd></p><p><span><span class="ko">다른 이름으로 로컬 저장</span><span class="en">Save a local copy</span></span><kbd>Ctrl+Shift+S</kbd></p><p><span><span class="ko">방금 본 메모로 뒤로 / 앞으로</span><span class="en">Back / forward through notes</span></span><kbd><span class="ko">Alt+← / Alt+→</span><span class="en">Alt+← / Alt+→</span></kbd></p><p><span><span class="ko">삭제 / 완전 삭제</span><span class="en">Delete / delete permanently</span></span><kbd>Delete / Shift+Delete</kbd></p></div><div><h3><span class="ko">찾기</span><span class="en">Finding</span></h3><p><span><span class="ko">검색</span><span class="en">Search</span></span><kbd>Ctrl+F</kbd></p><p><span><span class="ko">다음 / 이전 검색어</span><span class="en">Next / previous match</span></span><kbd>Enter / Shift+Enter</kbd></p><p><span><span class="ko">찾아 바꾸기</span><span class="en">Replace</span></span><kbd>Ctrl+H</kbd></p><p><span><span class="ko">같은 글 하나 더 고르기</span><span class="en">Select the next occurrence</span></span><kbd>Alt+J</kbd></p><p><span><span class="ko">줄 번호로 이동</span><span class="en">Go to line</span></span><kbd>Ctrl+G</kbd></p></div><div><h3><span class="ko">줄과 목록</span><span class="en">Lines and lists</span></h3><p><span><span class="ko">체크 칸 넣기·체크·풀기</span><span class="en">Add, tick or untick a checkbox</span></span><kbd>Ctrl+Enter</kbd></p><p><span><span class="ko">목록 줄 들여쓰기 / 내어쓰기</span><span class="en">Indent / outdent a list line</span></span><kbd>Tab / Shift+Tab</kbd></p><p><span><span class="ko">줄 옮기기</span><span class="en">Move lines</span></span><kbd><span class="ko">Alt+↑ / Alt+↓</span><span class="en">Alt+↑ / Alt+↓</span></kbd></p><p><span><span class="ko">줄 복제</span><span class="en">Duplicate lines</span></span><kbd>Ctrl+D</kbd></p><p><span><span class="ko">줄 지우기</span><span class="en">Delete lines</span></span><kbd>Ctrl+Shift+K</kbd></p><p><span><span class="ko">아랫줄과 합치기</span><span class="en">Join with the next line</span></span><kbd>Ctrl+J</kbd></p><p><span><span class="ko">글이 시작하는 곳으로</span><span class="en">Start of the text</span></span><kbd>Home</kbd></p><p><span><span class="ko">지금 날짜·시각 넣기</span><span class="en">Insert date and time</span></span><kbd>F5</kbd></p><p><span><span class="ko">여러 군데 고르기</span><span class="en">Multiple cursors</span></span><kbd><span class="ko">Ctrl+클릭</span><span class="en">Ctrl+Click</span></kbd></p></div><div><h3><span class="ko">서식</span><span class="en">Formatting</span></h3><p><span><span class="ko">굵게 / 기울임 / 밑줄</span><span class="en">Bold / italic / underline</span></span><kbd>Ctrl+B / I / U</kbd></p><p><span><span class="ko">형광펜</span><span class="en">Highlight</span></span><kbd>Ctrl+Shift+H</kbd></p><p><span><span class="ko">방금 쓴 글자 색</span><span class="en">Last text color</span></span><kbd>Ctrl+Shift+C</kbd></p><p><span><span class="ko">큰 / 중간 / 작은 제목</span><span class="en">Large / medium / small heading</span></span><kbd>Ctrl+1 / 2 / 3</kbd></p><p><span><span class="ko">링크 넣기</span><span class="en">Insert a link</span></span><kbd>Ctrl+K</kbd></p><p><span><span class="ko">서식 없이 붙여넣기</span><span class="en">Paste without formatting</span></span><kbd>Ctrl+Shift+V</kbd></p></div><div><h3><span class="ko">화면과 창</span><span class="en">View and windows</span></h3><p><span><span class="ko">실행 취소 / 다시 실행</span><span class="en">Undo / redo</span></span><kbd>Ctrl+Z / Ctrl+Y</kbd></p><p><span><span class="ko">보기 ↔ 원문 편집</span><span class="en">View ↔ edit source</span></span><kbd>Ctrl+E</kbd></p><p><span><span class="ko">글자 크기 / 100%로</span><span class="en">Zoom / back to 100%</span></span><kbd><span class="ko">Ctrl+휠 / Ctrl+0</span><span class="en">Ctrl+Wheel / Ctrl+0</span></kbd></p><p><span><span class="ko">집중 모드</span><span class="en">Focus mode</span></span><kbd>F11</kbd></p><p><span><span class="ko">책갈피 달기 / 다음 책갈피</span><span class="en">Add a bookmark / next bookmark</span></span><kbd>Ctrl+F2 / F2</kbd></p><p><span><span class="ko">팝업 창 나란히 정렬</span><span class="en">Arrange pop-up notes</span></span><kbd>Ctrl+Alt+A</kbd></p><p><span><span class="ko">팝업 창 닫기, 메인 창 내리기</span><span class="en">Close a pop-up, minimize the main window</span></span><kbd>Ctrl+W</kbd></p><p><span><span class="ko">환경 설정</span><span class="en">Settings</span></span><kbd>Ctrl+,</kbd></p><p><span><span class="ko">기능 안내</span><span class="en">Built-in guide</span></span><kbd>F1</kbd></p><p><span><span class="ko">모든 단축키 보기</span><span class="en">All shortcuts</span></span><kbd>Ctrl+/</kbd></p></div></div><p id="kn" hidden style="color:var(--sub)"><span class="ko">맞는 단축키가 없습니다.</span><span class="en">No matching shortcuts.</span></p></section>
+<section id="faq"><h2><span class="ko">자주 묻는 질문</span><span class="en">FAQ</span></h2><details><summary><span class="ko">무료인가요?</span><span class="en">Is it free?</span></summary><p><span class="ko">네, 개인·회사 모두 무료입니다. 광고도 없습니다.</span><span class="en">Yes, for personal and business use. No ads.</span></p></details><details><summary><span class="ko">구글 드라이브가 없어도 쓸 수 있나요?</span><span class="en">Do I need Google Drive?</span></summary><p><span class="ko">네. 원드라이브, 드롭박스, iCloud, 시놀로지, MEGA, 네이버 MYBOX 폴더로도 됩니다. 단, 모든 PC가 같은 클라우드를 써야 합니다. PC 한 대에서만 쓴다면 아무 폴더에나 저장해도 됩니다.</span><span class="en">No. OneDrive, Dropbox, iCloud, Synology, MEGA and Naver MYBOX folders work too, as long as every PC uses the same one. On a single PC any folder will do.</span></p></details><details><summary><span class="ko">“Windows의 PC 보호” 창이 떠요.</span><span class="en">“Windows protected your PC” appears.</span></summary><p><span class="ko"><b>추가 정보 → 실행</b>을 누르세요. 개인이 만든 프로그램이라 코드 서명이 없어서 뜨는 안내이며, 처음 한 번만 뜹니다.</span><span class="en">Click <b>More info → Run anyway</b>. The program has no code signature, so Windows shows this once.</span></p></details><details><summary><span class="ko">백신이 DriveMemo.exe를 막아요.</span><span class="en">My antivirus blocks DriveMemo.exe.</span></summary><p><span class="ko">서명 없는 개인 제작 프로그램이라 생기는 오탐일 수 있습니다. 백신의 예외 목록에 추가하세요.</span><span class="en">This is likely a false positive because the program is unsigned. Add it to your antivirus exceptions.</span></p></details><details><summary><span class="ko">두 PC에서 같은 메모를 동시에 고치면요?</span><span class="en">What if I edit the same note on two PCs at once?</span></summary><p><span class="ko">한쪽을 “충돌 사본” 메모로 따로 저장해서 어느 쪽 내용도 잃지 않습니다.</span><span class="en">One side is kept as a separate “conflict copy”, so nothing is lost.</span></p></details><details><summary><span class="ko">실수로 지웠거나 예전 내용으로 돌리고 싶어요.</span><span class="en">I deleted a note or want an earlier version back.</span></summary><p><span class="ko">지운 메모는 <b>파일 → 휴지통 보기</b>에서 되살립니다. 내용을 잘못 고쳤다면 메모를 오른쪽 클릭 → <b>변경 기록</b>에서 되돌리세요.</span><span class="en">Restore deleted notes from <b>File → View Trash…</b>. For an earlier version, right-click the note → <b>Version History…</b>.</span></p></details><details><summary><span class="ko">동기화 폴더 연결이 끊기면요?</span><span class="en">What if the sync folder is disconnected?</span></summary><p><span class="ko">계속 쓸 수 있습니다. 끊긴 동안 쓴 글은 이 PC(와 보조 백업)에 임시로 두었다가 다시 연결되면 저절로 반영됩니다. 연결 상태는 위쪽 줄 오른쪽에 보입니다.</span><span class="en">Keep writing. Changes are stored on this PC (and the secondary backup) and applied when the connection returns. The status is shown at the top right.</span></p></details><details><summary><span class="ko">메모는 어디에 저장되나요?</span><span class="en">Where are my notes stored?</span></summary><p><span class="ko">처음에 정한 메모 폴더(예: <code>내 드라이브\DriveMemo\notes</code>)에 텍스트 파일로 저장됩니다. 첨부는 그 옆 <code>attachments</code>, 지운 메모는 <code>trash</code> 폴더에 있습니다.</span><span class="en">As text files in the folder you chose (such as <code>My Drive\DriveMemo\notes</code>). Attachments are in <code>attachments</code> next to it, deleted notes in <code>trash</code>.</span></p></details><details><summary><span class="ko">휴대폰에서도 쓸 수 있나요?</span><span class="en">Can I use it on my phone?</span></summary><p><span class="ko">지금은 윈도우 PC 전용입니다. 안드로이드판을 준비 중입니다 (테스트 빌드 완료).</span><span class="en">For now it runs on Windows PCs only. An Android version is in progress (test build done).</span></p></details><details><summary><span class="ko">영어로 쓸 수 있나요?</span><span class="en">How do I switch the language?</span></summary><p><span class="ko"><b>설정 → 환경 설정 → 언어</b>에서 English를 고르고 다시 시작하면 됩니다. 새 PC에서는 윈도우 언어로 시작합니다.</span><span class="en"><b>Options → Settings… → Language</b>, then restart. A new PC starts in your Windows language.</span></p></details><details><summary><span class="ko">업데이트할 때 “파일이 사용 중”이라고 나와요.</span><span class="en">Updating says the file is in use.</span></summary><p><span class="ko">DriveMemo를 완전히 끈 뒤 다시 하세요. 트레이로 내려가 있다면 트레이 아이콘 오른쪽 클릭 → 종료.</span><span class="en">Quit DriveMemo completely and try again. If it is in the tray, right-click the tray icon → Exit.</span></p></details><details><summary><span class="ko">오류 창이 떴거나 갑자기 꺼졌어요.</span><span class="en">It showed an error or closed suddenly.</span></summary><p><span class="ko">내용이 <code>%APPDATA%\DriveMemo\error.log</code>에 남고, 개발자에게 보낼지 묻습니다. 그때 보내지 않았다면 <b>도움말 → 오류 기록 보내기</b>로 보내 주시면 고치겠습니다.</span><span class="en">The details are saved to <code>%APPDATA%\DriveMemo\error.log</code>, and DriveMemo offers to send them. You can also send them later with <b>Help → Send Error Log…</b>.</span></p></details><details><summary><span class="ko">지우려면 어떻게 하나요?</span><span class="en">How do I uninstall it?</span></summary><p><span class="ko">환경 설정에서 “윈도우 시작 시 자동 실행”을 끄고, DriveMemo를 끈 뒤 폴더를 지우면 됩니다. 이 PC 설정까지 지우려면 <code>%APPDATA%\DriveMemo</code>, <code>%LOCALAPPDATA%\DriveMemo</code>도 지웁니다. 메모 폴더는 따로 지우기 전까지 남습니다.</span><span class="en">Turn off “Start with Windows” in settings, quit DriveMemo and delete its folder. To remove this PC's settings, also delete <code>%APPDATA%\DriveMemo</code> and <code>%LOCALAPPDATA%\DriveMemo</code>. Your notes folder stays until you delete it.</span></p></details></section>
+<section id="contact" style="padding-bottom:0"><h2><span class="ko">문의</span><span class="en">Contact</span></h2><p><span class="ko">DriveMemo 안에서 <b>도움말 → 개발자에게 의견 보내기</b>로 불편한 점이나 원하는 기능을 보내 주세요.</span><span class="en">Use <b>Help → Send Feedback to Developer…</b> inside DriveMemo.</span></p></section>
+</div></div></main>
 <footer><script>DM.footer()</script></footer>
+<script>{
+const q=document.getElementById('kf'),rows=[...document.querySelectorAll('#kl p')],gs=[...document.querySelectorAll('#kl>div')];
+q.oninput=()=>{const s=q.value.toLowerCase().replace(/\s/g,'');rows.forEach(p=>p.hidden=!p.textContent.toLowerCase().replace(/\s/g,'').includes(s));gs.forEach(g=>g.hidden=![...g.querySelectorAll('p')].some(p=>!p.hidden));document.getElementById('kn').hidden=rows.some(p=>!p.hidden)};
+const ls=[...document.querySelectorAll('.toc a')],io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)ls.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-10% 0px -80% 0px'});
+document.querySelectorAll('.help section').forEach(s=>io.observe(s));
+}</script>
 </body>
 </html>
