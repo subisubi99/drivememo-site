@@ -38,100 +38,100 @@
 
 ## 0.57.1 (2026-12-23)
 
-- Fixed a freeze after changing the data folder while the cloud was still downloading files (you now see the progress and can cancel)
-- Fixed a possible 'not responding' at startup when the cloud is slow (the window opens first and your notes fill in once they are ready)
+- 修复更改数据文件夹后，云端仍在下载文件时程序卡住的问题（现在会显示进度，并可取消）
+- 修复云端较慢时启动可能出现“未响应”的问题（先打开窗口，笔记准备好后再显示）
 
 ## 0.57.0 (2026-12-22)
 
-- A refreshed main window: the menu row doubles as the title bar, toolbar buttons are icons, and text sits in a comfortable centered column (change the width in Settings)
-- The note list shows preview lines, 'minutes ago', and badges for pictures, PDFs and documents (the button by the search box switches between 1 line, 2 lines and off)
-- Folders can have colors and be pinned to the top, and several folders can be selected and moved, colored or pinned at once
-- What you do in the list (creating, renaming and moving folders, colors, pins, marks, moving to the Trash and more) can be undone with Ctrl+Z / Ctrl+Y, and so can moving or resizing windows
-- Attachments undo too: Ctrl+Z takes the picture out of the text, once more removes the attached file (to the Trash)
-- New favorite marks: heart, flag, check, exclamation and question mark (right-click the mark to pick one; other PCs show them once they are on 0.57 too)
-- Pictures added in File Explorer to the attachment folder of an open note appear in the note by themselves, and disappear from it when deleted there
-- New animation setting: On / Follow Windows / Off (Settings → Theme)
-- Clicking the main window no longer brings pop-up notes to the front (you can turn the old behavior back on)
-- Ctrl+W closes a pop-up note back to the list, and minimizes the main window
-- Faster: notes are saved in the background, and list scrolling, switching notes, the Settings window and restoring the app are smoother
-- Safer saving: text kept on this PC while the sync folder is offline and edits from other PCs no longer overwrite each other
-- The secondary backup no longer stops at an attachment folder it cannot read and finishes the rest
+- 主窗口焕然一新：菜单行兼作标题栏，工具栏按钮改为图标，文字排在舒适的居中栏中（可在设置中更改宽度）
+- 笔记列表显示预览行、“几分钟前”，以及图片、PDF 和文档标记（搜索框旁的按钮可在 1 行、2 行和关闭之间切换）
+- 文件夹可以设置颜色并置顶，还可以同时选中多个文件夹一起移动、设置颜色或置顶
+- 在列表中的操作（新建、重命名和移动文件夹、颜色、置顶、标记、移到回收站等）可用 Ctrl+Z / Ctrl+Y 撤销和重做，移动窗口和调整窗口大小也可以
+- 附件也能撤销：按 Ctrl+Z 会从正文中移除图片，再按一次会移除附加的文件（移到回收站）
+- 新增收藏标记：爱心、旗帜、对勾、感叹号和问号（右键单击标记即可选择；其他电脑升级到 0.57 后也会显示）
+- 在资源管理器中放入已打开笔记附件文件夹的图片会自动出现在笔记中，在那里删除后也会从笔记中消失
+- 新增动画设置：开启 / 跟随 Windows / 关闭（设置 → 主题）
+- 单击主窗口不再把浮动笔记带到最前（可以改回原来的方式）
+- Ctrl+W 会关闭浮动笔记并放回列表，在主窗口中则是最小化
+- 更快：笔记在后台保存，列表滚动、切换笔记、设置窗口和还原程序都更加流畅
+- 保存更安全：同步文件夹离线时留在此电脑上的文字与其他电脑的修改不再互相覆盖
+- 辅助备份遇到无法读取的附件文件夹时不再中断，会继续完成其余部分
 
 ## 0.56.1 (2026-12-17)
 
-- No longer reports a brief freeze right after starting Windows or waking from sleep as an error (it was waiting for Windows to get the screen ready; now only noted in the log)
+- 刚启动 Windows 或从睡眠中唤醒后的短暂卡顿不再当作错误报告（那是在等待 Windows 准备屏幕，现在只写入记录）
 
 ## 0.56.0 (2026-12-12)
 
-- Text color and highlight color: select text, then Format → Text Color / Highlight Color, or use the color buttons on the top bar (only the selection changes; Ctrl+Shift+C / Ctrl+Shift+H reuse the last color)
-- A color picker (color wheel and hex code) and up to 10 saved colors, shared by all your PCs
-- Note colors: right-click a note → Note Color (a color strip in the list); type color:red in the search box to show only those notes
-- Korean initial-consonant search (ㅎㄱㄷ finds 홍길동), and English typed on the Korean layout is found too
-- Saved and recent searches: earlier searches appear under the search box as you type; funnel → Save This Search (shared by all PCs)
-- Paste as plain text (Ctrl+Shift+V)
-- Arrange popup windows side by side (Ctrl+Alt+A or the Popup Notes menu): this monitor or all monitors, undo right away with Ctrl+Z
-- Right double-click a note in the list to open it with your saved window layout; the list's right-click menu is grouped by kind
-- Formatting marks (** and {red} etc.) are now hidden even on the caret line by default; hold the left Alt key to peek at them
-- All right-click menus use the new look (drag the handle at the top to move one, and it remembers the spot); menu bar menus open on hover
-- Safer saving: notes are written to a temporary file first and then swapped in, and settings changed on two PCs are merged key by key instead of overwritten
-- 'Floating notes' are now called 'popup notes' in Korean, a shorter connection button, fixed a freeze while checking real files changed on other PCs, and many other fixes
+- 文字颜色和高亮颜色：选中文字后使用 格式 → 文字颜色 / 高亮颜色，或顶部的颜色按钮（只改变选中的部分；Ctrl+Shift+C / Ctrl+Shift+H 沿用上次的颜色）
+- 颜色选择器（色轮和十六进制代码），最多保存 10 种颜色，所有电脑共用
+- 笔记颜色：右键单击笔记 → 笔记颜色（在列表中显示色条）；在搜索框中输入 color:red 即可只看这些笔记
+- 韩语首辅音搜索（ㅎㄱㄷ 可找到 홍길동），用韩语键盘误打的英文也能找到
+- 已保存和最近的搜索：输入时搜索框下方会显示以前的搜索；漏斗按钮 → 保存此搜索（所有电脑共用）
+- 粘贴为纯文本 (Ctrl+Shift+V)
+- 并排排列浮动窗口（Ctrl+Alt+A 或浮动笔记菜单）：可选当前显示器或所有显示器，按 Ctrl+Z 可立即撤销
+- 在列表中右键双击笔记，会以你保存的窗口布局打开；列表的右键菜单按类别分组
+- 格式标记（** 和 {red} 等）现在默认在光标所在行也会隐藏；按住左 Alt 键可临时查看
+- 所有右键菜单都换成新外观（拖动顶部的手柄可移动，并会记住位置）；鼠标指向菜单栏即可打开菜单
+- 保存更安全：笔记先写入临时文件再替换；两台电脑上更改的设置会逐项合并，而不是互相覆盖
+- 韩语界面中“浮动笔记”改称“弹出笔记”，连接按钮更短，修复检查其他电脑上更改的实际文件时卡住的问题，以及许多其他修复
 
 ## 0.55.0 (2026-12-10)
 
-- / insert menu: type / at the start of a line to insert a checkbox, heading, table, date, link or template (keep typing to narrow it, / Enter repeats the last one, Esc keeps a plain /) — at first a faint hint shows on empty lines
-- Command palette (Ctrl+Shift+P): find any menu or right-click command by name and run it
-- Back and Forward (Alt+← →, mouse side buttons): move between the notes you just viewed, like a browser
-- Outline pane (Ctrl+Shift+O): the note's # headings on the right; click one to jump there
-- #tags and [[note links]]: click #word to search that tag, click [[title]] to open that note (typing [[ opens a picker)
-- Search filters: folder:name · mark: · has:attach · #tag · -exclude — or pick them from the funnel button. Results found inside attached documents show where, e.g. 'PDF p. 27'
-- More in Replace (Ctrl+H): whole word, regex, a preview before replacing, and common fixes (remove blank lines, join lines copied from a PDF, etc.)
-- Select occurrences: Alt+J adds the next one, Ctrl+Shift+L selects all — then type to change them all at once
-- Template fields: names like {customer} in a template are asked for before inserting
-- Show whitespace (Ctrl+Shift+8), and export to Markdown or HTML (Save As)
-- The secondary backup keeps earlier versions of each note by date, and you can restore one from the note's right-click menu (30 days)
-- Changes from other PCs are read in the background, so large incoming notes no longer freeze the window, and titles, folders and marks changed on two PCs at once are merged
-- Right-click a picture or GIF → Copy Image, monitor info in error reports, smoother text in search boxes, and many other fixes
+- / 插入菜单：在行首输入 / 可插入复选框、标题、表格、日期、链接或模板（继续输入可缩小范围，/ Enter 重复上一次，Esc 保留普通的 /）；初期会在空行显示淡淡的提示
+- 命令面板 (Ctrl+Shift+P)：按名称查找并运行任意菜单或右键命令
+- 后退和前进（Alt+← →、鼠标侧键）：像浏览器一样在刚看过的笔记之间切换
+- 大纲栏 (Ctrl+Shift+O)：在右侧显示笔记的 # 标题，单击即可跳转
+- #标签 和 [[笔记链接]]：单击 #词 可搜索该标签，单击 [[标题]] 可打开该笔记（输入 [[ 会出现选择列表）
+- 搜索筛选：folder:名称 · mark: · has:attach · #标签 · -排除词，也可以从漏斗按钮中选择。在附件文档中找到的结果会显示位置，例如“PDF 第 27 页”
+- 替换功能增强 (Ctrl+H)：全字匹配、正则表达式、替换前预览，以及常用整理（删除空行、合并从 PDF 复制的行等）
+- 选择相同内容：Alt+J 添加下一处，Ctrl+Shift+L 全部选中，然后输入即可一次全部修改
+- 模板输入项：模板中 {customer} 这样的名称会在插入前询问
+- 显示空白字符 (Ctrl+Shift+8)，以及导出为 Markdown 或 HTML（另存为）
+- 辅助备份会按日期保留每条笔记的早期版本，可从笔记的右键菜单恢复（30 天）
+- 其他电脑的更改改为在后台读取，收到大量内容时窗口不再卡住；两台电脑同时更改的标题、文件夹和标记会合并
+- 右键单击图片或 GIF → 复制图片，错误报告中加入显示器信息，搜索框文字更平滑，以及许多其他修复
 
 ## 0.54.1 (2026-12-04)
 
-- Fixed a long freeze when opening the font list in Settings on PCs with many fonts
+- 修复在字体很多的电脑上，打开设置中的字体列表时长时间卡住的问题
 
 ## 0.54.0 (2026-12-02)
 
-- Besides Google Drive, you can now sync through OneDrive, Dropbox, iCloud, Synology, MEGA or Naver MYBOX folders
-- On first run you choose the main sync folder and the secondary backup separately (also in Change Data Folder)
-- The secondary backup folder is now set per PC (the same NAS can have a different path on each PC)
-- The connection status at the right of the menu bar is more accurate — it also shows when the cloud app isn't running or the backup is failing
-- You can change the data folder right from the Sync Status window
-- Animated GIFs now play inside the editor and in the image viewer
-- Attaching a picture shows it in the note right away, and deleting the attachment removes it too (can be turned off in Settings)
-- The editor's right-click menu no longer flashes
-- Matching bracket highlights now fit the character size
-- Fixed freezes when opening notes with many pictures and when following source files
-- Fixed an error when typing special characters on an [Attachment] line
-- Fixed the status bar font button text touching its border on monitors with a different scale (e.g. 150%)
-- Notes and backups from the previous data folder no longer get mixed in when you change the data folder
+- 除了 Google 云端硬盘，现在还可以通过 OneDrive、Dropbox、iCloud、Synology、MEGA 或 Naver MYBOX 文件夹同步
+- 首次运行时可分别选择主同步文件夹和辅助备份（在“更改数据文件夹”中也可以）
+- 辅助备份文件夹现在按电脑分别设置（同一个 NAS 在每台电脑上的路径可能不同）
+- 菜单栏右侧的连接状态更准确，云端应用未运行或备份失败时也会显示
+- 可以直接在同步状态窗口中更改数据文件夹
+- GIF 动图现在可以在编辑器和图片查看器中播放
+- 附加图片后会立即显示在笔记中，删除附件时也会一并移除（可在设置中关闭）
+- 编辑器的右键菜单不再闪烁
+- 配对括号的突出显示现在与字符大小一致
+- 修复打开含有许多图片的笔记时，以及跟随源文件时卡住的问题
+- 修复在 [Attachment] 行输入特殊字符时出错的问题
+- 修复在缩放比例不同（如 150%）的显示器上，状态栏字体按钮的文字贴到边框的问题
+- 更改数据文件夹时，之前数据文件夹的笔记和备份不再混入
 
 ## 0.53.0 (2026-12-01)
 
-- Much easier editing: fold under # headings (▾, Ctrl+Shift+[), line numbers, word wrap off, focus mode (F11), go to line (Ctrl+G), word count (Ctrl+Shift+G)
-- Column block selection: Alt+drag, or F4 like Hangul (F4 twice locks it until Esc, Ctrl+Alt+drag adds more boxes) — typing or deleting goes into every line
-- Smart brackets and quotes: typing ( gives (), the closer is stepped over, an empty pair goes with one Backspace, and Enter at the end of an unclosed line closes it
-- Matching brackets are highlighted (Delete before one removes the pair, right-click → Remove Brackets), and so is the same word (F3 / Shift+F3 for next / previous)
-- Wrap the selection (type * ( [ with text selected), insert links (Ctrl+K, or paste an address over selected text), change case (Ctrl+Shift+U), jump by paragraph (Ctrl+↑↓)
-- > quotes show a side bar and --- a divider line · Character map (Ctrl+F10, a symbol table like Hangul + the emoji panel)
-- Auto-capitalize English sentences · fixing words typed in the wrong Korean/English mode now also works mid-word, over a selection and in column blocks (with a button to convert undone words again)
-- Attached pictures show right under their line in the editor · the image viewer zooms and pans smoothly on the graphics card (up to 120Hz monitors)
-- Checklists: checking a header checks the items under it · checked items move to the bottom (setting; unchecking puts them back) · tip bubbles for list tricks
-- Note list: click the 📌 to pin or unpin, and hover the icons before a title for a short hint · double-click the character count in the status bar for word count
-- The editing settings are split into five pages: Editor, Formatting, Typing, Lists & Checkboxes, Selection Buttons
-- Fixes: search inside a PDF in a floating window, a freeze after Ctrl+Z, the error report window cut off on monitors with a different scale, tip bubbles flickering, and notes with many pictures stuttering
+- 编辑更方便：按 # 标题折叠（▾、Ctrl+Shift+[）、行号、关闭自动换行、专注模式 (F11)、转到行 (Ctrl+G)、字数统计 (Ctrl+Shift+G)
+- 列块选择：Alt+拖动，或像 Hangul（韩文办公软件）那样按 F4（按两次 F4 会锁定到按 Esc 为止，Ctrl+Alt+拖动可增加区域）；输入或删除会作用于每一行
+- 智能括号和引号：输入 ( 会得到 ()，再输入右括号会直接跳过，空括号按一次 Backspace 即可删除，在未闭合的行尾按 Enter 会自动补上
+- 突出显示配对的括号（在括号前按 Delete 会删除一对，或右键单击 → 去掉括号），相同的词也会突出显示（F3 / Shift+F3 跳到下一处 / 上一处）
+- 为所选文字加上符号（选中后输入 * ( [）、插入链接（Ctrl+K，或在选中的文字上粘贴网址）、更改大小写 (Ctrl+Shift+U)、按段落移动 (Ctrl+↑↓)
+- > 引用显示侧边线，--- 显示分隔线 · 字符映射表（Ctrl+F10，类似 Hangul 的符号表加表情符号面板）
+- 英文句首自动大写 · 韩英输入模式打错的词，现在在词中间、所选内容和列块中也能更正（并有按钮可再次转换已撤销的词）
+- 附加的图片会直接显示在编辑器中对应行的下方 · 图片查看器使用显卡平滑缩放和拖动（最高支持 120Hz 显示器）
+- 清单：勾选上级项目会同时勾选其下的项目 · 勾选的项目移到底部（可在设置中选择，取消勾选会移回原处）· 列表技巧的提示气泡
+- 笔记列表：单击 📌 可置顶或取消置顶，鼠标指向标题前的图标会显示简短说明 · 双击状态栏的字符数可统计字数
+- 编辑相关设置分为五页：编辑器、格式、输入、列表和复选框、选择按钮
+- 修复：在浮动窗口的 PDF 中搜索、按 Ctrl+Z 后卡住、错误报告窗口在缩放比例不同的显示器上被截断、提示气泡闪烁，以及图片较多的笔记卡顿
 
 ## 0.52.1 (2026-11-30)
 
-- Formatting fixes: italic now works on highlighted or struck-through text, and stacked formats no longer get their marks tangled
-- Clear Formatting removes all stacked formats in one go
-- Pressing the same format button (B and so on) again removes it, even across several lines or mixed with other formats (it used to add the marks again)
-- Applying a format, heading, checkbox, bullet or text size to part of several lines keeps exactly that selection (it used to select whole lines)
-- Bold and italic now apply properly even when the selection starts in the middle of a word or next to a symbol
+- 格式修复：斜体现在可用于高亮或带删除线的文字，叠加的格式标记不再混乱
+- “清除格式”会一次清除所有叠加的格式
+- 再次按同一个格式按钮（如 B）会取消该格式，即使跨越多行或与其他格式混用也一样（以前会重复添加标记）
+- 对多行中的一部分应用格式、标题、复选框、项目符号或文字大小时，会保持原来的选择范围（以前会变成选中整行）
+- 即使选择从词的中间或符号旁边开始，粗体和斜体现在也能正确应用
 

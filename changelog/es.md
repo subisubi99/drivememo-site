@@ -38,100 +38,100 @@
 
 ## 0.57.1 (2026-12-23)
 
-- Fixed a freeze after changing the data folder while the cloud was still downloading files (you now see the progress and can cancel)
-- Fixed a possible 'not responding' at startup when the cloud is slow (the window opens first and your notes fill in once they are ready)
+- Corregido un bloqueo al cambiar la carpeta de datos mientras la nube aún descargaba archivos (ahora se ve el progreso y se puede cancelar)
+- Corregido un posible «no responde» al iniciar cuando la nube va lenta (primero se abre la ventana y las notas aparecen cuando están listas)
 
 ## 0.57.0 (2026-12-22)
 
-- A refreshed main window: the menu row doubles as the title bar, toolbar buttons are icons, and text sits in a comfortable centered column (change the width in Settings)
-- The note list shows preview lines, 'minutes ago', and badges for pictures, PDFs and documents (the button by the search box switches between 1 line, 2 lines and off)
-- Folders can have colors and be pinned to the top, and several folders can be selected and moved, colored or pinned at once
-- What you do in the list (creating, renaming and moving folders, colors, pins, marks, moving to the Trash and more) can be undone with Ctrl+Z / Ctrl+Y, and so can moving or resizing windows
-- Attachments undo too: Ctrl+Z takes the picture out of the text, once more removes the attached file (to the Trash)
-- New favorite marks: heart, flag, check, exclamation and question mark (right-click the mark to pick one; other PCs show them once they are on 0.57 too)
-- Pictures added in File Explorer to the attachment folder of an open note appear in the note by themselves, and disappear from it when deleted there
-- New animation setting: On / Follow Windows / Off (Settings → Theme)
-- Clicking the main window no longer brings pop-up notes to the front (you can turn the old behavior back on)
-- Ctrl+W closes a pop-up note back to the list, and minimizes the main window
-- Faster: notes are saved in the background, and list scrolling, switching notes, the Settings window and restoring the app are smoother
-- Safer saving: text kept on this PC while the sync folder is offline and edits from other PCs no longer overwrite each other
-- The secondary backup no longer stops at an attachment folder it cannot read and finishes the rest
+- Ventana principal renovada: la fila de menús hace de barra de título, los botones son iconos y el texto queda en una cómoda columna centrada (el ancho se cambia en Configuración)
+- La lista de notas muestra líneas de vista previa, «hace unos minutos» e insignias de imágenes, PDF y documentos (el botón junto al cuadro de búsqueda alterna entre 1 línea, 2 líneas y desactivado)
+- Las carpetas pueden tener color y fijarse arriba, y se pueden seleccionar varias para moverlas, colorearlas o fijarlas a la vez
+- Lo que haces en la lista (crear, renombrar y mover carpetas, colores, fijar, marcas, enviar a la papelera y más) se deshace y rehace con Ctrl+Z / Ctrl+Y, igual que mover ventanas o cambiar su tamaño
+- Los adjuntos también se deshacen: Ctrl+Z quita la imagen del texto y, si lo pulsas otra vez, quita el archivo adjunto (va a la papelera)
+- Nuevas marcas de favorito: corazón, bandera, visto, exclamación e interrogación (clic derecho en la marca para elegir; los demás PC las muestran cuando también tienen la 0.57)
+- Las imágenes que añades en el Explorador a la carpeta de adjuntos de una nota abierta aparecen solas en la nota, y desaparecen de ella si las borras allí
+- Nuevo ajuste de animaciones: activadas / según Windows / desactivadas (Configuración → Tema)
+- Al hacer clic en la ventana principal, las notas flotantes ya no pasan al frente (puedes volver al comportamiento anterior)
+- Ctrl+W cierra una nota flotante y la devuelve a la lista; en la ventana principal, la minimiza
+- Más rápido: las notas se guardan en segundo plano, y el desplazamiento de la lista, el cambio de nota, la ventana de configuración y la restauración del programa son más fluidos
+- Guardado más seguro: el texto que queda en este PC mientras la carpeta de sincronización está sin conexión y los cambios de otros PC ya no se sobrescriben entre sí
+- La copia de seguridad secundaria ya no se detiene si no puede leer una carpeta de adjuntos y termina el resto
 
 ## 0.56.1 (2026-12-17)
 
-- No longer reports a brief freeze right after starting Windows or waking from sleep as an error (it was waiting for Windows to get the screen ready; now only noted in the log)
+- Un breve bloqueo justo después de iniciar Windows o salir de la suspensión ya no se notifica como error (esperaba a que Windows preparase la pantalla; ahora solo queda anotado en el registro)
 
 ## 0.56.0 (2026-12-12)
 
-- Text color and highlight color: select text, then Format → Text Color / Highlight Color, or use the color buttons on the top bar (only the selection changes; Ctrl+Shift+C / Ctrl+Shift+H reuse the last color)
-- A color picker (color wheel and hex code) and up to 10 saved colors, shared by all your PCs
-- Note colors: right-click a note → Note Color (a color strip in the list); type color:red in the search box to show only those notes
-- Korean initial-consonant search (ㅎㄱㄷ finds 홍길동), and English typed on the Korean layout is found too
-- Saved and recent searches: earlier searches appear under the search box as you type; funnel → Save This Search (shared by all PCs)
-- Paste as plain text (Ctrl+Shift+V)
-- Arrange popup windows side by side (Ctrl+Alt+A or the Popup Notes menu): this monitor or all monitors, undo right away with Ctrl+Z
-- Right double-click a note in the list to open it with your saved window layout; the list's right-click menu is grouped by kind
-- Formatting marks (** and {red} etc.) are now hidden even on the caret line by default; hold the left Alt key to peek at them
-- All right-click menus use the new look (drag the handle at the top to move one, and it remembers the spot); menu bar menus open on hover
-- Safer saving: notes are written to a temporary file first and then swapped in, and settings changed on two PCs are merged key by key instead of overwritten
-- 'Floating notes' are now called 'popup notes' in Korean, a shorter connection button, fixed a freeze while checking real files changed on other PCs, and many other fixes
+- Color de texto y de resaltado: selecciona texto y usa Formato → Color de texto / Color de resaltado, o los botones de color de la barra superior (solo cambia la selección; Ctrl+Shift+C / Ctrl+Shift+H repiten el último color)
+- Selector de color (rueda de color y código hexadecimal) y hasta 10 colores guardados, compartidos por todos tus PC
+- Color de nota: clic derecho en una nota → Color de nota (se ve una franja de color en la lista); escribe color:red en el cuadro de búsqueda para ver solo esas notas
+- Búsqueda coreana por consonantes iniciales (ㅎㄱㄷ encuentra 홍길동); también se encuentra el inglés escrito con el teclado coreano
+- Búsquedas guardadas y recientes: al escribir, las búsquedas anteriores aparecen bajo el cuadro de búsqueda; embudo → Guardar esta búsqueda (compartidas por todos los PC)
+- Pegar como texto sin formato (Ctrl+Shift+V)
+- Organiza las ventanas flotantes una al lado de otra (Ctrl+Alt+A o el menú Notas flotantes): este monitor o todos, y se deshace al momento con Ctrl+Z
+- Doble clic derecho en una nota de la lista para abrirla con tu diseño de ventana guardado; el menú contextual de la lista está agrupado por tipo
+- Las marcas de formato (**, {red}, etc.) ahora se ocultan de forma predeterminada también en la línea del cursor; mantén pulsada la tecla Alt izquierda para verlas un momento
+- Todos los menús contextuales tienen el nuevo aspecto (arrastra el asa superior para moverlos y recuerdan el sitio); los menús de la barra se abren al pasar el ratón
+- Guardado más seguro: las notas se escriben primero en un archivo temporal y luego se sustituyen, y los ajustes cambiados en dos PC se combinan uno a uno en lugar de sobrescribirse
+- En coreano, las «notas flotantes» se llaman ahora «notas emergentes»; botón de conexión más corto; corregido un bloqueo al comprobar archivos reales cambiados en otros PC, y muchas correcciones más
 
 ## 0.55.0 (2026-12-10)
 
-- / insert menu: type / at the start of a line to insert a checkbox, heading, table, date, link or template (keep typing to narrow it, / Enter repeats the last one, Esc keeps a plain /) — at first a faint hint shows on empty lines
-- Command palette (Ctrl+Shift+P): find any menu or right-click command by name and run it
-- Back and Forward (Alt+← →, mouse side buttons): move between the notes you just viewed, like a browser
-- Outline pane (Ctrl+Shift+O): the note's # headings on the right; click one to jump there
-- #tags and [[note links]]: click #word to search that tag, click [[title]] to open that note (typing [[ opens a picker)
-- Search filters: folder:name · mark: · has:attach · #tag · -exclude — or pick them from the funnel button. Results found inside attached documents show where, e.g. 'PDF p. 27'
-- More in Replace (Ctrl+H): whole word, regex, a preview before replacing, and common fixes (remove blank lines, join lines copied from a PDF, etc.)
-- Select occurrences: Alt+J adds the next one, Ctrl+Shift+L selects all — then type to change them all at once
-- Template fields: names like {customer} in a template are asked for before inserting
-- Show whitespace (Ctrl+Shift+8), and export to Markdown or HTML (Save As)
-- The secondary backup keeps earlier versions of each note by date, and you can restore one from the note's right-click menu (30 days)
-- Changes from other PCs are read in the background, so large incoming notes no longer freeze the window, and titles, folders and marks changed on two PCs at once are merged
-- Right-click a picture or GIF → Copy Image, monitor info in error reports, smoother text in search boxes, and many other fixes
+- Menú de inserción /: escribe / al principio de una línea para insertar una casilla, un título, una tabla, la fecha, un enlace o una plantilla (sigue escribiendo para filtrar, / Enter repite lo último, Esc deja la /); al principio se ve una pista tenue en las líneas vacías
+- Paleta de comandos (Ctrl+Shift+P): busca cualquier comando de los menús por su nombre y ejecútalo
+- Atrás y adelante (Alt+← →, botones laterales del ratón): muévete entre las notas que acabas de ver, como en un navegador
+- Panel de esquema (Ctrl+Shift+O): los títulos # de la nota a la derecha; haz clic en uno para ir allí
+- #etiquetas y [[enlaces a notas]]: haz clic en #palabra para buscar esa etiqueta y en [[título]] para abrir esa nota (al escribir [[ se abre una lista para elegir)
+- Filtros de búsqueda: folder:nombre · mark: · has:attach · #etiqueta · -excluir, o elígelos con el botón del embudo. Los resultados dentro de documentos adjuntos indican el lugar, p. ej. «PDF, pág. 27»
+- Más opciones en Reemplazar (Ctrl+H): palabra completa, expresiones regulares, vista previa antes de reemplazar y arreglos habituales (quitar líneas vacías, unir líneas copiadas de un PDF, etc.)
+- Selecciona repeticiones: Alt+J añade la siguiente y Ctrl+Shift+L las selecciona todas; después escribe para cambiarlas a la vez
+- Campos en plantillas: los nombres como {customer} se preguntan antes de insertar la plantilla
+- Mostrar espacios en blanco (Ctrl+Shift+8) y exportar a Markdown o HTML (Guardar como)
+- La copia de seguridad secundaria conserva por fecha las versiones anteriores de cada nota, y puedes restaurar una desde el menú contextual de la nota (30 días)
+- Los cambios de otros PC se leen en segundo plano, así que la ventana ya no se bloquea cuando llegan muchos; los títulos, carpetas y marcas cambiados en dos PC a la vez se combinan
+- Clic derecho en una imagen o GIF → Copiar imagen, datos del monitor en los informes de error, texto más suave en los cuadros de búsqueda y muchas correcciones más
 
 ## 0.54.1 (2026-12-04)
 
-- Fixed a long freeze when opening the font list in Settings on PCs with many fonts
+- Corregido un bloqueo largo al abrir la lista de fuentes en Configuración en PC con muchas fuentes
 
 ## 0.54.0 (2026-12-02)
 
-- Besides Google Drive, you can now sync through OneDrive, Dropbox, iCloud, Synology, MEGA or Naver MYBOX folders
-- On first run you choose the main sync folder and the secondary backup separately (also in Change Data Folder)
-- The secondary backup folder is now set per PC (the same NAS can have a different path on each PC)
-- The connection status at the right of the menu bar is more accurate — it also shows when the cloud app isn't running or the backup is failing
-- You can change the data folder right from the Sync Status window
-- Animated GIFs now play inside the editor and in the image viewer
-- Attaching a picture shows it in the note right away, and deleting the attachment removes it too (can be turned off in Settings)
-- The editor's right-click menu no longer flashes
-- Matching bracket highlights now fit the character size
-- Fixed freezes when opening notes with many pictures and when following source files
-- Fixed an error when typing special characters on an [Attachment] line
-- Fixed the status bar font button text touching its border on monitors with a different scale (e.g. 150%)
-- Notes and backups from the previous data folder no longer get mixed in when you change the data folder
+- Además de Google Drive, ahora puedes sincronizar con carpetas de OneDrive, Dropbox, iCloud, Synology, MEGA o Naver MYBOX
+- La primera vez se eligen por separado la carpeta de sincronización principal y la copia de seguridad secundaria (también en Cambiar carpeta de datos)
+- La carpeta de la copia de seguridad secundaria ahora se define en cada PC (un mismo NAS puede tener rutas distintas)
+- El estado de conexión, a la derecha de la barra de menús, es más preciso: también avisa si la aplicación de la nube no está en marcha o si falla la copia de seguridad
+- Puedes cambiar la carpeta de datos directamente desde la ventana Estado de sincronización
+- Los GIF animados ahora se mueven en el editor y en el visor de imágenes
+- Al adjuntar una imagen se ve al momento en la nota, y al eliminar el adjunto desaparece también (se puede desactivar en Configuración)
+- El menú contextual del editor ya no parpadea
+- El resaltado de los paréntesis emparejados se ajusta al tamaño de los caracteres
+- Corregidos los bloqueos al abrir notas con muchas imágenes y al seguir archivos de origen
+- Corregido un error al escribir caracteres especiales en una línea [Attachment]
+- Corregido que el texto del botón de fuente de la barra de estado tocara el borde en monitores con otra escala (p. ej. 150 %)
+- Las notas y copias de seguridad de la carpeta de datos anterior ya no se mezclan al cambiar de carpeta de datos
 
 ## 0.53.0 (2026-12-01)
 
-- Much easier editing: fold under # headings (▾, Ctrl+Shift+[), line numbers, word wrap off, focus mode (F11), go to line (Ctrl+G), word count (Ctrl+Shift+G)
-- Column block selection: Alt+drag, or F4 like Hangul (F4 twice locks it until Esc, Ctrl+Alt+drag adds more boxes) — typing or deleting goes into every line
-- Smart brackets and quotes: typing ( gives (), the closer is stepped over, an empty pair goes with one Backspace, and Enter at the end of an unclosed line closes it
-- Matching brackets are highlighted (Delete before one removes the pair, right-click → Remove Brackets), and so is the same word (F3 / Shift+F3 for next / previous)
-- Wrap the selection (type * ( [ with text selected), insert links (Ctrl+K, or paste an address over selected text), change case (Ctrl+Shift+U), jump by paragraph (Ctrl+↑↓)
-- > quotes show a side bar and --- a divider line · Character map (Ctrl+F10, a symbol table like Hangul + the emoji panel)
-- Auto-capitalize English sentences · fixing words typed in the wrong Korean/English mode now also works mid-word, over a selection and in column blocks (with a button to convert undone words again)
-- Attached pictures show right under their line in the editor · the image viewer zooms and pans smoothly on the graphics card (up to 120Hz monitors)
-- Checklists: checking a header checks the items under it · checked items move to the bottom (setting; unchecking puts them back) · tip bubbles for list tricks
-- Note list: click the 📌 to pin or unpin, and hover the icons before a title for a short hint · double-click the character count in the status bar for word count
-- The editing settings are split into five pages: Editor, Formatting, Typing, Lists & Checkboxes, Selection Buttons
-- Fixes: search inside a PDF in a floating window, a freeze after Ctrl+Z, the error report window cut off on monitors with a different scale, tip bubbles flickering, and notes with many pictures stuttering
+- Edición mucho más cómoda: plegar por títulos # (▾, Ctrl+Shift+[), números de línea, ajuste de línea desactivable, modo concentración (F11), ir a la línea (Ctrl+G), contar palabras (Ctrl+Shift+G)
+- Selección en columna: Alt+arrastrar, o F4 como en Hangul, el procesador de textos coreano (F4 dos veces la mantiene hasta Esc, Ctrl+Alt+arrastrar añade más bloques); lo que escribes o borras se aplica a todas las líneas
+- Paréntesis y comillas inteligentes: al escribir ( se obtiene (), el cierre se salta, un par vacío se borra con un solo Backspace, y Enter al final de una línea sin cerrar la cierra
+- Se resaltan los paréntesis emparejados (Delete delante de uno borra el par, o clic derecho → Quitar corchetes) y también las palabras iguales (F3 / Shift+F3 para la siguiente / anterior)
+- Rodea la selección (escribe * ( [ con texto seleccionado), inserta enlaces (Ctrl+K, o pega una dirección sobre el texto seleccionado), cambia mayúsculas y minúsculas (Ctrl+Shift+U), salta por párrafos (Ctrl+↑↓)
+- Las citas > muestran una barra lateral y --- una línea divisoria · Mapa de caracteres (Ctrl+F10, una tabla de símbolos como la de Hangul más el panel de emojis)
+- Mayúscula automática al inicio de las frases en inglés · la corrección de palabras escritas en el modo coreano/inglés equivocado ahora también funciona a mitad de palabra, en una selección y en bloques de columna (con un botón para volver a convertir las que deshiciste)
+- Las imágenes adjuntas se ven justo debajo de su línea en el editor · el visor de imágenes amplía y desplaza con suavidad gracias a la tarjeta gráfica (hasta monitores de 120 Hz)
+- Listas de tareas: marcar un encabezado marca los elementos que tiene debajo · los elementos marcados pasan al final (opcional; al desmarcarlos vuelven a su sitio) · globos con trucos para listas
+- Lista de notas: haz clic en 📌 para fijar o soltar, y pasa el ratón por los iconos delante del título para ver una breve ayuda · doble clic en el número de caracteres de la barra de estado para contar palabras
+- Los ajustes de edición se reparten en cinco páginas: Editor, Formato, Escritura, Listas y casillas, Botones de selección
+- Correcciones: búsqueda dentro de un PDF en una ventana flotante, un bloqueo después de Ctrl+Z, la ventana de informe de errores cortada en monitores con otra escala, globos de ayuda que parpadeaban y tirones en notas con muchas imágenes
 
 ## 0.52.1 (2026-11-30)
 
-- Formatting fixes: italic now works on highlighted or struck-through text, and stacked formats no longer get their marks tangled
-- Clear Formatting removes all stacked formats in one go
-- Pressing the same format button (B and so on) again removes it, even across several lines or mixed with other formats (it used to add the marks again)
-- Applying a format, heading, checkbox, bullet or text size to part of several lines keeps exactly that selection (it used to select whole lines)
-- Bold and italic now apply properly even when the selection starts in the middle of a word or next to a symbol
+- Correcciones de formato: la cursiva ya funciona en texto resaltado o tachado, y las marcas de formatos superpuestos ya no se enredan
+- Borrar formato quita de una vez todos los formatos superpuestos
+- Pulsar otra vez el mismo botón de formato (B, por ejemplo) lo quita, incluso en varias líneas o mezclado con otros formatos (antes volvía a añadir las marcas)
+- Al aplicar un formato, título, casilla, viñeta o tamaño a parte de varias líneas se conserva exactamente esa selección (antes se seleccionaban líneas enteras)
+- La negrita y la cursiva se aplican bien aunque la selección empiece a mitad de una palabra o junto a un símbolo
 

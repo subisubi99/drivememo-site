@@ -38,100 +38,100 @@
 
 ## 0.57.1 (2026-12-23)
 
-- Fixed a freeze after changing the data folder while the cloud was still downloading files (you now see the progress and can cancel)
-- Fixed a possible 'not responding' at startup when the cloud is slow (the window opens first and your notes fill in once they are ready)
+- Исправлено зависание после смены папки данных, пока облако ещё скачивает файлы (теперь виден ход загрузки, и её можно отменить)
+- Исправлено возможное «Не отвечает» при запуске, когда облако работает медленно (сначала открывается окно, а заметки появляются по мере готовности)
 
 ## 0.57.0 (2026-12-22)
 
-- A refreshed main window: the menu row doubles as the title bar, toolbar buttons are icons, and text sits in a comfortable centered column (change the width in Settings)
-- The note list shows preview lines, 'minutes ago', and badges for pictures, PDFs and documents (the button by the search box switches between 1 line, 2 lines and off)
-- Folders can have colors and be pinned to the top, and several folders can be selected and moved, colored or pinned at once
-- What you do in the list (creating, renaming and moving folders, colors, pins, marks, moving to the Trash and more) can be undone with Ctrl+Z / Ctrl+Y, and so can moving or resizing windows
-- Attachments undo too: Ctrl+Z takes the picture out of the text, once more removes the attached file (to the Trash)
-- New favorite marks: heart, flag, check, exclamation and question mark (right-click the mark to pick one; other PCs show them once they are on 0.57 too)
-- Pictures added in File Explorer to the attachment folder of an open note appear in the note by themselves, and disappear from it when deleted there
-- New animation setting: On / Follow Windows / Off (Settings → Theme)
-- Clicking the main window no longer brings pop-up notes to the front (you can turn the old behavior back on)
-- Ctrl+W closes a pop-up note back to the list, and minimizes the main window
-- Faster: notes are saved in the background, and list scrolling, switching notes, the Settings window and restoring the app are smoother
-- Safer saving: text kept on this PC while the sync folder is offline and edits from other PCs no longer overwrite each other
-- The secondary backup no longer stops at an attachment folder it cannot read and finishes the rest
+- Обновлённое главное окно: строка меню служит заголовком окна, кнопки стали значками, а текст расположен в удобной колонке по центру (ширину можно изменить в настройках)
+- В списке заметок видны строки просмотра, «минут назад» и значки картинок, PDF и документов (кнопка у поля поиска переключает: 1 строка, 2 строки, выключено)
+- Папкам можно задавать цвет и закреплять их сверху, а несколько папок — выделять и вместе перемещать, окрашивать или закреплять
+- Действия в списке (создание, переименование и перемещение папок, цвета, закрепление, метки, удаление в корзину и другое) отменяются и повторяются по Ctrl+Z / Ctrl+Y — как и перемещение окон и изменение их размера
+- Вложения тоже можно отменить: Ctrl+Z убирает картинку из текста, повторное нажатие убирает и сам файл (в корзину)
+- Новые метки избранного: сердце, флажок, галочка, восклицательный и вопросительный знаки (щёлкните по метке правой кнопкой, чтобы выбрать; на других ПК они видны после обновления до 0.57)
+- Картинки, добавленные через Проводник в папку вложений открытой заметки, сами появляются в заметке и исчезают из неё, если удалить их там
+- Новая настройка анимации: вкл. / как в Windows / выкл. (Настройки → Тема)
+- Щелчок по главному окну больше не выводит вперёд плавающие заметки (прежнее поведение можно вернуть)
+- Ctrl+W закрывает плавающую заметку и возвращает её в список, а главное окно сворачивает
+- Быстрее: заметки сохраняются в фоне, а прокрутка списка, переключение заметок, окно настроек и разворачивание программы стали плавнее
+- Надёжнее сохранение: текст, оставшийся на этом ПК, пока папка синхронизации недоступна, и правки с других ПК больше не перезаписывают друг друга
+- Дополнительная копия больше не останавливается на папке вложений, которую не удалось прочитать, и завершает остальное
 
 ## 0.56.1 (2026-12-17)
 
-- No longer reports a brief freeze right after starting Windows or waking from sleep as an error (it was waiting for Windows to get the screen ready; now only noted in the log)
+- Короткая пауза сразу после запуска Windows или выхода из сна больше не считается ошибкой (программа ждала, пока Windows подготовит экран; теперь это только записывается в журнал)
 
 ## 0.56.0 (2026-12-12)
 
-- Text color and highlight color: select text, then Format → Text Color / Highlight Color, or use the color buttons on the top bar (only the selection changes; Ctrl+Shift+C / Ctrl+Shift+H reuse the last color)
-- A color picker (color wheel and hex code) and up to 10 saved colors, shared by all your PCs
-- Note colors: right-click a note → Note Color (a color strip in the list); type color:red in the search box to show only those notes
-- Korean initial-consonant search (ㅎㄱㄷ finds 홍길동), and English typed on the Korean layout is found too
-- Saved and recent searches: earlier searches appear under the search box as you type; funnel → Save This Search (shared by all PCs)
-- Paste as plain text (Ctrl+Shift+V)
-- Arrange popup windows side by side (Ctrl+Alt+A or the Popup Notes menu): this monitor or all monitors, undo right away with Ctrl+Z
-- Right double-click a note in the list to open it with your saved window layout; the list's right-click menu is grouped by kind
-- Formatting marks (** and {red} etc.) are now hidden even on the caret line by default; hold the left Alt key to peek at them
-- All right-click menus use the new look (drag the handle at the top to move one, and it remembers the spot); menu bar menus open on hover
-- Safer saving: notes are written to a temporary file first and then swapped in, and settings changed on two PCs are merged key by key instead of overwritten
-- 'Floating notes' are now called 'popup notes' in Korean, a shorter connection button, fixed a freeze while checking real files changed on other PCs, and many other fixes
+- Цвет текста и цвет выделения: выделите текст и выберите Формат → Цвет текста / Цвет выделения или кнопки цвета в верхней строке (меняется только выделенное; Ctrl+Shift+C / Ctrl+Shift+H повторяют последний цвет)
+- Палитра (цветовой круг и шестнадцатеричный код) и до 10 сохранённых цветов, общих для всех ваших ПК
+- Цвет заметки: правый щелчок по заметке → Цвет заметки (цветная полоска в списке); введите color:red в поле поиска, чтобы увидеть только такие заметки
+- Поиск по начальным согласным корейского языка (ㅎㄱㄷ находит 홍길동); находится и английский текст, набранный в корейской раскладке
+- Сохранённые и недавние поиски: при вводе прежние запросы появляются под полем поиска; воронка → Сохранить этот поиск (общие для всех ПК)
+- Вставка без форматирования (Ctrl+Shift+V)
+- Плавающие окна можно расположить рядом (Ctrl+Alt+A или меню «Плавающие заметки»): на этом мониторе или на всех; сразу отменяется по Ctrl+Z
+- Двойной щелчок правой кнопкой по заметке в списке открывает её в сохранённом вами виде окна; меню по правому щелчку в списке сгруппировано по видам
+- Знаки форматирования (**, {red} и другие) теперь по умолчанию скрыты и в строке с курсором; удерживайте левую клавишу Alt, чтобы на время их увидеть
+- Все меню по правому щелчку получили новый вид (потяните за ручку сверху, чтобы передвинуть, — место запомнится); меню в строке открываются при наведении
+- Надёжнее сохранение: заметка сначала пишется во временный файл, который затем заменяет старый, а настройки, изменённые на двух ПК, объединяются по одной, а не перезаписываются
+- В корейской версии «плавающие заметки» теперь называются «всплывающими», кнопка подключения короче, исправлено зависание при проверке реальных файлов, изменённых на других ПК, и многое другое
 
 ## 0.55.0 (2026-12-10)
 
-- / insert menu: type / at the start of a line to insert a checkbox, heading, table, date, link or template (keep typing to narrow it, / Enter repeats the last one, Esc keeps a plain /) — at first a faint hint shows on empty lines
-- Command palette (Ctrl+Shift+P): find any menu or right-click command by name and run it
-- Back and Forward (Alt+← →, mouse side buttons): move between the notes you just viewed, like a browser
-- Outline pane (Ctrl+Shift+O): the note's # headings on the right; click one to jump there
-- #tags and [[note links]]: click #word to search that tag, click [[title]] to open that note (typing [[ opens a picker)
-- Search filters: folder:name · mark: · has:attach · #tag · -exclude — or pick them from the funnel button. Results found inside attached documents show where, e.g. 'PDF p. 27'
-- More in Replace (Ctrl+H): whole word, regex, a preview before replacing, and common fixes (remove blank lines, join lines copied from a PDF, etc.)
-- Select occurrences: Alt+J adds the next one, Ctrl+Shift+L selects all — then type to change them all at once
-- Template fields: names like {customer} in a template are asked for before inserting
-- Show whitespace (Ctrl+Shift+8), and export to Markdown or HTML (Save As)
-- The secondary backup keeps earlier versions of each note by date, and you can restore one from the note's right-click menu (30 days)
-- Changes from other PCs are read in the background, so large incoming notes no longer freeze the window, and titles, folders and marks changed on two PCs at once are merged
-- Right-click a picture or GIF → Copy Image, monitor info in error reports, smoother text in search boxes, and many other fixes
+- Меню вставки /: введите / в начале строки, чтобы вставить флажок, заголовок, таблицу, дату, ссылку или шаблон (продолжайте вводить, чтобы сузить выбор, / Enter повторяет последнее, Esc оставляет просто /); поначалу в пустых строках видна бледная подсказка
+- Палитра команд (Ctrl+Shift+P): найдите любую команду меню по названию и выполните её
+- Назад и вперёд (Alt+← →, боковые кнопки мыши): переход между только что просмотренными заметками, как в браузере
+- Структура (Ctrl+Shift+O): заголовки # заметки справа; щёлкните, чтобы перейти к нужному
+- #теги и [[ссылки на заметки]]: щелчок по #слово ищет этот тег, щелчок по [[заголовок]] открывает заметку (при вводе [[ появляется список для выбора)
+- Фильтры поиска: folder:имя · mark: · has:attach · #тег · -исключить — или выберите их кнопкой-воронкой. Для найденного во вложенных документах показано место, например «PDF, стр. 27»
+- Больше возможностей в замене (Ctrl+H): слово целиком, регулярные выражения, просмотр перед заменой и частые исправления (удалить пустые строки, соединить строки, скопированные из PDF, и т. д.)
+- Выделение одинаковых фрагментов: Alt+J добавляет следующий, Ctrl+Shift+L выделяет все — затем печатайте, и изменятся все сразу
+- Поля в шаблонах: имена вида {customer} запрашиваются перед вставкой
+- Показ пробелов (Ctrl+Shift+8) и экспорт в Markdown или HTML («Сохранить как»)
+- Дополнительная копия хранит прежние версии каждой заметки по датам, и любую можно восстановить из меню заметки по правому щелчку (30 дней)
+- Изменения с других ПК читаются в фоне, поэтому окно больше не зависает, когда их много; заголовки, папки и метки, изменённые на двух ПК одновременно, объединяются
+- Правый щелчок по картинке или GIF → Копировать изображение, сведения о мониторах в отчётах об ошибках, более гладкий текст в полях поиска и много других исправлений
 
 ## 0.54.1 (2026-12-04)
 
-- Fixed a long freeze when opening the font list in Settings on PCs with many fonts
+- Исправлено долгое зависание при открытии списка шрифтов в настройках на ПК с большим числом шрифтов
 
 ## 0.54.0 (2026-12-02)
 
-- Besides Google Drive, you can now sync through OneDrive, Dropbox, iCloud, Synology, MEGA or Naver MYBOX folders
-- On first run you choose the main sync folder and the secondary backup separately (also in Change Data Folder)
-- The secondary backup folder is now set per PC (the same NAS can have a different path on each PC)
-- The connection status at the right of the menu bar is more accurate — it also shows when the cloud app isn't running or the backup is failing
-- You can change the data folder right from the Sync Status window
-- Animated GIFs now play inside the editor and in the image viewer
-- Attaching a picture shows it in the note right away, and deleting the attachment removes it too (can be turned off in Settings)
-- The editor's right-click menu no longer flashes
-- Matching bracket highlights now fit the character size
-- Fixed freezes when opening notes with many pictures and when following source files
-- Fixed an error when typing special characters on an [Attachment] line
-- Fixed the status bar font button text touching its border on monitors with a different scale (e.g. 150%)
-- Notes and backups from the previous data folder no longer get mixed in when you change the data folder
+- Кроме Google Диска, теперь можно синхронизировать через папки OneDrive, Dropbox, iCloud, Synology, MEGA и Naver MYBOX
+- При первом запуске основная папка синхронизации и дополнительная копия выбираются отдельно (также в окне «Сменить папку данных»)
+- Папка дополнительной копии теперь задаётся на каждом ПК отдельно (у одного NAS на разных ПК может быть разный путь)
+- Состояние подключения справа в строке меню стало точнее: видно и то, что приложение облака не запущено или копирование не удаётся
+- Папку данных можно сменить прямо из окна «Состояние синхронизации»
+- Анимированные GIF теперь двигаются в редакторе и в окне просмотра картинок
+- Вложенная картинка сразу видна в заметке, а при удалении вложения исчезает (можно отключить в настройках)
+- Меню редактора по правому щелчку больше не мигает
+- Подсветка парных скобок теперь соответствует размеру символов
+- Исправлены зависания при открытии заметок со множеством картинок и при слежении за исходными файлами
+- Исправлена ошибка при вводе специальных символов в строке [Attachment]
+- Исправлено: текст кнопки шрифта в строке состояния касался рамки на мониторах с другим масштабом (например, 150 %)
+- Заметки и копии из прежней папки данных больше не смешиваются с новыми при смене папки данных
 
 ## 0.53.0 (2026-12-01)
 
-- Much easier editing: fold under # headings (▾, Ctrl+Shift+[), line numbers, word wrap off, focus mode (F11), go to line (Ctrl+G), word count (Ctrl+Shift+G)
-- Column block selection: Alt+drag, or F4 like Hangul (F4 twice locks it until Esc, Ctrl+Alt+drag adds more boxes) — typing or deleting goes into every line
-- Smart brackets and quotes: typing ( gives (), the closer is stepped over, an empty pair goes with one Backspace, and Enter at the end of an unclosed line closes it
-- Matching brackets are highlighted (Delete before one removes the pair, right-click → Remove Brackets), and so is the same word (F3 / Shift+F3 for next / previous)
-- Wrap the selection (type * ( [ with text selected), insert links (Ctrl+K, or paste an address over selected text), change case (Ctrl+Shift+U), jump by paragraph (Ctrl+↑↓)
-- > quotes show a side bar and --- a divider line · Character map (Ctrl+F10, a symbol table like Hangul + the emoji panel)
-- Auto-capitalize English sentences · fixing words typed in the wrong Korean/English mode now also works mid-word, over a selection and in column blocks (with a button to convert undone words again)
-- Attached pictures show right under their line in the editor · the image viewer zooms and pans smoothly on the graphics card (up to 120Hz monitors)
-- Checklists: checking a header checks the items under it · checked items move to the bottom (setting; unchecking puts them back) · tip bubbles for list tricks
-- Note list: click the 📌 to pin or unpin, and hover the icons before a title for a short hint · double-click the character count in the status bar for word count
-- The editing settings are split into five pages: Editor, Formatting, Typing, Lists & Checkboxes, Selection Buttons
-- Fixes: search inside a PDF in a floating window, a freeze after Ctrl+Z, the error report window cut off on monitors with a different scale, tip bubbles flickering, and notes with many pictures stuttering
+- Редактировать стало гораздо удобнее: сворачивание по заголовкам # (▾, Ctrl+Shift+[), номера строк, отключаемый перенос строк, режим фокусировки (F11), переход к строке (Ctrl+G), число слов (Ctrl+Shift+G)
+- Выделение столбцом: Alt+перетаскивание или F4, как в корейском редакторе Hangul (двойное F4 удерживает выделение до Esc, Ctrl+Alt+перетаскивание добавляет блоки); ввод и удаление действуют во всех строках
+- Умные скобки и кавычки: ( превращается в (), закрывающая скобка при вводе перешагивается, пустая пара удаляется одним Backspace, а Enter в конце незакрытой строки закрывает её
+- Парные скобки подсвечиваются (Delete перед скобкой удаляет пару; или правый щелчок → Убрать скобки), как и одинаковые слова (F3 / Shift+F3 — следующее / предыдущее)
+- Обрамление выделенного (введите * ( [ при выделенном тексте), вставка ссылок (Ctrl+K или вставьте адрес поверх выделенного текста), смена регистра (Ctrl+Shift+U), переход по абзацам (Ctrl+↑↓)
+- У цитат > видна полоса сбоку, а --- становится разделительной линией · Таблица символов (Ctrl+F10: символы, как в Hangul, и панель эмодзи)
+- Автоматическая заглавная буква в начале английских предложений · исправление слов, набранных не в том режиме (корейский/английский), теперь работает и в середине слова, в выделении и в столбцах (есть кнопка, чтобы снова преобразовать отменённые слова)
+- Вложенные картинки видны в редакторе прямо под своей строкой · просмотр картинок плавно масштабируется и двигается силами видеокарты (вплоть до мониторов 120 Гц)
+- Списки дел: отметка у заголовка отмечает и пункты под ним · отмеченные пункты уходят вниз (по желанию; при снятии отметки возвращаются) · всплывающие подсказки с приёмами для списков
+- Список заметок: щёлкните 📌, чтобы закрепить или открепить; наведите мышь на значки перед заголовком, чтобы увидеть короткую подсказку · двойной щелчок по числу символов в строке состояния показывает число слов
+- Настройки редактирования разделены на пять страниц: Редактор, Форматирование, Ввод, Списки и флажки, Кнопки выделения
+- Исправлено: поиск внутри PDF в плавающем окне, зависание после Ctrl+Z, обрезанное окно отчёта об ошибке на мониторах с другим масштабом, мигание подсказок и рывки в заметках со множеством картинок
 
 ## 0.52.1 (2026-11-30)
 
-- Formatting fixes: italic now works on highlighted or struck-through text, and stacked formats no longer get their marks tangled
-- Clear Formatting removes all stacked formats in one go
-- Pressing the same format button (B and so on) again removes it, even across several lines or mixed with other formats (it used to add the marks again)
-- Applying a format, heading, checkbox, bullet or text size to part of several lines keeps exactly that selection (it used to select whole lines)
-- Bold and italic now apply properly even when the selection starts in the middle of a word or next to a symbol
+- Исправления форматирования: курсив теперь работает в выделенном цветом и зачёркнутом тексте, а знаки наложенных форматов больше не путаются
+- «Очистить форматирование» снимает все наложенные форматы сразу
+- Повторное нажатие той же кнопки формата (например, B) снимает его — даже в нескольких строках и вперемешку с другими форматами (раньше знаки добавлялись ещё раз)
+- При применении формата, заголовка, флажка, маркера или размера к части нескольких строк выделение остаётся точно таким же (раньше выделялись строки целиком)
+- Жирный и курсив теперь правильно применяются, даже если выделение начинается с середины слова или рядом с символом
 

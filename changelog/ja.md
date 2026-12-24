@@ -38,100 +38,100 @@
 
 ## 0.57.1 (2026-12-23)
 
-- Fixed a freeze after changing the data folder while the cloud was still downloading files (you now see the progress and can cancel)
-- Fixed a possible 'not responding' at startup when the cloud is slow (the window opens first and your notes fill in once they are ready)
+- データフォルダーを変えた直後、クラウドがまだファイルをダウンロードしている間に固まる問題を修正 (進み具合が表示され、キャンセルもできます)
+- クラウドが遅いとき、起動時に「応答なし」になることがある問題を修正 (先にウィンドウを開き、メモは準備ができしだい表示します)
 
 ## 0.57.0 (2026-12-22)
 
-- A refreshed main window: the menu row doubles as the title bar, toolbar buttons are icons, and text sits in a comfortable centered column (change the width in Settings)
-- The note list shows preview lines, 'minutes ago', and badges for pictures, PDFs and documents (the button by the search box switches between 1 line, 2 lines and off)
-- Folders can have colors and be pinned to the top, and several folders can be selected and moved, colored or pinned at once
-- What you do in the list (creating, renaming and moving folders, colors, pins, marks, moving to the Trash and more) can be undone with Ctrl+Z / Ctrl+Y, and so can moving or resizing windows
-- Attachments undo too: Ctrl+Z takes the picture out of the text, once more removes the attached file (to the Trash)
-- New favorite marks: heart, flag, check, exclamation and question mark (right-click the mark to pick one; other PCs show them once they are on 0.57 too)
-- Pictures added in File Explorer to the attachment folder of an open note appear in the note by themselves, and disappear from it when deleted there
-- New animation setting: On / Follow Windows / Off (Settings → Theme)
-- Clicking the main window no longer brings pop-up notes to the front (you can turn the old behavior back on)
-- Ctrl+W closes a pop-up note back to the list, and minimizes the main window
-- Faster: notes are saved in the background, and list scrolling, switching notes, the Settings window and restoring the app are smoother
-- Safer saving: text kept on this PC while the sync folder is offline and edits from other PCs no longer overwrite each other
-- The secondary backup no longer stops at an attachment folder it cannot read and finishes the rest
+- メインウィンドウを一新：メニューの行がタイトルバーを兼ね、ツールバーのボタンはアイコンに、文章は読みやすい中央の段に (幅は設定で変更できます)
+- メモ一覧にプレビュー行、「○分前」、画像・PDF・文書のバッジを表示 (検索欄の横のボタンで 1 行・2 行・オフを切り替え)
+- フォルダーに色を付けたり、一番上に固定したりできます。複数のフォルダーを選んで、まとめて移動・色付け・固定もできます
+- 一覧での操作 (フォルダーの作成・名前変更・移動、色、固定、マーク、ゴミ箱への移動など) を Ctrl+Z / Ctrl+Y で元に戻し・やり直しできます。ウィンドウの移動やサイズ変更も同じです
+- 添付も元に戻せます：Ctrl+Z で本文から画像を外し、もう一度押すと添付ファイルも外します (ゴミ箱へ)
+- お気に入りのマークを追加：ハート・旗・チェック・感嘆符・疑問符 (マークを右クリックして選択。ほかの PC では 0.57 に更新すると表示されます)
+- エクスプローラーで、開いているメモの添付フォルダーに入れた画像は自動でメモに表示され、そこで削除するとメモからも消えます
+- アニメーションの設定を追加：オン / Windows に合わせる / オフ (設定 → テーマ)
+- メインウィンドウをクリックしても、フローティングメモが手前に出てこなくなりました (以前の動作に戻すこともできます)
+- Ctrl+W でフローティングメモを閉じて一覧に戻し、メインウィンドウでは最小化します
+- 高速化：メモはバックグラウンドで保存され、一覧のスクロール、メモの切り替え、設定ウィンドウ、アプリの復元がより滑らかに
+- より安全な保存：同期フォルダーがオフラインの間この PC に置いておいた文章と、ほかの PC での編集が互いに上書きされなくなりました
+- 予備バックアップは、読めない添付フォルダーがあっても止まらず、残りを最後まで処理します
 
 ## 0.56.1 (2026-12-17)
 
-- No longer reports a brief freeze right after starting Windows or waking from sleep as an error (it was waiting for Windows to get the screen ready; now only noted in the log)
+- Windows の起動直後やスリープからの復帰直後の短い停止を、エラーとして報告しなくなりました (Windows が画面を準備するのを待っていただけなので、記録にだけ残します)
 
 ## 0.56.0 (2026-12-12)
 
-- Text color and highlight color: select text, then Format → Text Color / Highlight Color, or use the color buttons on the top bar (only the selection changes; Ctrl+Shift+C / Ctrl+Shift+H reuse the last color)
-- A color picker (color wheel and hex code) and up to 10 saved colors, shared by all your PCs
-- Note colors: right-click a note → Note Color (a color strip in the list); type color:red in the search box to show only those notes
-- Korean initial-consonant search (ㅎㄱㄷ finds 홍길동), and English typed on the Korean layout is found too
-- Saved and recent searches: earlier searches appear under the search box as you type; funnel → Save This Search (shared by all PCs)
-- Paste as plain text (Ctrl+Shift+V)
-- Arrange popup windows side by side (Ctrl+Alt+A or the Popup Notes menu): this monitor or all monitors, undo right away with Ctrl+Z
-- Right double-click a note in the list to open it with your saved window layout; the list's right-click menu is grouped by kind
-- Formatting marks (** and {red} etc.) are now hidden even on the caret line by default; hold the left Alt key to peek at them
-- All right-click menus use the new look (drag the handle at the top to move one, and it remembers the spot); menu bar menus open on hover
-- Safer saving: notes are written to a temporary file first and then swapped in, and settings changed on two PCs are merged key by key instead of overwritten
-- 'Floating notes' are now called 'popup notes' in Korean, a shorter connection button, fixed a freeze while checking real files changed on other PCs, and many other fixes
+- 文字色とハイライトの色：文章を選んで 書式 → 文字色 / ハイライトの色、または上の行の色ボタン (選んだ部分だけ変わります。Ctrl+Shift+C / Ctrl+Shift+H は前回の色を使います)
+- カラーピッカー (カラーホイールと 16 進コード) と、10 色まで保存できる色。すべての PC で共有します
+- メモの色：メモを右クリック → メモの色 (一覧に色の帯が付きます)。検索欄に color:red と入力すると、そのメモだけを表示します
+- 韓国語の初声検索 (ㅎㄱㄷ で 홍길동 が見つかる)。韓国語キーボードのまま打った英語も見つかります
+- 保存した検索と最近の検索：入力すると、以前の検索が検索欄の下に出ます。漏斗ボタン → この検索を保存 (すべての PC で共有)
+- 書式なしで貼り付け (Ctrl+Shift+V)
+- フローティングウィンドウを並べて配置 (Ctrl+Alt+A またはフローティングメモのメニュー)：このモニターだけ、またはすべてのモニター。Ctrl+Z ですぐ元に戻せます
+- 一覧のメモを右ダブルクリックすると、保存したウィンドウのレイアウトで開きます。一覧の右クリックメニューは種類ごとにまとめました
+- 書式の記号 (** や {red} など) は、カーソルのある行でも初期設定で隠れるようになりました。左 Alt キーを押している間だけ見られます
+- すべての右クリックメニューが新しい見た目に (上のつまみをドラッグして移動でき、位置を覚えます)。メニューバーはマウスを合わせると開きます
+- より安全な保存：メモは一時ファイルに書いてから入れ替えます。2 台の PC で変えた設定は、上書きせず項目ごとに統合します
+- 韓国語版の「フローティングメモ」の呼び名を「ポップアップメモ」に変更、接続ボタンを短く、ほかの PC で変わった実ファイルの確認中に固まる問題の修正、その他多数の修正
 
 ## 0.55.0 (2026-12-10)
 
-- / insert menu: type / at the start of a line to insert a checkbox, heading, table, date, link or template (keep typing to narrow it, / Enter repeats the last one, Esc keeps a plain /) — at first a faint hint shows on empty lines
-- Command palette (Ctrl+Shift+P): find any menu or right-click command by name and run it
-- Back and Forward (Alt+← →, mouse side buttons): move between the notes you just viewed, like a browser
-- Outline pane (Ctrl+Shift+O): the note's # headings on the right; click one to jump there
-- #tags and [[note links]]: click #word to search that tag, click [[title]] to open that note (typing [[ opens a picker)
-- Search filters: folder:name · mark: · has:attach · #tag · -exclude — or pick them from the funnel button. Results found inside attached documents show where, e.g. 'PDF p. 27'
-- More in Replace (Ctrl+H): whole word, regex, a preview before replacing, and common fixes (remove blank lines, join lines copied from a PDF, etc.)
-- Select occurrences: Alt+J adds the next one, Ctrl+Shift+L selects all — then type to change them all at once
-- Template fields: names like {customer} in a template are asked for before inserting
-- Show whitespace (Ctrl+Shift+8), and export to Markdown or HTML (Save As)
-- The secondary backup keeps earlier versions of each note by date, and you can restore one from the note's right-click menu (30 days)
-- Changes from other PCs are read in the background, so large incoming notes no longer freeze the window, and titles, folders and marks changed on two PCs at once are merged
-- Right-click a picture or GIF → Copy Image, monitor info in error reports, smoother text in search boxes, and many other fixes
+- / 挿入メニュー：行の先頭で / を入力すると、チェックボックス・見出し・表・日付・リンク・テンプレートを挿入できます (続けて入力すると絞り込み、/ Enter で前回と同じもの、Esc で / のまま)。はじめのうちは空の行に薄いヒントが出ます
+- コマンドパレット (Ctrl+Shift+P)：メニューや右クリックの機能を名前で探して実行
+- 戻る・進む (Alt+← →、マウスのサイドボタン)：ブラウザーのように、さっき見たメモの間を移動
+- アウトラインパネル (Ctrl+Shift+O)：メモの # 見出しを右側に表示し、クリックするとそこへ移動
+- #タグ と [[メモのリンク]]：#単語 をクリックするとそのタグを検索し、[[タイトル]] をクリックするとそのメモを開きます ([[ と入力すると選択リストが出ます)
+- 検索の絞り込み：folder:名前 · mark: · has:attach · #タグ · -除外する語。漏斗ボタンからも選べます。添付文書の中で見つかった結果には「PDF 27 ページ」のように場所が出ます
+- 置換の強化 (Ctrl+H)：単語単位、正規表現、置換前のプレビュー、よく使う整理 (空行の削除、PDF からコピーした行の連結など)
+- 同じ文字列を選択：Alt+J で次の 1 つを追加、Ctrl+Shift+L ですべて選択。そのまま入力すると一度に変わります
+- テンプレートの入力項目：テンプレート内の {customer} のような名前は、挿入する前に尋ねます
+- 空白文字の表示 (Ctrl+Shift+8)、Markdown や HTML への書き出し (名前を付けて保存)
+- 予備バックアップがメモの以前の版を日付ごとに残し、メモの右クリックメニューから復元できます (30 日間)
+- ほかの PC での変更をバックグラウンドで読むようになり、大量に届いてもウィンドウが固まりません。2 台で同時に変えたタイトル・フォルダー・マークは統合されます
+- 画像や GIF を右クリック → 画像をコピー、エラー報告にモニター情報を追加、検索欄の文字をより滑らかに、その他多数の修正
 
 ## 0.54.1 (2026-12-04)
 
-- Fixed a long freeze when opening the font list in Settings on PCs with many fonts
+- フォントの多い PC で、設定のフォント一覧を開くと長く固まる問題を修正
 
 ## 0.54.0 (2026-12-02)
 
-- Besides Google Drive, you can now sync through OneDrive, Dropbox, iCloud, Synology, MEGA or Naver MYBOX folders
-- On first run you choose the main sync folder and the secondary backup separately (also in Change Data Folder)
-- The secondary backup folder is now set per PC (the same NAS can have a different path on each PC)
-- The connection status at the right of the menu bar is more accurate — it also shows when the cloud app isn't running or the backup is failing
-- You can change the data folder right from the Sync Status window
-- Animated GIFs now play inside the editor and in the image viewer
-- Attaching a picture shows it in the note right away, and deleting the attachment removes it too (can be turned off in Settings)
-- The editor's right-click menu no longer flashes
-- Matching bracket highlights now fit the character size
-- Fixed freezes when opening notes with many pictures and when following source files
-- Fixed an error when typing special characters on an [Attachment] line
-- Fixed the status bar font button text touching its border on monitors with a different scale (e.g. 150%)
-- Notes and backups from the previous data folder no longer get mixed in when you change the data folder
+- Google ドライブに加えて、OneDrive・Dropbox・iCloud・Synology・MEGA・Naver MYBOX のフォルダーでも同期できるようになりました
+- 初回の起動時に、メインの同期フォルダーと予備バックアップを別々に選べます (「データフォルダーの変更」でも同じ)
+- 予備バックアップのフォルダーは PC ごとの設定になりました (同じ NAS でも PC によってパスが違うことがあるため)
+- メニューバー右側の接続状態がより正確に。クラウドアプリが動いていないときや、バックアップに失敗しているときもわかります
+- 同期の状態ウィンドウから、データフォルダーを直接変更できます
+- アニメーション GIF が、エディターと画像ビューアーで動くようになりました
+- 画像を添付するとすぐメモに表示され、添付を削除すると表示も消えます (設定でオフにできます)
+- エディターの右クリックメニューがちらつかなくなりました
+- 対応するかっこの強調表示が、文字の大きさに合うようになりました
+- 画像の多いメモを開くときと、元のファイルを追跡しているときに固まる問題を修正
+- [Attachment] の行に特殊文字を入力するとエラーになる問題を修正
+- 拡大率の違うモニター (150% など) で、ステータスバーのフォントボタンの文字が枠に触れる問題を修正
+- データフォルダーを変えたとき、前のデータフォルダーのメモやバックアップが混ざらなくなりました
 
 ## 0.53.0 (2026-12-01)
 
-- Much easier editing: fold under # headings (▾, Ctrl+Shift+[), line numbers, word wrap off, focus mode (F11), go to line (Ctrl+G), word count (Ctrl+Shift+G)
-- Column block selection: Alt+drag, or F4 like Hangul (F4 twice locks it until Esc, Ctrl+Alt+drag adds more boxes) — typing or deleting goes into every line
-- Smart brackets and quotes: typing ( gives (), the closer is stepped over, an empty pair goes with one Backspace, and Enter at the end of an unclosed line closes it
-- Matching brackets are highlighted (Delete before one removes the pair, right-click → Remove Brackets), and so is the same word (F3 / Shift+F3 for next / previous)
-- Wrap the selection (type * ( [ with text selected), insert links (Ctrl+K, or paste an address over selected text), change case (Ctrl+Shift+U), jump by paragraph (Ctrl+↑↓)
-- > quotes show a side bar and --- a divider line · Character map (Ctrl+F10, a symbol table like Hangul + the emoji panel)
-- Auto-capitalize English sentences · fixing words typed in the wrong Korean/English mode now also works mid-word, over a selection and in column blocks (with a button to convert undone words again)
-- Attached pictures show right under their line in the editor · the image viewer zooms and pans smoothly on the graphics card (up to 120Hz monitors)
-- Checklists: checking a header checks the items under it · checked items move to the bottom (setting; unchecking puts them back) · tip bubbles for list tricks
-- Note list: click the 📌 to pin or unpin, and hover the icons before a title for a short hint · double-click the character count in the status bar for word count
-- The editing settings are split into five pages: Editor, Formatting, Typing, Lists & Checkboxes, Selection Buttons
-- Fixes: search inside a PDF in a floating window, a freeze after Ctrl+Z, the error report window cut off on monitors with a different scale, tip bubbles flickering, and notes with many pictures stuttering
+- 編集がずっと楽に：# 見出しごとの折りたたみ (▾、Ctrl+Shift+[)、行番号、折り返しのオフ、集中モード (F11)、行へ移動 (Ctrl+G)、文字数カウント (Ctrl+Shift+G)
+- 矩形選択：Alt+ドラッグ、または Hangul (韓国のワープロ) と同じ F4 (F4 を 2 回で Esc まで固定、Ctrl+Alt+ドラッグで範囲を追加)。入力や削除はすべての行に効きます
+- かっこと引用符の自動入力：( を打つと () になり、閉じかっこは打つと飛び越え、空の組は Backspace 1 回で消え、閉じていない行の末尾で Enter を押すと閉じます
+- 対応するかっこを強調表示 (手前で Delete を押すと組で削除、または右クリック → かっこを外す)。同じ単語も強調表示します (F3 / Shift+F3 で次 / 前へ)
+- 選択範囲を記号で囲む (選択して * ( [ を入力)、リンクの挿入 (Ctrl+K、または選んだ文字の上にアドレスを貼り付け)、大文字・小文字の変換 (Ctrl+Shift+U)、段落ごとの移動 (Ctrl+↑↓)
+- > の引用には左に縦線、--- には区切り線を表示 · 文字コード表 (Ctrl+F10、Hangul のような記号表と絵文字パネル)
+- 英文の先頭を自動で大文字に · 韓国語／英語の入力モードを間違えて打った単語の修正が、単語の途中・選択範囲・矩形選択でも効くように (元に戻した単語をもう一度変換するボタンも)
+- 添付した画像がエディターの該当行のすぐ下に表示されます · 画像ビューアーの拡大と移動がグラフィックカードで滑らかに (120Hz モニターまで)
+- チェックリスト：見出しの項目をチェックすると下の項目もチェック · チェックした項目は一番下へ (設定で選択。外すと元の位置へ) · リストのコツを吹き出しで案内
+- メモ一覧：📌 をクリックして固定・解除、タイトル前のアイコンにマウスを合わせると短い説明 · ステータスバーの文字数をダブルクリックすると文字数カウント
+- 編集の設定を 5 つのページに分けました：エディター・書式・入力・リストとチェックボックス・選択ボタン
+- 修正：フローティングウィンドウの PDF 内検索、Ctrl+Z のあとに固まる問題、拡大率の違うモニターでエラー報告ウィンドウが切れる問題、吹き出しのちらつき、画像の多いメモの引っかかり
 
 ## 0.52.1 (2026-11-30)
 
-- Formatting fixes: italic now works on highlighted or struck-through text, and stacked formats no longer get their marks tangled
-- Clear Formatting removes all stacked formats in one go
-- Pressing the same format button (B and so on) again removes it, even across several lines or mixed with other formats (it used to add the marks again)
-- Applying a format, heading, checkbox, bullet or text size to part of several lines keeps exactly that selection (it used to select whole lines)
-- Bold and italic now apply properly even when the selection starts in the middle of a word or next to a symbol
+- 書式の修正：ハイライトや取り消し線の付いた文字にも斜体が使えるようになり、重ねた書式の記号が乱れなくなりました
+- 「書式のクリア」で、重ねた書式を一度にすべて消せます
+- 同じ書式ボタン (B など) をもう一度押すと書式が外れます。複数行でも、ほかの書式と混ざっていても同じです (以前は記号がもう一度付いていました)
+- 複数行の一部に書式・見出し・チェックボックス・箇条書き・文字サイズを付けても、選択範囲がそのまま残ります (以前は行全体の選択になっていました)
+- 単語の途中や記号の隣から選択しても、太字と斜体が正しく付くようになりました
 
