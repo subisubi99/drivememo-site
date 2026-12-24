@@ -23,18 +23,32 @@ var DM = (function () {
     html.lang = l;
     var t = html.getAttribute('data-title-' + l);
     if (t) document.title = t;
+    var d = document.querySelector('meta[name=description]');
+    if (d) { if (koDesc === null) koDesc = d.content; d.content = l === 'en' ? 'DriveMemo is a Windows notepad that keeps your notes as plain text in your own cloud folder.' : koDesc; }
   }
+  // 읽어 주는 이름(aria-label·alt)의 '한국어 / English'를 지금 언어 것만 남김
+  function names() {
+    if (SUB) return;
+    var A = ['aria-label', 'alt', 'title'], els = document.querySelectorAll('[aria-label],[alt],[title]');
+    for (var i = 0; i < els.length; i++) for (var j = 0; j < 3; j++) {
+      var k = 'data-n' + j, v = els[i].getAttribute(k) || els[i].getAttribute(A[j]), m = v && /^([^\/]*[가-힣][^\/]*) \/ ([^\/]+)$/.exec(v);
+      if (m) { els[i].setAttribute(k, v); els[i].setAttribute(A[j], html.className === 'en' ? m[2] : m[1]); }
+    }
+  }
+  document.addEventListener('DOMContentLoaded', names);
+
+  var logId = null, koDesc = null;
   if (!SUB) setLang(getLang());
 
   // 테마: 첫 화면에서 고른 색을 기억해 모든 페이지에 (이 브라우저에만)
   // 이름, 바탕, 바탕 위 글자, 그리고 앱 테마의 실제 색(제목 줄·목록·편집창·글자·흐린 글자·강조)
-  var T=[['허니','#f0c94a','#2b2108','#ecd98f','#f1e1a9','#fbf5dc','#3a2e10','#6d5a2a','#8a6100','#fff'],
-  ['코랄','#ef8a6f','#35110a','#ecc5b8','#f2d2c7','#fcefea','#3d2420','#794c43','#c44e31','#fff'],
-  ['핑크','#f2a3bd','#3c1020','#f6e2e8','#f9eaef','#fff8fa','#3a2a30','#7b606a','#c23f6b','#fff'],
-  ['세이지','#9cc592','#10240f','#d7e5d2','#e1ecdc','#f4f9f1','#1c2a20','#526759','#2f8a50','#fff'],
-  ['밝게','#dedbd2','#222222','#efeeea','#f5f4f1','#ffffff','#222222','#6a6862','#2563d9','#fff'],
-  ['회색','#3a3d43','#f2f3f5','#27282c','#303236','#3f4349','#edeef0','#b5b9c0','#71a5ff','#0d1a33'],
-  ['미드나이트','#1b2a49','#e4ecfa','#0d1119','#141a26','#1f2a3d','#dce3ee','#8d9ab0','#6ea8fe','#0a1428']];
+  var T=[[['허니','Honey'],'#f0c94a','#2b2108','#ecd98f','#f1e1a9','#fbf5dc','#3a2e10','#6d5a2a','#8a6100','#fff'],
+  [['코랄','Coral'],'#ef8a6f','#35110a','#ecc5b8','#f2d2c7','#fcefea','#3d2420','#794c43','#c44e31','#fff'],
+  [['핑크','Pink'],'#f2a3bd','#3c1020','#f6e2e8','#f9eaef','#fff8fa','#3a2a30','#7b606a','#c23f6b','#fff'],
+  [['세이지','Sage'],'#9cc592','#10240f','#d7e5d2','#e1ecdc','#f4f9f1','#1c2a20','#526759','#2f8a50','#fff'],
+  [['밝게','Light'],'#dedbd2','#222222','#efeeea','#f5f4f1','#ffffff','#222222','#6a6862','#2563d9','#fff'],
+  [['회색','Gray'],'#3a3d43','#f2f3f5','#27282c','#303236','#3f4349','#edeef0','#b5b9c0','#71a5ff','#0d1a33'],
+  [['미드나이트','Midnight'],'#1b2a49','#e4ecfa','#0d1119','#141a26','#1f2a3d','#dce3ee','#8d9ab0','#6ea8fe','#0a1428']];
   var K=['--g','--gi','--c','--b','--e','--f','--d','--a','--w'];
   function setTheme(i) { for (var j = 0; j < K.length; j++) html.style.setProperty(K[j], T[i][j + 1]); }
   function theme() {
@@ -100,6 +114,8 @@ var DM = (function () {
     var n = document.getElementById('lgn'), d = document.querySelector('details.lang');
     if (n) n.textContent = nameOf(l);
     if (d) d.open = false;
+    names();
+    if (logId) changelog(logId);
     if (DM.onlang) DM.onlang();
     return false;
   }
@@ -204,12 +220,17 @@ var DM = (function () {
   }
 
   // CHANGELOG.md 의 '## 버전 (날짜)' 와 '- 항목' 만 옮겨 보여 줌: 최신 버전만 펼치고 나머지는 접음, 최근 12개
+  // 한국어 = CHANGELOG.md, 다른 언어 = CHANGELOG-<코드>.md (배포할 때 release.ps1이 만듦, 아직 없으면 이 사이트의 changelog/ 것)
   function changelog(id) {
-    var box = document.getElementById(id);
-    fetch(RAW + 'CHANGELOG.md', { cache: 'no-cache' }).then(function (r) {
-      if (!r.ok) throw 0;
-      return r.text();
-    }).then(function (md) {
+    logId = id;
+    var box = document.getElementById(id), l = SUB || (html.className === 'en' ? 'en' : ''), f = l ? 'CHANGELOG-' + l + '.md' : 'CHANGELOG.md';
+    var get = function (u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.text(); }); };
+    var els = document.querySelectorAll('[data-log]');
+    get(RAW + f).then(function (md) {
+      for (var i = 0; i < els.length; i++) els[i].href = REPO + '/blob/main/' + f;
+      return md;
+    }, function () { return get((SUB ? '../' : '') + 'changelog/' + (l || 'en') + '.md'); }).then(function (md) {
+      if (l !== (SUB || (html.className === 'en' ? 'en' : ''))) return;   // 그사이 언어를 바꿈
       var out = '', n = 0, lines = md.split(/\r?\n/);
       for (var i = 0; i < lines.length; i++) {
         var s = lines[i], m = /^## (\S+)(?: \(([^)]+)\))?/.exec(s);
