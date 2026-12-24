@@ -1,11 +1,17 @@
 // DriveMemo 사이트 공통 스크립트
-// - 언어: 기본 한국어, 오른쪽 위 버튼으로 영어 전환 (브라우저에 기억, ?lang=en 으로도 지정)
+// - 언어: 기본 한국어, 오른쪽 위에서 고름 (한/영은 같은 페이지에서 전환·브라우저에 기억, ?lang=en 으로도 지정).
+//   다른 언어는 /zh/ /ja/ /es/ /ru/ 페이지로 감 — 소스 저장소의 homepage/i18n/build.py가 만듦. 그 페이지에선 DMT = {영어: 번역}
 // - 머리(메뉴)와 바닥글을 각 페이지에 넣음
 // - 최신 버전·다운로드 주소·변경 내역은 DriveMemo-releases 저장소에서 읽어 옴
 var DM = (function () {
   var REPO = 'https://github.com/subisubi99/DriveMemo-releases';
   var RAW = 'https://raw.githubusercontent.com/subisubi99/DriveMemo-releases/main/';
   var html = document.documentElement;
+
+  // 다른 언어 페이지면 그 코드 (한/영 원본이면 null)
+  var SUB = html.getAttribute('data-lang');
+  var LANGS = [['ko', '한국어'], ['en', 'English'], ['zh', '简体中文'], ['ja', '日本語'], ['es', 'Español'], ['ru', 'Русский']];
+  function tr(en) { return window.DMT && DMT[en] || en; }
 
   function getLang() {
     var m = /[?&]lang=(ko|en)\b/.exec(location.search);
@@ -18,7 +24,7 @@ var DM = (function () {
     var t = html.getAttribute('data-title-' + l);
     if (t) document.title = t;
   }
-  setLang(getLang());
+  if (!SUB) setLang(getLang());
 
   // 테마: 첫 화면에서 고른 색을 기억해 모든 페이지에 (이 브라우저에만)
   // 이름, 바탕, 바탕 위 글자, 그리고 앱 테마의 실제 색(제목 줄·목록·편집창·글자·흐린 글자·강조)
@@ -47,7 +53,24 @@ var DM = (function () {
     ['about.html', '개인정보', 'Privacy']
   ];
 
-  function t(ko, en) { return '<span class="ko">' + ko + '</span><span class="en">' + en + '</span>'; }
+  function t(ko, en) { return SUB ? '<span>' + tr(en) + '</span>' : '<span class="ko">' + ko + '</span><span class="en">' + en + '</span>'; }
+
+  // 언어 고르기: 누르면 펼쳐지는 목록
+  function langMenu(cur) {
+    var now = SUB || (html.className === 'en' ? 'en' : 'ko'), out = '';
+    for (var i = 0; i < LANGS.length; i++) {
+      var c = LANGS[i][0], root = SUB ? '../' : '';
+      out += c === 'ko' || c === 'en'
+        ? '<li><a href="' + root + cur + '?lang=' + c + '" lang="' + c + '" onclick="return DM.go(\'' + c + '\')">' + LANGS[i][1] + '</a></li>'
+        : '<li><a href="' + root + c + '/' + cur + '" lang="' + c + '">' + LANGS[i][1] + '</a></li>';
+    }
+    return '<details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span id="lgn">' + nameOf(now) + '</span></summary><ul>' + out + '</ul></details>';
+  }
+  function nameOf(c) { for (var i = 0; i < LANGS.length; i++) if (LANGS[i][0] === c) return LANGS[i][1]; return c; }
+  document.addEventListener('click', function (e) {
+    var d = document.querySelector('details.lang[open]');
+    if (d && !d.contains(e.target)) d.open = false;
+  });
 
   function header(cur) {
     var nav = '';
@@ -56,8 +79,8 @@ var DM = (function () {
       nav += '<a href="' + p[0] + '"' + (p[0] === cur ? ' class="on" aria-current="page"' : '') + '>' + t(p[1], p[2]) + '</a>';
     }
     document.currentScript.insertAdjacentHTML('beforebegin',
-      '<a class="logo" href="index.html"><img src="images/icon.png" alt="">DriveMemo</a>' +
-      '<nav>' + nav + '<button class="lang" type="button" onclick="DM.toggle()">' + t('English', '한국어') + '</button></nav>');
+      '<a class="logo" href="index.html"><img src="' + (SUB ? '../' : '') + 'images/icon.png" alt="">DriveMemo</a>' +
+      '<nav>' + nav + langMenu(cur) + '</nav>');
   }
 
   function footer() {
@@ -69,11 +92,16 @@ var DM = (function () {
         ' · <a href="' + REPO + '">GitHub</a></span></div>');
   }
 
-  function toggle() {
-    var l = html.className === 'en' ? 'ko' : 'en';
+  // 한/영은 이 페이지에서 바로 바꿈. 다른 언어 페이지에서는 원본 페이지로 (링크 그대로)
+  function go(l) {
     try { localStorage.setItem('lang', l); } catch (e) {}
+    if (SUB) return true;
     setLang(l);
+    var n = document.getElementById('lgn'), d = document.querySelector('details.lang');
+    if (n) n.textContent = nameOf(l);
+    if (d) d.open = false;
     if (DM.onlang) DM.onlang();
+    return false;
   }
 
   function esc(s) {
@@ -147,7 +175,7 @@ var DM = (function () {
         for (i = 0; i < els2.length; i++) {
           var u = updates.toLocaleString();
           els2[i].innerHTML = t('지금까지 ' + n + '번 다운로드되었습니다' + (updates > 0 ? ' · 업데이트 ' + u + '번' : ''),
-                                'Downloaded ' + n + ' times so far' + (updates > 0 ? ' · updated ' + u + ' times' : '')) +
+                                tr('Downloaded {n} times so far').replace('{n}', n) + (updates > 0 ? tr(' · updated {n} times').replace('{n}', u) : '')) +
             (me ? ' ' + t('(이 기기에서 받는 건 세지 않음)', '(downloads from this device are not counted)') : '');
           els2[i].hidden = false;
         }
@@ -196,6 +224,6 @@ var DM = (function () {
     })['catch'](function () {});
   }
 
-  return { header: header, footer: footer, toggle: toggle, latest: latest, changelog: changelog, oldVersions: oldVersions,
-    themes: T, theme: theme, pickTheme: pickTheme, isEn: function () { return html.className === 'en'; }, t: t };
+  return { sub: SUB, header: header, footer: footer, go: go, latest: latest, changelog: changelog, oldVersions: oldVersions,
+    themes: T, theme: theme, pickTheme: pickTheme, isEn: function () { return !!SUB || html.className === 'en'; }, t: t };
 })();
