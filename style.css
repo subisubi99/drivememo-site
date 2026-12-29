@@ -335,3 +335,11 @@ html[data-lang=ja] *,html[data-lang=zh] *{word-break:normal;line-break:strict;ov
 @media(prefers-reduced-motion:reduce){.mpan,.mpan.open,.mnav *,.mpan .mp.on{transition:none;animation:none}}
 #table .mpan .mp{margin-top:26px}#edit .mnav{grid-template-columns:repeat(3,minmax(0,1fr))}#table .qnote{margin-top:18px}
 @media(max-width:640px){#edit .mnav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 문서 탭 (0.62) */
+.p4{background:var(--soft);color:var(--ink)}.p4 .say{order:-1}.p4 .say p{color:var(--sub);opacity:1}
+.ntab{padding:0;overflow:hidden}.ntab [role=tablist]{display:flex;gap:2px;padding:8px 8px 0;background:light-dark(#e9edf3,#1c212a)}
+.ntab [role=tab]{flex:0 1 auto;min-width:0;min-height:44px;padding:8px 16px;border:0;border-top:3px solid light-dark(#8ab4f8,#3f66a8);border-radius:8px 8px 0 0;background:light-dark(#dbe2ec,#262d39);color:inherit;font:inherit;font-size:15px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .25s,border-color .25s}
+.ntab [role=tab][aria-selected=true]{background:light-dark(#fff,#12161d);border-top-color:#1a73e8;font-weight:700}.ntab [role=tab]:focus-visible{outline:2px solid #1a73e8;outline-offset:-4px}
+.ntab [role=tabpanel]{padding:24px 26px 30px;min-height:190px;background:light-dark(#fff,#12161d);animation:tabin .28s ease-out}.ntab [role=tabpanel][hidden]{display:none}.ntab [role=tabpanel] b{font-size:19px}.ntab [role=tabpanel] p{margin:12px 0 0}
+@keyframes tabin{from{opacity:0;transform:translateY(6px)}}@media(prefers-reduced-motion:reduce){.ntab [role=tabpanel]{animation:none}.ntab [role=tab]{transition:none}}
+@media(max-width:640px){.ntab{padding:0}.ntab [role=tab]{padding:8px 12px;font-size:14px}}
